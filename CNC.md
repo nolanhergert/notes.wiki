@@ -9,4 +9,5 @@ Enthralled with them right now. Writing down some notes...
 ## SMT Soldering
   * Hackaday poster said a toaster oven is good enough for temperature control. But...maybe not. There are a number of toaster oven controller kits at ~$100. Controleo 3 looks good.
     * Want temperature below solder temperature for flux to evaporate without bubbles. Then maintain soldering temperature precisely.
+  * People recommended a laser cut sheet and squeegee instead of gooping it out with a syringe. Interesting.
  
