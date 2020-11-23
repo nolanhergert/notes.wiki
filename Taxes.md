@@ -1,4 +1,4 @@
-== Rent or Sell
+## Rent or Sell
 Really good article on depreciation of rental properties: https://www.fool.com/millionacres/taxes/depreciation/.
   * The IRS depreciates the house over time, even if you don't deduct it on your taxes over time! You have to pay the difference!
   * You can't deduct the purchase of the house all at once as a business expense.
