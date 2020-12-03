@@ -2,5 +2,5 @@
 Really good article on depreciation of rental properties: https://www.fool.com/millionacres/taxes/depreciation/.
   * The IRS depreciates the house over time, even if you don't deduct it on your taxes over time! You have to pay the difference!
   * You can't deduct the purchase of the house all at once as a business expense.
-  * The difference between the <now lower> adjusted basis and the original sale price is taxed at 25%. Capital gains (difference between purchase price and sale price) is still taxed at normal capital gains rate.
+  * The difference between the <now lower> adjusted basis and the original sale price ("depreciation recapture") is taxed at 25%. Capital gains (difference between purchase price and sale price) is still taxed at normal capital gains rate.
   * 1031 exchange allows you to roll the basis from one property into the next property. Something like that.
