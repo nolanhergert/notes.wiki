@@ -1,3 +1,8 @@
+## Wiki interface / software 
+I kinda like the look/feel of this one better. https://squidfunk.github.io/mkdocs-material/getting-started/
+
+Apparently supports Github pages too?
+
 ## Cleaning Dentures / Retainers
 Root issue is tartar buildup. Main folks recommend a treatment of vinegar.
 
