@@ -1,5 +1,7 @@
 
-
+## CNC machine
+### Genmitsu 3018 Prover
+Thinking of going with this one. Upgrade to 20K rpm motor? https://www.sainsmart.com/products/genmitsu-gs-775m-20000rpm-775-cnc-spindle-motor-noise-suppression-compatible-with-3018-series. Probably not higher power though.
 
 ## Automated Pick and Place Machine
 Enthralled with them right now. Writing down some notes...
