@@ -2,7 +2,12 @@
 ## CNC machine
 ### Genmitsu 3018 Prover
 Thinking of going with this one. Upgrade to 20K rpm motor? https://www.sainsmart.com/products/genmitsu-gs-775m-20000rpm-775-cnc-spindle-motor-noise-suppression-compatible-with-3018-series. Probably not higher power though.
-  * What did the facebook page say about deflection though?
+
+> Unfortunately while you CAN machine aluminum with these, they’re certainly not designed to do so. Just take your finger and press it against a bit while it’s in the spindle and you’ll see what I mean. The small amount of deflection is pretty easy to overcome in wood, but since metal has no “give” it’s far more difficult.
+
+> You generally have to take extremely fine cuts (think .01mm), and really slow speeds. This is fine if it’s just for a hobby something that time isn’t an issue, but if you’re trying to manufacture multiples of something it’ll be a trial of patience.
+
+> Now some things that can be done are an all metal spindle holder, upgrading to a router, linear rails on the X axis, and metal sides. Individually none of these are extremely expensive, but if you do them all your likely to find yourself in the neighborhood of a much larger machine price wise, with a machine that still only does an “ok” job of machining metal.
 
 ## Automated Pick and Place Machine
 Enthralled with them right now. Writing down some notes...
