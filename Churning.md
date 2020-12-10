@@ -3,6 +3,7 @@
 It's not worth it for me with $2K **annual** everyday spend to work hard for 2.6% cash back with the Bank of America Premium Rewards card ($95 annual fee) and the Platinum Honors level with a large Merrill Edge account. However, it **is** worth it for the 75% bonus on the signup bonus, assuming it applies. _I feel like it won't_
   * However, if spending increases to $15K annual spend (95/.00625), then using it for everyday spend becomes worth it. I feel like it won't anytime soon :). No foreign transaction fee.
     * But for first year (sunk cost on annual fee) it would be worth it....slightly.
+  * Spend airline incidental on an airline gift card? (AA?)
   * Platinum honors does require a checking account. https://www.bankofamerica.com/preferred-rewards/. Monthly fees for the checking account are waived with a large Merrill Edge balance.
   * Maybe a large Merrill Edge balance in personal applies for lowering business fees as well? Open door to business credit card.
 
