@@ -1,3 +1,6 @@
+Run through checklist beforehand.
+  * Record video and upload to YouTube. Chase just said they have no evidence of me signing up through the promo page >.<
+
 ## Credit Card 
 ### Bank of America
 It's not worth it for me with $2K **annual** everyday spend to work hard for 2.6% cash back with the Bank of America Premium Rewards card ($95 annual fee) and the Platinum Honors level with a large Merrill Edge account. However, it **is** worth it for the 75% bonus on the signup bonus, assuming it applies. _I feel like it won't_
