@@ -1,3 +1,10 @@
+## Dying 
+
+### Trusts and stuff
+Standalone retirement trust is a thing
+
+Folks are saying Plan Your Estate is useful, but not a replacement for talking with a good attorney.
+
 ## Rent or Sell
 Really good article on depreciation of rental properties: https://www.fool.com/millionacres/taxes/depreciation/.
   * The IRS depreciates the house over time, even if you don't deduct it on your taxes over time! You have to pay the difference!
