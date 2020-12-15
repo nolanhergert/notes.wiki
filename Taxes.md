@@ -1,7 +1,9 @@
 ## Dying 
+I'm mostly interested in avoiding probate and making it easy for heirs. Minimizing taxes is nice I guess, but not a huge priority.
+
 
 ### Trusts and stuff
-Standalone retirement trust is a thing
+Standalone retirement trust is a thing. Recently popular because 2019 SECURE Act limits inherited traditional IRAs to be disbursed in 10 years. But this standalone thing stretches it out
 
 Folks are saying Plan Your Estate is useful, but not a replacement for talking with a good attorney.
 
