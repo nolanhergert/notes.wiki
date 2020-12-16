@@ -4,6 +4,8 @@ https://www.instructables.com/Upgrade-Your-CNC/
   * Add fan blades onto collet? Clever!
   * Do I need 300W or 500W spindle? Needs 48V power supply and speed controller. Seems only useful for aluminum. At that point, I think I'm ok shipping it out, right?
 
+Great writeup on how Chinese CNC machines fail: https://www.cnc-step.com/infos/diy-hobby-cnc-router-kit/
+
 ### Genmitsu 3018 Prover
 Thinking of going with this one. Upgrade to 20K rpm motor? https://www.sainsmart.com/products/genmitsu-gs-775m-20000rpm-775-cnc-spindle-motor-noise-suppression-compatible-with-3018-series. Probably not higher power though.
 
