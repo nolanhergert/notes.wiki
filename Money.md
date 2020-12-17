@@ -2,7 +2,7 @@
 ### Optimal "Glidepath" Calculation
 Really interested in running optimization for optimal path for accumulation and retirement scenarios
 
-Monte carlo to get more data, but problem is monte carlo is uncorrelated, whereas stock market tends to follow known patterns. Maybe do a sine wave instead?
+Monte carlo to get more data, but problem is monte carlo is uncorrelated, whereas stock market tends to follow known patterns. Maybe do a sine wave instead? https://earlyretirementnow.com/2019/07/10/monte-carlo-plan-for-retirement-guest-post-gasem/
 
 I would expect the optimal strategy to come out something like a lead-in and lead-out path, but hard to say ahead of time!
 
