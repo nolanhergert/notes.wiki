@@ -1,3 +1,8 @@
+## FDM 
+
+### TPU
+Readily absorbs moisture. They recommend warming it in the oven.
+
 
 ## CNC machine
 https://www.instructables.com/Upgrade-Your-CNC/
