@@ -1,7 +1,9 @@
 ## FDM 
 
 ### TPU
-Readily absorbs moisture. They recommend warming it in the oven.
+Readily absorbs moisture. They recommend warming it in the oven. 
+
+Need a direct drive extruder and not bowden (long tube with pusher on the side of the chassis, used on cheaper 3d printers).
 
 
 ## CNC machine
