@@ -4,6 +4,7 @@ Run through checklist beforehand.
 ## Cards
 ### PenFed
 $425 back + $100 airline incidental fee credit. Wait for airline trip?
+https://www.doctorofcredit.com/penfed-pathfinder-rewards-card-relaunches-as-visa-with-50000-point-bonus/
 
 ### Bank of America
 It's not worth it for me with $2K **annual** everyday spend to work hard for 2.6% cash back with the Bank of America Premium Rewards card ($95 annual fee) and the Platinum Honors level with a large Merrill Edge account. However, it **is** worth it for the 75% bonus on the signup bonus, assuming it applies. _I feel like it won't_
