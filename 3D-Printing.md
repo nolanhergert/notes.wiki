@@ -1,5 +1,10 @@
 ## FDM 
 
+### PLA
+Brittle, will break.
+
+### PETG
+Bends but doesn't break. Really tough. Should be able to print it on the standard printers too! 
 ### TPU
 Readily absorbs moisture. They recommend warming it in the oven. 
 
