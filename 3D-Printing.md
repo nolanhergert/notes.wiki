@@ -1,4 +1,11 @@
+
+
 ## FDM 
+
+### Slicers
+PrusaSlicer and CHEP are both slicers. What is handy is ironing and fuzzy skin.
+
+### Materials
 
 ### PLA
 Brittle, will break.
