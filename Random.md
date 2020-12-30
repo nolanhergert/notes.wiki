@@ -1,3 +1,18 @@
+## LED Diffusion
+Want to get good dispersion of light (can't see the light source) with a minimal of opaqueness/transmission.
+
+There's plenty of sheets (Optix comes to mind, "white" HDPE sheets, etc) that seem to work well. But I'm preparing to do a roto-cast maybe and need the epoxy or plastic to have the pigment inside.
+
+I think they need to be really small...
+
+### Failed
+  * Mica powder
+  * Microspheres, at least the ones made by Fasco
+  * Milk jugs (too transparent)
+
+### Potentials
+  * White pigment drops. Working on getting the source from the Portland CNC group
+
 ## Wiki interface / software 
 I kinda like the look/feel of this one better. https://squidfunk.github.io/mkdocs-material/getting-started/
 
