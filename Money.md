@@ -1,3 +1,20 @@
+## Just Starting Resources
+_I think any Oregonian older than 12 with modest income would qualify for this program. It seems quite lucrative and educational, both for the giver (90% OR tax credit up to 5 million total https://oregonidainitiative.org/donateold/faq-for-donors/) and receiver (3 to 1 match on savings + educational classes https://oregonidainitiative.org/applicant-faqs/)_
+
+_https://oregonidainitiative.org/overview/_
+
+_Trying to look into it myself. Wonder what will happen if it gets popular..._
+
+_Sorry one more thing. If you donate appreciated investments, then you don't have to pay taxes on the gain (like a "normal" Donor-Advised Fund) *and* they count your Oregon 90% tax credit and your Federal donation deduction on the *appreciated* value *and* it can roll over to future years?! They have a spreadsheet (https://oregonidainitiative.org/donateida/), but it still sounds too good to be true._
+
+_Nice 2019 review of the program: https://www.oregon.gov/ohcs/housing-assistance/Documents/IDA..._
+
+_Reddix had finished her college degree from Portland State University and was working to transition off Section 8 housing assistance. The transition would be significant: once off Section 8, she would essentially not be able to obtain housing assistance again. Reddix’s Section 8 caseworker through Home Forward, an IDA partner of CASA of Oregon, helped her to develop a roadmap for how she would manage without Section 8. To support Reddix in taking the next steps, the caseworker encouraged her to start an IDA. “The education through [the IDA] was the most beneficial. What truly changed me at the end of the day, was the education and the experience of applying it,” states Reddix. Saving in an IDA required her to change her spending habits and develop a budget. She had debt to manage and student loans that were coming due. “It was hard, having people look at your spending habits,” she explains. “It was like surgery—how they go in and find something. And you don’t see it until someone else shows it to you. That was my awakening point. It’s hard at first but once you accept it and change it, you benefit.”_
+
+Classes and curriculum. 
+  * https://financialeducationstandards.org/?page_id=98
+  * Cool Native American one: https://www.firstnations.org/wp-content/uploads/publication-attachments/BNC_Instruct_5thEd_9-14-2016.pdf
+
 ## Financial Planning
 ### Optimal "Glidepath" Calculation
 Really interested in running optimization for optimal path for accumulation and retirement scenarios
