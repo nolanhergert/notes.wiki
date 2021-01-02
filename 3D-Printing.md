@@ -1,6 +1,13 @@
 
+## Bonding / Glues
+Would like to just use a heated tip or the extruder, but probably won't look that great.
 
-## FDM 
+### Solvent Bond
+> Buy paint stripper that contains methylene chloride (dichloromethane). It will solvent weld both PLA and PETG.
+  * I already have Weld-On 4, whose MSDS contains the above. And will do acrylic too.
+
+
+## FDM / FFF
 
 ### Slicers
 PrusaSlicer and CHEP are both slicers. What is handy is ironing and fuzzy skin.
