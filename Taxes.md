@@ -1,8 +1,17 @@
-## Dying 
+## Dying / Estate
 I'm mostly interested in avoiding probate and making it easy for heirs. Minimizing taxes is nice I guess, but not a huge priority.
 
+Summarized pretty well here: https://www.fiphysician.com/planning-the-next-life-how-to-leave-money-to-your-heirs/
+  * Roth accounts, no taxes although subject to estate tax
+  * Taxable accounts, heirs receive a stepped up basis
+  * Traditional accounts, heirs need to pay income tax. But you can do tricks to spread it out.
+
+### Transfer On Death
+Should be the primary use case for most investment accounts. Don't need to go through probate, but requires a separate form (not necessarily just specifying the beneficiaries online I think).
 
 ### Trusts and stuff
+Living trust is the default. Should be used for anything that doesn't fit into the above, like a house?
+
 Standalone retirement trust is a thing. Recently popular because 2019 SECURE Act limits inherited traditional IRAs to be disbursed in 10 years. But this standalone thing stretches it out
 
 Folks are saying Plan Your Estate is useful, but not a replacement for talking with a good attorney.
