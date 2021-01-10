@@ -11,7 +11,11 @@ I think they need to be really small...
   * Milk jugs (too transparent)
 
 ### Potentials
-  * White pigment drops. Working on getting the source from the Portland CNC group
+  * White pigment drops / titanium dioxide. Working on getting the source from the Portland CNC group
+  * Really small microspheres, single-digit micron apparently. So...dust! How would I get the small ones out from the big ones efficiently? Static electricity?
+    * Slightly better to have non-spherical particles, but whatever. http://www.tech-p.com/english/product/development/biconvex.html
+
+Need to mix it all evenly as well.
 
 ## Wiki interface / software 
 I kinda like the look/feel of this one better. https://squidfunk.github.io/mkdocs-material/getting-started/
