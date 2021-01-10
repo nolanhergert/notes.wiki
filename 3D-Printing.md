@@ -2,6 +2,7 @@
 ## Bonding / Glues
 Would like to just use a heated tip or the extruder, but probably won't look that great.
 
+Can make a 3d printed mount for the soldering station on top of it (or just hot glue it down!)
 ### Solvent Bond
 > Buy paint stripper that contains methylene chloride (dichloromethane). It will solvent weld both PLA and PETG.
   * I already have Weld-On 4, whose MSDS contains the above. And will do acrylic too.
