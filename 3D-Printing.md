@@ -14,6 +14,8 @@ Can make a 3d printed mount for the soldering station on top of it (or just hot 
 #### Creality Ender 3
 Seems great. Also cheap, $179. Barely any parts needed to upgrade to direct drive, so cheap. Although might want to look into the other kits too. https://all3dp.com/2/ender-3-pro-direct-drive/
 
+#### SV01
+Has direct drive built in. Also is cheap. https://sovol3d.com/products/sv01-direct-drive-printer
 ### Slicers
 PrusaSlicer and CHEP are both slicers. What is handy is ironing and fuzzy skin.
 
