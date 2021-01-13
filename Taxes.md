@@ -1,3 +1,10 @@
+## 529
+Oregon 529 plan administration (sumday) is invisibly .25%, but the internal Vanguard fund is .02% ER.
+
+Merrill Edge, not sure what their fees are overall, but their cheapest fund is %.17 total.
+
+Investigate transferring the 529 somewhere else? Can you still get the tax deduction?
+
 ## Dying / Estate
 I'm mostly interested in avoiding probate and making it easy for heirs. Minimizing taxes is nice I guess, but not a huge priority.
 
