@@ -18,6 +18,8 @@ It's not worth it for me with $2K **annual** everyday spend to work hard for 2.6
 Alerts page is here: https://bank.discover.com/bankac/alerts/enroll
 
 ## Brokerage
+### Merrill Edge
+Applied on Jan 12. Will finish up this evening. Proof notes are attached <by me> to the first Merrill Edge representative email (Calvin V.)
 
 ### Chase 
 https://web.archive.org/web/20190117002144/https://accounts.chase.com/youinvest/trade/offer?jp_cmp=rb/Chase_Brand_Exact_You+Invest_SEM_US_No+xLOB_Standard_NA/sea/p38425640377/You+Invest
