@@ -3,10 +3,10 @@ Share about our team, what we are doing.
 
 Let them ask questions.
 
-    * What is const, what is static, etc.
-    * Always have more material for the advanced folks. Don't want to make the job look basic (it isn't!)
-    * Leave time at the end for questions.
-    * No C++ for ipmctl.
+  * What is const, what is static, etc.
+  * Always have more material for the advanced folks. Don't want to make the job look basic (it isn't!)
+  * Leave time at the end for questions.
+  * No C++ for ipmctl.
 
 ## LED Diffusion
 Want to get good dispersion of light (can't see the light source) with a minimal of opaqueness/transmission.
