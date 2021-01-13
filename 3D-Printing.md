@@ -10,21 +10,26 @@ Can make a 3d printed mount for the soldering station on top of it (or just hot 
 
 ## FDM / FFF
 
+### Printer
+#### Creality Ender 3 v2
+Seems great. Also cheap, $179. Barely any parts needed to upgrade to direct drive, so cheap. Although might want to look into the other kits too. https://all3dp.com/2/ender-3-pro-direct-drive/
+
 ### Slicers
 PrusaSlicer and CHEP are both slicers. What is handy is ironing and fuzzy skin.
 
 ### Materials
 
-### PLA
+#### PLA
 Brittle, will break.
 
-### PETG
+#### PETG
 Bends but doesn't break. Really tough. Should be able to print it on the standard printers too! 
-### TPU
+#### TPU
 Readily absorbs moisture. They recommend warming it in the oven. 
 
 Need a direct drive extruder and not bowden (long tube with pusher on the side of the chassis, used on cheaper 3d printers).
-
+  * Allows you to not have PTFE tube against hotend
+  * Allows printing flexible filament easier
 
 ## CNC machine
 https://www.instructables.com/Upgrade-Your-CNC/
