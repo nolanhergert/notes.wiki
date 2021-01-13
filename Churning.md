@@ -13,6 +13,7 @@ It's not worth it for me with $2K **annual** everyday spend to work hard for 2.6
   * Spend airline incidental on an airline gift card? (AA?)
   * Platinum honors does require a checking account. https://www.bankofamerica.com/preferred-rewards/. Monthly fees for the checking account are waived with a large Merrill Edge balance.
   * Maybe a large Merrill Edge balance in personal applies for lowering business fees as well? Open door to business credit card.
+  * Just churn the premium rewards cc signup bonus and cancel after a year. But keep the cash rewards and use it for <big> gas/online purchases/travel (5% back)?
 
 ### Discover Debit
 Alerts page is here: https://bank.discover.com/bankac/alerts/enroll
