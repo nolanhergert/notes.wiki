@@ -11,7 +11,7 @@ Can make a 3d printed mount for the soldering station on top of it (or just hot 
 ## FDM / FFF
 
 ### Printer
-#### Creality Ender 3 v2
+#### Creality Ender 3
 Seems great. Also cheap, $179. Barely any parts needed to upgrade to direct drive, so cheap. Although might want to look into the other kits too. https://all3dp.com/2/ender-3-pro-direct-drive/
 
 ### Slicers
