@@ -1,4 +1,23 @@
+## Injection Molding 
+Just kinda cool for now. Don't have an immediate use for it unless I can get it to pot the electronics *with* external wires. "Overmolding" might be the keyword, and it just might work! Need to use up the clear art epoxy resin I already have for now.
 
+Can finally use those old milk jugs for something also useful!
+
+Don't need a full $10K mold, can make it with 3d print resin on the inside enclosed by a aluminum holder. Or just cut out of aluminum.
+
+Notes on sprues, alignment pins, etc. http://www.seattlerobotics.org/encoder/199703/mold_art/molds.htm
+
+### Machines 
+#### Model 150A
+Shot size of 1 cubic inch. $1500. https://www.techkits.com/products/model-150a/
+
+#### Galomb B-100
+Also shot size of 1 cubic inch. $4.5k.  https://www.injectionmolder.net/order_items.html
+
+#### Holipress
+https://holimaker.fr/holipress/, French.
+
+#### 
 ## Bonding / Glues
 Would like to just use a heated tip or the extruder, but probably won't look that great.
 
