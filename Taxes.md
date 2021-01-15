@@ -1,12 +1,13 @@
 ## 2020
 ### Bonuses needing 1099s
   * Discover
-  * First Tech
+  * ~~First Tech~~
   * Ally Brokerage
   * Chase?
   * Bank of the West
   * Columbia Bank
-  * 
+  * ~~HSBC~~
+  * SoFi Bank and Brokerage
 
 ## 529
 Oregon 529 plan administration (sumday) is invisibly .25%, but the internal Vanguard fund is .02% ER.
