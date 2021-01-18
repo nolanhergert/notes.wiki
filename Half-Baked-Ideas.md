@@ -1,3 +1,41 @@
+## Traditional vs. Roth vs. Taxable
+And if you want to crank the asset location discussion up to 11, the real answer is it depends! Spreadsheet provided though!  https://earlyretirementnow.com/2020/02/05/asset-location-do-...
+
+The author also is talking about taxable brokerage accounts too, for a total of three different tax styles (after-tax "taxable" brokerage, pre-tax "Traditional" retirement account, after-tax-with-no-future-taxes "Roth" retirement account), but given enough reads I think you can figure out what you need to. 
+
+It's also good to know the magnitude of the difference in final portfolio value on the different strategies. If it's <1% I personally don't worry about it, especially if it takes more work to implement.
+
+
+So who’s right? Conventional wisdom or the skeptics? Long story short: they’re both wrong! You can easily construct examples where either conventional wisdom or the skeptics prevail. So neither side should claim that their recommendation is universally applicable. The asset location decision depends on…
+Your expected rates of return,
+Your expected tax rates,
+Your investment horizon. Yup, you heard that right, it’s possible that you want to go either one way or the other depending on the horizon. Though, this is not really a separate case but really only a result of asset allocation drift. Accounting for that, we’re back to the two cases, but more on that later!
+
+ > HI Nolan, thanks for sharing this article, though it's a LONG and confusion one. I am sure you read through and have some thoughts or take-away from it. To me, without doing all the calculations, if your overall equity/bond allocation is 70/30, then having >70% equity in RIPC and >30% bond in 401k would probably make up a good ball park of asset allocation(70/30) for risk tolerance and for tax-efficiency purpose, regardless of the three factors you listed above. Do you agree? In the article, a taxable account is irrelevant to our discussions here and makes the calculations so much complicated... Thanks again!
+
+
+Good point Lillian!
+
+You have a multi-layered question, and there's a few elements:
+
+  * Asset allocation (70/30 like you're saying). Risk vs. reward.
+  * Retirement savings vehicles (traditional vs. roth vs. taxable). Primarily based on your tax brackets during working and retirement and expected returns and taxes from those investments.
+  * The combination of the two (what assets go into what vehicles)
+
+As I read through it again I agree it is long and confusing. But I would argue it's mostly because the underlying topic is actually long and fairly nuanced, as the author hints at. I would doubt anyone that says it *is* simple![1] Unfortunately for some situations (same tax brackets going in and coming out = high earners and high retirement spenders) there is no difference, but for others (high earners looking to retire early with minimal expenditures) the difference in outcomes is large, measurable in years of your life spent working! (https://www.madfientist.com/traditional-ira-vs-roth-ira/)
+
+I wish I had a simulator to point to [2], but at this point you either have to do the spreadsheet/code yourself (kinda fun once you ramp up on it) or hire a <hopefully good> retirement planning professional who knows the ins and outs of the topic and has good software to back them up. I don't have the answers for everyone, just a lot of anecdotes and not a lot of motivation to be an expert financial planner :)
+
+To your taxable point, it is actually better in some situations to contribute to taxable over a Roth since you can do tax-loss harvesting and can withdraw earnings at any time. https://www.gocurrycracker.com/roth-sucks/
+
+[1] I couldn't believe all of the implicit assumptions that were made in this Dave Ramsey article: https://www.daveramsey.com/blog/traditional-401k-vs-roth-401...
+  * Excess money from savings over the 401k limit would just get spent and not saved.
+  * Paying taxes when withdrawing money feels/is different than taxes on contributions?! (they are the same thing!)
+  * All retirees will be in the 22% tax bracket on retiring (>$80K of income for married couples for the marginal bracket, but for the overall tax rate this is actually much higher!)
+
+[2] An excellent NY Times simulator on whether to rent vs. buy: https://www.nytimes.com/interactive/2014/upshot/buy-rent-cal...
+Something that's a good start/concept for asset location tradeoffs: https://observablehq.com/@russelldmatt/ira-tax-stuff
+
 ### Buying Stuff
   * Just lost an eBay bid at the last second for an old-style MacBook Pro whose keyboard I kind of like. For whatever reason, I don't really feel like buying it anymore, despite feeling intense "hole burning in pocket" feelings before. Maybe later?
 
