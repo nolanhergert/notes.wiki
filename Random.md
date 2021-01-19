@@ -27,6 +27,31 @@ I think they need to be really small...
 
 Need to mix it all evenly as well.
 
+### Conversation with Kenneth F. in Discord
+FYI, I did some more research into light diffusion. Looking at the MSDS, the pigment drops you are using are mostly titanium dioxide + rubbing alcohol. The mica powders end up being too large of particle size for me. I was able to confirm that I can buy a 4 oz container of titanium dioxide from the art store for $6-8 and get the same effect. 
+
+But, based on this video (https://youtu.be/-3qGltHW018?t=173), there's an even more advanced material, microspheres. But it requires the really small kind, single-digit micron, not the generic kind that doesn't get down that small (that I already bought). I finally found some suppliers that didn't have a crazy price for them on Alibaba (https://www.alibaba.com/product-detail/PMMA-light-diffusing-agent-PMMA-microsphere_62392420945.html). Haven't yet purchased them since it's probably a $50 minimum for just a sample, but I can let you know if I ever pull the trigger or pick some up.
+YouTube
+PyraSied Xtreme Acrylic
+Versato® Light Diffusers 2018 - PyraSied Xtreme Acrylic | www.pyras...
+
+Kenneth fritzToday at 11:26 AM
+I looked into this a bit, I even looked at glass beads used for light reflectors but my understanding was the surface texture was so critical that putting them in resin would negate a lot of qualities I wanted
+Id be up for putting some money to split an order of some experimental stuff
+nhergertToday at 1:18 PM
+You bring up a good question, why are microspheres ideal when at a larger size they are retroreflective? I assume they are retroreflective when they are small too. Maybe that is the ideal property, I just don't understand why yet.
+
+Surface texture meaning perfectly smooth? Resin shouldn't change that. Maybe they are a similar refractive index to resin so they just look clear and light doesn't behave differently. Need to be spheres exposed to air or something.
+
+This looks like a good article outlining various important points. https://www.ledsmagazine.com/leds-ssl-design/article/16695585/plastic-light-diffusion-systems-match-led-lighting-needs-part-2-magazine
+  - larger relative RI (they say reflective index, but I think they mean refractive index) means better diffusion
+  - Ideal particle size is 2-3 um
+  - Still doesn't explain why spherical shape though.
+Some counter-examples:
+  * Bi-convex lenses are better apparently: http://www.tech-p.com/english/product/development/biconvex.html
+  * Making a specialized lens with holography (no clue how) is probably an even better result: https://www.luminitco.com/products/light-shaping-diffusers
+
+
 ## Wiki interface / software 
 I kinda like the look/feel of this one better. https://squidfunk.github.io/mkdocs-material/getting-started/
 
