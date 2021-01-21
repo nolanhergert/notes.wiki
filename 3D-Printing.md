@@ -31,10 +31,10 @@ Can make a 3d printed mount for the soldering station on top of it (or just hot 
 Need a big printer actually for printing the whole mohawk.
 ### Printer
 #### Creality CR-10 S5
-Recommended upgrades (read comments too) from Reddit: 
+Recommended upgrades (read comments too) from Reddit: https://www.reddit.com/r/CR10/comments/b68x2d/so_im_thinking_about_getting_a_cr10_s5/
 
 Salmon skin smoothers, use 8 diodes. https://www.youtube.com/watch?v=78fonMoXRuA
-  * **Also make sure the pin-outs match!**
+  * **Also make sure the pin-outs match! (might need to reverse some of the leads)**
 
 #### Creality Ender 3
 Seems great. Also cheap, $179. Barely any parts needed to upgrade to direct drive, so cheap. Although might want to look into the other kits too. https://all3dp.com/2/ender-3-pro-direct-drive/
