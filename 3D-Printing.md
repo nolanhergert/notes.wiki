@@ -36,7 +36,11 @@ Recommended upgrades (read comments too) from Reddit: https://www.reddit.com/r/C
 Salmon skin smoothers, use 8 diodes. https://www.youtube.com/watch?v=78fonMoXRuA
   * **Also make sure the pin-outs match! (might need to reverse some of the leads)**
 
-Accessory stabilization rods for taller prints.
+Accessory stabilization rods for less ringing on taller prints.
+
+Buy from eBay so you can return if necessary? Not sure...
+
+Try printing flexible filament first, hmm, 
 
 #### Creality Ender 3
 Seems great. Also cheap, $179. Barely any parts needed to upgrade to direct drive, so cheap. Although might want to look into the other kits too. https://all3dp.com/2/ender-3-pro-direct-drive/
