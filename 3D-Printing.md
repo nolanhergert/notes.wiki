@@ -30,6 +30,15 @@ Can make a 3d printed mount for the soldering station on top of it (or just hot 
 ## FDM / FFF
 Need a big printer actually for printing the whole mohawk.
 
+Bridging large spans is no problem with a fan! Crazy. https://www.youtube.com/watch?v=Cdxx186jOLA&feature=youtu.be
+
+| Syntax      | $1000 Version | $5000 Version |
+| ----------- | ------------- | ------------- |
+| Link     | CR-10 S5 (https://www.youtube.com/watch?v=Cdxx186jOLA&feature=youtu.be) | 
+| Features | Power loss, filament runout, heated bed <br>   | |
+| Additional Features |  | CoreXY design (slightly more stable?) |
+| Disadvantages | Only heats up inner 300X300, but can use hot air gun         |
+
 Keywords:
   * CoreXY, linear rails
   * Does it heat up the *whole* bed, or just part of it?
