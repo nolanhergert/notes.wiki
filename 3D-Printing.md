@@ -29,6 +29,11 @@ Can make a 3d printed mount for the soldering station on top of it (or just hot 
 
 ## FDM / FFF
 Need a big printer actually for printing the whole mohawk.
+
+Keywords:
+  * CoreXY, linear rails
+  * Does it heat up the *whole* bed, or just part of it?
+
 ### Printer
 #### Creality CR-10 S5
 Recommended upgrades (read comments too) from Reddit: https://www.reddit.com/r/CR10/comments/b68x2d/so_im_thinking_about_getting_a_cr10_s5/
