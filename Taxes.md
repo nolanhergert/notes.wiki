@@ -9,6 +9,7 @@
   * ~~HSBC~~
   * SoFi Bank and Brokerage
   * PNC?
+  * Alliant Credit Union?
 
 ## 529
 Oregon 529 plan administration (sumday) is invisibly .25%, but the internal Vanguard fund is .02% ER.
