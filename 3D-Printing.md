@@ -36,7 +36,8 @@ Bridging large spans is no problem with a fan! Crazy. https://www.youtube.com/wa
 | ----------- | ------------- | ------------- |
 | Link     | CR-10 S5 (https://www.youtube.com/watch?v=Cdxx186jOLA&feature=youtu.be) | 
 | Features | Power loss, filament runout, heated bed <br>   | |
-| Additional Features |  | CoreXY design (slightly more stable?) |
+| Additional Upgradable Features | Silent-er motor drivers? <br> Z-axis stabilizer | |
+| Additional Unique Features |  | CoreXY design (slightly more stable?)  |
 | Disadvantages | Only heats up inner 300X300, but can use hot air gun         |
 
 Keywords:
