@@ -32,6 +32,9 @@ Need a big printer actually for printing the whole mohawk.
 
 Bridging large spans is no problem with a fan! Crazy. https://www.youtube.com/watch?v=Cdxx186jOLA&feature=youtu.be
 
+Ask Ledgerwood:
+  * This thing is yuge. 800mm depth and 700mm height I think. Is there space in his room?
+
 | Syntax      | $1000 Version | $5000 Version |
 | ----------- | ------------- | ------------- |
 | Link     | CR-10 S5 (https://www.youtube.com/watch?v=Cdxx186jOLA&feature=youtu.be) | 
