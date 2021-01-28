@@ -5,7 +5,7 @@
   * Ally Brokerage
   * Chase?
   * Bank of the West
-  * Columbia Bank
+  * ~~Columbia Bank~~
   * ~~HSBC~~
   * SoFi Bank and Brokerage
   * PNC?
