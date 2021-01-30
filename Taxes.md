@@ -1,5 +1,6 @@
-## Fidelity
-Good contact number: 1(866) 630-9722
+## Good Contact Numbers
+Fidelity 401k: 1(866) 630-9722
+Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number?
 
 ## 2020
 ### Bonuses needing 1099s
