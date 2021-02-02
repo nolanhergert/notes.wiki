@@ -1,3 +1,7 @@
+## Academia vs. Industry
+SMBC comic. https://www.smbc-comics.com/comic/science-fictions
+
+
 ## Conducting an Interview
 Share about our team, what we are doing.
 
