@@ -1,3 +1,8 @@
+## Phone
+### Tello
+Voicemail setup, just enter your phone number in the voicemail field instead of *86? https://help.ting.com/hc/en-us/community/posts/115009509208-Voice-mail-The-feature-code-is-not-valid-
+
+
 ## Academia vs. Industry
 SMBC comic. https://www.smbc-comics.com/comic/science-fictions
 
