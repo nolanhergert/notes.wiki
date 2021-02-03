@@ -1,6 +1,11 @@
 Run through checklist beforehand.
   * Record video and upload to YouTube. Chase just said they have no evidence of me signing up through the promo page >.<
 
+## Loans?! 
+
+### SoFi
+
+
 ## Cards
 ### PenFed
 $425 back + $100 airline incidental fee credit. Wait for airline trip?
