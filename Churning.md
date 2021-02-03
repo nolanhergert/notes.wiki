@@ -4,7 +4,7 @@ Run through checklist beforehand.
 ## Loans?! 
 
 ### SoFi
-
+My referral link: https://www.sofi.com/invite/personal-loans/?gcp=f631e67a-5c46-440c-8890-b78545f10a5e
 
 ## Cards
 ### PenFed
