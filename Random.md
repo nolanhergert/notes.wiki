@@ -1,3 +1,13 @@
+## Removing Microplastics 
+
+### Adding NaCl
+Can test for salinity using multimeter. Or just have test plastics.
+
+### Densities
+With a light amount of NaCl:
+  * Floats: HDPE (milk jugs), polypropylene (PP, yogurt container)
+  * Sinks: Styrene (clear packaging material, think Harbor Freight), PETG (3D printing material)
+
 ## Phone
 ### Tello
 Voicemail setup, just enter your phone number in the voicemail field instead of *86? https://help.ting.com/hc/en-us/community/posts/115009509208-Voice-mail-The-feature-code-is-not-valid-
