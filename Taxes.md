@@ -36,6 +36,18 @@ Summarized pretty well here: https://www.fiphysician.com/planning-the-next-life-
   * Roth accounts, no taxes although subject to estate tax
   * Taxable accounts, heirs receive a stepped up basis
   * Traditional accounts, heirs need to pay income tax. But you can do tricks to spread it out.
+### Zook and Zook Law
+By operation of law
+  * Beneficiaries should know who they are.
+  
+  * Will is useful for any other assets. 
+    * Do I really need it though? If I do have it, do I have to go through probate or mini probate for it? Just sell the car!
+  * Power of Attorney is useful
+  * Advanced Directive, living will. 
+  
+  
+Trust becomes really valuable with property, since for whatever reason it doesn't really have TOD beneficiaries.
+Beneficiaries in 401k are good enough
 
 ### Transfer On Death
 Should be the primary use case for most investment accounts. Don't need to go through probate, but requires a separate form (not necessarily just specifying the beneficiaries online I think).
