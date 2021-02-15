@@ -16,9 +16,9 @@
   * Alliant Credit Union?
   * ~~BBVA~~
 ### Brokerage Forms
-  * SoFi (particularly tax loss harvest action, or was that in M1?)
-  * Ally
-  * M1 Finance
+  * ~~SoFi~~ (particularly tax loss harvest action, or was that in M1?)
+  * ~~Ally~~
+  * ~~M1 Finance~~ (two of em)
   * Chase
   * Etrade
 
