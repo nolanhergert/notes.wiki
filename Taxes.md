@@ -21,8 +21,9 @@ Did my short term capital gains harvesting get kiboshed by withdrawing 10K for a
   * ~~SoFi~~ (particularly tax loss harvest action, or was that in M1?)
   * ~~Ally~~
   * ~~M1 Finance~~ (two of em)
+  * ~~TastyTrade~~
   * Chase
-  * Etrade
+  * ~~ETrade~~
 
 ## 529
 Oregon 529 plan administration (sumday) is invisibly .25%, but the internal Vanguard fund is .02% ER.
