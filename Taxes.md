@@ -3,6 +3,8 @@
   * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
 
 ## 2020
+Did my short term capital gains harvesting get kiboshed by withdrawing 10K for a car? Hmm...lame.
+
 ### Bonuses needing 1099s
   * Discover
   * ~~First Tech~~
