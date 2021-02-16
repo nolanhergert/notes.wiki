@@ -8,8 +8,6 @@ Did my short term capital gains harvesting get kiboshed by withdrawing 10K for a
 ### Bonuses needing 1099s
   * Discover
   * ~~First Tech~~
-  * Ally Brokerage
-  * Chase?
   * Bank of the West
   * ~~Columbia Bank~~
   * ~~HSBC~~
@@ -22,7 +20,7 @@ Did my short term capital gains harvesting get kiboshed by withdrawing 10K for a
   * ~~Ally~~
   * ~~M1 Finance~~ (two of em)
   * ~~TastyTrade~~
-  * Chase
+  * ~~Chase~~
   * ~~ETrade~~
 
 ## 529
