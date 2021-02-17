@@ -1,3 +1,9 @@
+## Sharpening / Sandpaper
+Scary sharp system. YouTube video I saw before: https://www.youtube.com/watch?v=eom0qu5YO94
+
+https://taytools.com/products/one-sheet-5-16-x-5-x-12-float-glass-and-7-sheets-3m-psa-lapping-film-for-scary-sharp-system
+
+$50 all in. Uses float glass. 
 ## Removing Microplastics 
 
 ### Adding NaCl
