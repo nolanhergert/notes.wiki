@@ -7,7 +7,13 @@ Don't need a full $10K mold, can make it with 3d print resin on the inside enclo
 
 Notes on sprues, alignment pins, etc. http://www.seattlerobotics.org/encoder/199703/mold_art/molds.htm
 
+Really fast workflow: https://www.youtube.com/watch?v=UXWZC6NcaGg&feature=youtu.be
+  * Compression is done by push pull toggle clamp
+  * Three part mold is done by http://benchtopmold.com/pricing.php
+  * Downside of vertical press is not good mixing, but not really necessary at this point. Doesn't have auger bit. However the horizontal press done by Australia precious plastics might work better as it has auger.
 ### Machines 
+#### Beagle 
+$200 with not much assembly either! 
 #### Model 150A
 Shot size of 1 cubic inch. $1500. https://www.techkits.com/products/model-150a/
 
