@@ -11,7 +11,10 @@ Really fast workflow: https://www.youtube.com/watch?v=UXWZC6NcaGg&feature=youtu.
   * Compression is done by push pull toggle clamp. Nice workflow, can probably duplicate the $200 one by LNS. Using push pull toggle clamp https://www.amazon.com/POWERTEC-20304-Quick-Release-Toggle-Capacity/dp/B004K60H08/ref=psdc_553170_t1_B078R5V8YF and other stuff 
   * Three part mold is done by http://benchtopmold.com/pricing.php
   * Downside of vertical press is not good mixing, but not really necessary at this point. Doesn't have auger bit. However the horizontal press done by Australia precious plastics might work better as it has auger.
+
+Need vent holes and screwdriver slots on side perhaps for easier opening?
 ### Machines 
+Most are small shot size. However, can shoot inner and then outer to get around that. (need two molds though)
 #### Beagle 
 $200 with not much assembly either! 
 #### Model 150A
