@@ -8,7 +8,7 @@ Don't need a full $10K mold, can make it with 3d print resin on the inside enclo
 Notes on sprues, alignment pins, etc. http://www.seattlerobotics.org/encoder/199703/mold_art/molds.htm
 
 Really fast workflow: https://www.youtube.com/watch?v=UXWZC6NcaGg&feature=youtu.be
-  * Compression is done by push pull toggle clamp
+  * Compression is done by push pull toggle clamp. Nice workflow, can probably duplicate the $200 one by LNS. Using push pull toggle clamp https://www.amazon.com/POWERTEC-20304-Quick-Release-Toggle-Capacity/dp/B004K60H08/ref=psdc_553170_t1_B078R5V8YF and other stuff 
   * Three part mold is done by http://benchtopmold.com/pricing.php
   * Downside of vertical press is not good mixing, but not really necessary at this point. Doesn't have auger bit. However the horizontal press done by Australia precious plastics might work better as it has auger.
 ### Machines 
