@@ -1,3 +1,6 @@
+## Who Pays?
+A common cry is that when the government prints money or bails out companies (TARP https://en.wikipedia.org/wiki/Troubled_Asset_Relief_Program) is that the American people in general pay when hedge funds and whatnot still get their bonuses. Except... most Americans (50%) pay only 3% of the income taxes, and the top 1% pay 40% of it! Hmm...something smells fishy here. I might be wrong still though.
+
 ## Sharpening / Sandpaper
 Scary sharp system. YouTube video I saw before: https://www.youtube.com/watch?v=eom0qu5YO94
 
