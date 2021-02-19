@@ -49,3 +49,4 @@ Implementation Notes:
 
   * To do What If analysis in Google Sheets, you have to rely on an external plugin that doesn't work correctly half the time. I would highly recommend using Excel if you want to tweak values.
 
+  * Incorporated wash sale tax rules on Quicksale. (can't sell INTC for a loss and re-buy again, so I kept those short term capital gains as a minimum of 0)
