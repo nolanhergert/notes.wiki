@@ -11,6 +11,13 @@ Really fast workflow: https://www.youtube.com/watch?v=UXWZC6NcaGg&feature=youtu.
   * Compression is done by push pull toggle clamp. Nice workflow, can probably duplicate the $200 one by LNS. Using push pull toggle clamp https://www.amazon.com/POWERTEC-20304-Quick-Release-Toggle-Capacity/dp/B004K60H08/ref=psdc_553170_t1_B078R5V8YF and other stuff 
   * Three part mold is done by http://benchtopmold.com/pricing.php
   * Downside of vertical press is not good mixing, but not really necessary at this point. Doesn't have auger bit. However the horizontal press done by Australia precious plastics might work better as it has auger.
+
+### Vice / Pressure
+Toggle clamp is one way.
+
+C clamps look annoying.
+
+Vice looks kind of ok too. https://www.injectionmolder.net/other_models.html
 ### Mixing
 Can be done by a mixing blade (knife?) that you mix with, then pull out through a slot to get rid of the joined plastic. https://www.injectionmolder.net/howitworks_mixmolder.html
 
