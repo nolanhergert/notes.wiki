@@ -4,7 +4,9 @@
 
 ## 2020
 TODO: 
+  * Have receipts for all charitable contributions using benevity
   * Part III of 1099-B isn't filled out?
+  * Why no charitable contribution deductions? I think just at the threshold of $12,400 federal deduction: $9K state + $3k contributions
 
 
 $25, Qualified Business Income? ~~Try to get that removed, not sure what from...~~ From REIT income :-(
