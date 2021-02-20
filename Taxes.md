@@ -4,7 +4,6 @@
 
 ## 2020
 TODO: 
-  * Have receipts for all charitable contributions using benevity
   * Part III of 1099-B isn't filled out?
   * Why no charitable contribution deductions? I think just at the threshold of $12,400 federal deduction: $9K state + $3k contributions
   * Where is 1099-G values (Oregon tax return refund) supposed to go in tax return?
