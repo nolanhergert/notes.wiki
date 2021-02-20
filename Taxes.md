@@ -3,7 +3,11 @@
   * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
 
 ## 2020
+W2 Breakdown shows $3300 of HSA deductions, whereas actual W2 shows $3475 (which is Intel's $175 contribution). Weird. The $75 from Fidelity is supposed to be on line 2 of Form 8889.
+
 Did my short term capital gains harvesting get kiboshed by withdrawing 10K for a car? Hmm...lame.
+
+
 
 ### Bonuses needing 1099s
   * Discover
