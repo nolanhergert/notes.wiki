@@ -5,7 +5,9 @@
 ## 2020
 TODO: 
   * Part III of 1099-B isn't filled out?
-  * $25, Qualified Business Income? Try to get that removed, not sure what from...
+
+
+$25, Qualified Business Income? ~~Try to get that removed, not sure what from...~~ From REIT income :-(
 
 W2 Breakdown shows $3300 of HSA deductions, whereas actual W2 shows $3475 (which is Intel's $175 contribution). Weird. The $75 from Fidelity is supposed to be on line 2 of Form 8889.
 
