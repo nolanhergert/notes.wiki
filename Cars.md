@@ -1,0 +1,12 @@
+## Ford Focus 2001
+Old notes on conditions and things wrong: https://nolanhergert.github.io/notes_old/home/cars.html#ford_focus_automatic_zx3
+
+| When?       | How Much? | What? |
+|-------------|-----------|-------|
+| Feb 2021 | $220 | Rear ball bearings on both motors aren't great. Rear brakes are fine though |
+| Spring 2020 |    $50    |  Leak in radiator pipe/hose, fixed with Stop Leak. However pipe split on trip to beach, thankfully at the beach. Got replacement part and more coolant/stop leak just in case  |
+| Apr 2019 | $300 + 5 hours | Bolt on outer tie rod wasn't tightened properly by me (doh), so came off while driving. No accident! I couldn't easily find the right bolt, so ended up buying new tie rod end, but couldn't get it off (too rusty). Cut it off, installed new inner tie rod and had Paceway do the other side and alignment + tire rotation. $50 / hour of labor is cheap in my book. |
+| Apr 2019  | $50 | $50 for ball bearing (fixed the sound!) and $50 for repair, plus time      |
+| Dec 2018  |           |  Changed oil (what mileage?!), replaced tires $300. Replaced left driver side axle $40 on saturday (6 hours), didn't fix sound.     |
+| Summer 2018 | $1K | Front lower control arms and ball joints and timing belt and coolant flush at place by Intel |
+| Summer 2017 |           | Bought car for $1.6K  |
