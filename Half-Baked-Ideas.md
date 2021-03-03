@@ -5,6 +5,8 @@ How many fans would you need?
 |---|---|---|---|
 | Lasko 20 in white  |  1800 | 83  |  $18  https://www.homedepot.com/p/Lasko-Save-Smart-Energy-Efficient-20-in-3-Speed-White-Box-Fan-with-Built-In-Carry-Handle-3733/100405665#product-overview |
 | Lasko Power Plus 20 in black (better) <br /> Look into adding ring on cheap one? Says improves velocity 20% | 2000  | 112 |  $30 https://www.homedepot.com/p/Lasko-20-in-Power-Plus-Box-Fan-B20540/300202629#product-overview |
+| Mainstays walmart box fan 20 inch <br /> Stackable more easily too! (nothing on top) | 2400| ?? | $20 https://www.walmart.com/ip/Mainstays-20-3-Speed-Box-Fan-FB50-16HB-Black/136335464 |
+| Mainstays walmart high velocity fan 20 inch | 5800 | ?? | $40 https://www.walmart.com/ip/Mainstays-20-inch-360-Degree-Pivot-High-Velocity-Steel-Floor-Fan-Black/846634950 |
 | Harbor Freight 30 in shop fan |  9000? | 216  | $100 on sale, $150 not on sale  https://www.harborfreight.com/30-inch-pedestal-shop-fan-47755.html | 
 
 ## Traditional vs. Roth vs. Taxable
