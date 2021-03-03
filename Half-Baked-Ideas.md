@@ -1,3 +1,12 @@
+## Light Kiting & Power Kiting Indoors 
+How many fans would you need?
+
+| Fan | CFM | Watts | $ |
+|---|---|---|---|
+| Lasko 20 in white  |  1800 | 83  |  $18  https://www.homedepot.com/p/Lasko-Save-Smart-Energy-Efficient-20-in-3-Speed-White-Box-Fan-with-Built-In-Carry-Handle-3733/100405665#product-overview |
+| Lasko Power Plus 20 in black (better) <br /> Look into adding ring on cheap one? Says improves velocity 20% | 2000  | 112 |  $30 https://www.homedepot.com/p/Lasko-20-in-Power-Plus-Box-Fan-B20540/300202629#product-overview |
+| Harbor Freight 30 in shop fan |  9000? | 216  | $100 on sale, $150 not on sale  | 
+
 ## Traditional vs. Roth vs. Taxable
 And if you want to crank the asset location discussion up to 11, the real answer is it depends! Spreadsheet provided though!  https://earlyretirementnow.com/2020/02/05/asset-location-do-...
 
