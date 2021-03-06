@@ -3,9 +3,9 @@
   * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
 
 ## 2020
-TODO: 
-  * 1040 5a, pensions and annuities of $37K. It's from the RIPC, but I only contributed 28K, and rolled over 8K of it...hmm.. = $37K. Maybe it doesn't matter? Taxable amount is $0, so I think I'm fine here, even though the value is wrong.
 
+
+1040 5a, pensions and annuities of $37K. It's from the RIPC, but I only contributed 28K, and rolled over 8K of it...hmm.. = $37K. Maybe it doesn't matter? Taxable amount is $0, so I think I'm fine here, even though the value is wrong.
 
 $25, Qualified Business Income? ~~Try to get that removed, not sure what from...~~ From REIT income :-(
 
