@@ -3,10 +3,7 @@
   * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
 
 ## 2020
-TODO: 
-  * Part III of 1099-B isn't filled out?
-  * Why no charitable contribution deductions? I think just at the threshold of $12,400 federal deduction: $9K state + $3k contributions
-  * Where is 1099-G values (Oregon tax return refund) supposed to go in tax return?
+
 
 
 $25, Qualified Business Income? ~~Try to get that removed, not sure what from...~~ From REIT income :-(
