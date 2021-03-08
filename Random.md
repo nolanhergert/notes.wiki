@@ -1,3 +1,12 @@
+## PCB Depaneling
+
+### Pneumatics
+Do I want a pneumatic foot switch, or a 12V or 120V electronic one that might wear out sooner, but allows for easy future automation of other projects (controlled by microcontroller).
+
+Easier to move a pedal around as well as extend the cord.
+
+
+
 ## T-Clock Date Format
 h:nn "WW"Wu.wi\n yyyy-mm-dd
 
