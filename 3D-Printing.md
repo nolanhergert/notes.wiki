@@ -103,6 +103,7 @@ Need a direct drive extruder and not bowden (long tube with pusher on the side o
   * Allows printing flexible filament easier
 
 ## CNC machine
+### 3018
 Excellent fairly cheap fixes for z-axis deflection. http://www.richardsenior.net/cnc3018pro/, https://web.archive.org/web/20210315234142/http://www.richardsenior.net/cnc3018pro/
   * Adds a sheet on the back
 
@@ -110,9 +111,16 @@ https://www.instructables.com/Upgrade-Your-CNC/
   * Add fan blades onto collet? Clever!
   * Do I need 300W or 500W spindle? Needs 48V power supply and speed controller. Seems only useful for aluminum. At that point, I think I'm ok shipping it out, right?
 
+Buster beagle 300W spindle mount adapter: https://www.thingiverse.com/thing:3717710
+>  Also updates the linear bearings inside it to take the rocking out of the part
+
 Great writeup on how Chinese CNC machines fail: https://www.cnc-step.com/infos/diy-hobby-cnc-router-kit/
 
-### Genmitsu 3018 Prover
+This guy doesn't like his small machine: https://www.youtube.com/watch?v=EaGFQ7M04Wo&list=LL&index=18
+
+
+
+#### Genmitsu 3018 Prover
 Thinking of going with this one. Upgrade to 20K rpm motor? https://www.sainsmart.com/products/genmitsu-gs-775m-20000rpm-775-cnc-spindle-motor-noise-suppression-compatible-with-3018-series. Probably not higher power though.
 
 > Unfortunately while you CAN machine aluminum with these, they’re certainly not designed to do so. Just take your finger and press it against a bit while it’s in the spindle and you’ll see what I mean. The small amount of deflection is pretty easy to overcome in wood, but since metal has no “give” it’s far more difficult.
