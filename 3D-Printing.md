@@ -103,7 +103,7 @@ Need a direct drive extruder and not bowden (long tube with pusher on the side o
   * Allows printing flexible filament easier
 
 ## CNC machine
-Excellent fairly cheap fixes for z-axis deflection. http://www.richardsenior.net/cnc3018pro/
+Excellent fairly cheap fixes for z-axis deflection. http://www.richardsenior.net/cnc3018pro/, https://web.archive.org/web/20210315234142/http://www.richardsenior.net/cnc3018pro/
   * Adds a sheet on the back
 
 https://www.instructables.com/Upgrade-Your-CNC/
