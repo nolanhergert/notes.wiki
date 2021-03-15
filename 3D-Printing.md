@@ -103,6 +103,9 @@ Need a direct drive extruder and not bowden (long tube with pusher on the side o
   * Allows printing flexible filament easier
 
 ## CNC machine
+Excellent fairly cheap fixes for z-axis deflection. http://www.richardsenior.net/cnc3018pro/
+  * Adds a sheet on the back
+
 https://www.instructables.com/Upgrade-Your-CNC/
   * Add fan blades onto collet? Clever!
   * Do I need 300W or 500W spindle? Needs 48V power supply and speed controller. Seems only useful for aluminum. At that point, I think I'm ok shipping it out, right?
@@ -117,6 +120,8 @@ Thinking of going with this one. Upgrade to 20K rpm motor? https://www.sainsmart
 > You generally have to take extremely fine cuts (think .01mm), and really slow speeds. This is fine if it’s just for a hobby something that time isn’t an issue, but if you’re trying to manufacture multiples of something it’ll be a trial of patience.
 
 > Now some things that can be done are an all metal spindle holder, upgrading to a router, linear rails on the X axis, and metal sides. Individually none of these are extremely expensive, but if you do them all your likely to find yourself in the neighborhood of a much larger machine price wise, with a machine that still only does an “ok” job of machining metal.
+
+
 
 ## Automated Pick and Place Machine
 Enthralled with them right now. Writing down some notes...
