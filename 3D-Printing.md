@@ -102,6 +102,13 @@ Need a direct drive extruder and not bowden (long tube with pusher on the side o
   * Allows you to not have PTFE tube against hotend
   * Allows printing flexible filament easier
 
+## CNC Software 
+### Fusion 360
+Using it for now. 
+
+Nesting / arrange in design space: https://www.youtube.com/watch?v=fFPKiWiQ7lc
+
+Only 2D contour allows you to leave tabs.
 ## CNC machine
 ### 3018
 Excellent fairly cheap fixes for z-axis deflection. http://www.richardsenior.net/cnc3018pro/, https://web.archive.org/web/20210315234142/http://www.richardsenior.net/cnc3018pro/
