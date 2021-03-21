@@ -1,3 +1,16 @@
+## FCC
+I'm not selling a submodule. I'm selling an entire thing. However, I don't need to test for intentional radiation since I'm using an ESP8266. Might need to test unintentional radiation though.
+  * However if used on a vehicle, then ok?
+
+It's here somewhere. USB frequency spectrum analyzer. Would like to try it out and see if the led strips and stuff emit any FCC-annoying radiation. https://transition.fcc.gov/Bureaus/Engineering_Technology/Documents/bulletins/oet63/oet63rev.pdf
+
+I think since the helmet project is exclusively on a vehicle, we're ok. However, should still look into it so it's not annoying.
+
+    (a) A digital device utilized exclusively in any transportation vehicle including motor vehicles and aircraft.
+
+More information from Sparkfun: https://www.sparkfun.com/tutorials/398
+
+
 ## PCB Depaneling
 
 ### Pneumatics
