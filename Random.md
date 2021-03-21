@@ -1,6 +1,8 @@
 ## FCC
 I'm not selling a submodule. I'm selling an entire thing. However, I don't need to test for intentional radiation since I'm using an ESP8266. Might need to test unintentional radiation though.
   * However if used on a vehicle, then ok?
+  * More on testing from Hackaday: https://hackaday.com/2016/09/19/preparing-your-product-for-the-fcc/
+  * Checking out EMC For Product Designers
 
 It's here somewhere. USB frequency spectrum analyzer. Would like to try it out and see if the led strips and stuff emit any FCC-annoying radiation. https://transition.fcc.gov/Bureaus/Engineering_Technology/Documents/bulletins/oet63/oet63rev.pdf
 
