@@ -2,6 +2,12 @@
   * Fidelity 401k: 1(866) 630-9722
   * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
 
+## HSA
+| Date | Name | Amount |
+| ---- | ---- | ------ |
+| March 2021 | Chalazion Surgery | $240.24 | 
+| March 2021 | Eye Drops for surgery | $12.92 | 
+
 ## 2020
 
 
