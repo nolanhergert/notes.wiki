@@ -55,6 +55,8 @@ Summarized pretty well here: https://www.fiphysician.com/planning-the-next-life-
   * Taxable accounts, heirs receive a stepped up basis
   * Traditional accounts, heirs need to pay income tax. But you can do tricks to spread it out.
 ### Zook and Zook Law
+https://hunter-zook-law-llc.mycase.com/
+
 By operation of law
   * Beneficiaries should know who they are.
   
