@@ -1,4 +1,8 @@
 ## Just Starting Resources
+
+
+### Oregon IDA
+
 _I think any Oregonian older than 12 with modest income would qualify for this program. It seems quite lucrative and educational, both for the giver (90% OR tax credit up to 5 million total https://oregonidainitiative.org/donateold/faq-for-donors/) and receiver (3 to 1 match on savings + educational classes https://oregonidainitiative.org/applicant-faqs/)_
 
 _https://oregonidainitiative.org/overview/_
@@ -14,6 +18,10 @@ _Reddix had finished her college degree from Portland State University and was w
 Classes and curriculum. 
   * https://financialeducationstandards.org/?page_id=98
   * Cool Native American one: https://www.firstnations.org/wp-content/uploads/publication-attachments/BNC_Instruct_5thEd_9-14-2016.pdf
+
+Merrill Edge transfer form? https://olui2.fs.ml.com/publish/content/application/pdf/GWMOL/Partial_Asset_Transfer_Authorization_Letter.pdf
+
+
 
 ## Financial Planning
 ### Optimal "Glidepath" Calculation
