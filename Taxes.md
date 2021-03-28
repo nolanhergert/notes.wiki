@@ -22,7 +22,7 @@ Did my short term capital gains harvesting get kiboshed by withdrawing 10K for a
 
 
 ### Bonuses needing 1099s
-  * Discover
+  * ~~Discover~~ (2019)
   * ~~First Tech~~
   * Bank of the West
   * ~~Columbia Bank~~
