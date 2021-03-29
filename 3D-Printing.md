@@ -67,6 +67,9 @@ Keywords:
   * CoreXY, linear rails
   * Does it heat up the *whole* bed, or just part of it?
 
+### Theory
+  * The illusion of speed. How fast you can **actually** print: https://projects.ttlexceeded.com/3dprinting_techniques.html
+
 ### Printer
 #### Creality CR-10 S5
 Recommended upgrades (read comments too) from Reddit: https://www.reddit.com/r/CR10/comments/b68x2d/so_im_thinking_about_getting_a_cr10_s5/
