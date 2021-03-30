@@ -56,6 +56,9 @@
   * Forward SMS messages
   * Cancel Parental Control on router for that device
   * Turn off alarms
+* On travel phone:
+  * Make sure it's using knowbot0, or set a password
+  * Forward important emails from nolan.hergert to knowbot0
 * Appropriate winter/summer clothes if necessary, ideally worn on plane.
 * Carry-on weight and quantity is underneath flight limit. 1 bag, 8kg/18lb is worst case I think.
 * Contacts / glasses
