@@ -58,10 +58,25 @@ Share about our team, what we are doing.
 
 Let them ask questions.
 
-  * What is const, what is static, etc.
   * Always have more material for the advanced folks. Don't want to make the job look basic (it isn't!)
   * Leave time at the end for questions.
   * No C++ for ipmctl.
+
+### Are they capable?
+#### Key concepts
+  * Null at end of string
+  * 
+
+https://replit.com/@nolanhergert/InterviewQs#main.c
+
+### Can I work with them?
+  * How do they think about clean and well-tested code? Do they think about edge cases?
+  * Find the bugs in this code. Kind of like Kelly's question of string reversal I guess?
+  * Can you describe a challenge you ran into with one of your projects? How did you overcome it?
+
+  * What is const, what is static, etc.
+  * 
+
 
 ## LED Diffusion
 Want to get good dispersion of light (can't see the light source) with a minimal of opaqueness/transmission.
