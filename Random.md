@@ -69,6 +69,8 @@ Let them ask questions.
 
 https://replit.com/@nolanhergert/InterviewQs#main.c
 
+Just talk about tradeoffs between linked lists and arrays? As a latency question
+
 ### Can I work with them?
   * How do they think about clean and well-tested code? Do they think about edge cases?
   * Find the bugs in this code. Kind of like Kelly's question of string reversal I guess?
