@@ -19,9 +19,9 @@ C clamps look annoying.
 
 Vice looks kind of ok too. https://www.injectionmolder.net/other_models.html
 ### Mixing
-Can be done by a mixing blade (knife?) that you mix with, then pull out through a slot to get rid of the joined plastic. https://www.injectionmolder.net/howitworks_mixmolder.html
+Can be done by a mixing blade (knife?) that you mix with, then pull out through a slot to remove the excess plastic. https://www.injectionmolder.net/howitworks_mixmolder.html
 
-Auger doesn't necessarily guarantee mixing. The Australian Precious Plastics injection machine (which has a proper squeezing injection auger) still has mixing issues. https://youtu.be/FWhIVFUPcBI?t=24
+Auger doesn't necessarily guarantee mixing. The Australian Precious Plastics injection machine (which has a proper squeezing injection auger) still has mixing issues. https://youtu.be/FWhIVFUPcBI
 
 Need vent holes and screwdriver slots on side perhaps for easier opening?
 ### Machines 
