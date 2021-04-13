@@ -1,4 +1,4 @@
-Not sure where my old health expenses went... the table.
+Not sure where my old health expenses went... the table. Still on old page?! Weird. https://nolanhergert.github.io/notes_old/everyday/hsa.html
 
 
 ## Vaccines
