@@ -5,6 +5,7 @@
   * 1 hour break on Mar 10
   * Left early at 3:30pm Mar 30 for robotics. 1 hour?
   * Left 1 hour early for robotics Apr 5.
+  * Biked to yearly checkup Apr 13, 3 hours?
 
 ## Career
 I want to do stuff that matters. That people will use. Trying to get links working on a doxygen pdf output that no one will read? Yeah, not my idea of a fun time.
