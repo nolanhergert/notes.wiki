@@ -1,3 +1,13 @@
+## Electronics Torture Chamber
+Want thermal cycling (freezing?), salt fog (salt won't evaporate normally). Thinking of just having a module in the freezer. 
+
+Aquarium atomizer ultrasonic. $10 with tricky driver circuit. Nice. 
+
+Don't need fast cycling, but why not. 
+  * Fan to the inside that cools the air
+  * Aluminum cpu liquid cooler heat exchanger to outside of container? Only turn on when need to cool it off and water is liquid. That'll be **really** fast. Can use atomizer too.
+
+
 ## Corrosion
 Nice paper: https://backend.orbit.dtu.dk/ws/portalfiles/portal/100370544/Corrosion_in_electronics.pdf
   * Several different types of corrosion.
