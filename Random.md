@@ -1,3 +1,9 @@
+## Corrosion
+Nice paper: https://backend.orbit.dtu.dk/ws/portalfiles/portal/100370544/Corrosion_in_electronics.pdf
+  * Several different types of corrosion.
+  * Metals have different inherent "voltages" to them. Adding a conductor to water allows them to conduct and do electrolysis over time, amongst other stuff.
+
+
 ## FCC
 I'm not selling a submodule. I'm selling an entire thing. However, I don't need to test for intentional radiation since I'm using an ESP8266. Might need to test unintentional radiation though.
   * However if used on a vehicle, then ok?
