@@ -7,6 +7,7 @@ Don't need fast cycling, but why not.
   * Fan to the inside that cools the air
   * Aluminum cpu liquid cooler heat exchanger to outside of container? Only turn on when need to cool it off and water is liquid. That'll be **really** fast. Can use atomizer too.
 
+Have wider container and place styrofoam or something in there as a platform for electronics and limit the amount of water needed.
 
 ## Corrosion
 Nice paper: https://backend.orbit.dtu.dk/ws/portalfiles/portal/100370544/Corrosion_in_electronics.pdf
