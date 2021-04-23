@@ -17,3 +17,6 @@ Why am I getting all huffy when certain <very good, more knowledge than me> cowo
   * I **do** wonder a bit why Intel only pays median. But money or fame doesn't come to mind immediately.
   * Threshold for hiring is fairly low for software, maybe HW too?
 
+For the near future:
+  * I really want to practice developing and thinking about practical unit tests. Getting paid is a nice bonus!
+  * 
