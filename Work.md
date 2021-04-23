@@ -9,4 +9,10 @@
   * Biked to lawyer for signing Apr 15. 1 hour
 
 ## Career
+Why am I getting all huffy when certain <very good, more knowledge than me> coworkers leave Intel?
+  * It doesn't make sense in my head why some talented people stay and others go. What do they know that I don't?
+  * I **do** wonder a bit why Intel only pays median. But money or fame doesn't come to mind immediately.
+  * Threshold for hiring is fairly low for software, maybe HW too?
+
+
 I want to do stuff that matters. That people will use. Trying to get links working on a doxygen pdf output that no one will read? Yeah, not my idea of a fun time.
