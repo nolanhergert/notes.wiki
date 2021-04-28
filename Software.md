@@ -1,2 +1,15 @@
+# Key Concepts
+## Version Control
+Most programmers in h.s. know this already. Really easy to detect differences in files.
+
+## Infrastructure as Code
+Container spec files allow you to easily version control your scriptable instructions for creating your containers. Easily change them and they will regenerate. No magic files or settings that no one knows where they are.
+
+## Continuous Integration
+Ensures master branch is always "green". A good amount of infrastructure goes into this. Show Quickbuild?
+  * Can run unit tests too, also have checklists for reviews.
+
+
+
 # Preventable bugs 
   * Backwards compatibility and forwards compatibility
