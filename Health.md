@@ -1,6 +1,8 @@
 Not sure where my old health expenses went... the table. Still on old page?! Weird. https://nolanhergert.github.io/notes_old/everyday/hsa.html
 
 ## HSA Expenses
+| Name | Date | Amount | EOB/Bill Uploaded? |
+| Vaccinations (TDAP, something II) | April 2021 | $105 | Yep! |
 
 ## Vaccines
 | Name  | Date  | Requirement  | 
