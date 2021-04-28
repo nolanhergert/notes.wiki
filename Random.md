@@ -2,11 +2,11 @@
 Want to:
   * Know better what technical people are looking for in a presentation.
   * Get honest immediate feedback on my presentation quality, determine how important it is to fix, and improve if necessary.
-  * Find out what I don't know about
+  * Find out what I don't know! Tiffany seems to have some opinions on this.
 
 Don't want to:
-  * Say lots about nothing.
-  * 
+  * Say lots about nothing that matters.
+  * Spend endless hours on improving the last 10% of speaking ability. I don't value it *that* much.
 
 ## Electronics Torture Chamber
 Want thermal cycling (freezing?), salt fog (salt won't evaporate normally). Thinking of just having a module in the freezer. 
