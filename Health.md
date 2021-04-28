@@ -2,7 +2,8 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
 
 ## HSA Expenses
 | Name | Date | Amount | EOB/Bill Uploaded? |
-| Vaccinations (TDAP, something II) | April 2021 | $105 | Yep! |
+|---|---|---|---|
+| Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 | Yep! |
 
 ## Vaccines
 | Name  | Date  | Requirement  | 
