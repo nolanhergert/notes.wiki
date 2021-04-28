@@ -1,3 +1,13 @@
+## Toastmasters (technical)
+Want to:
+  * Know better what technical people are looking for in a presentation.
+  * Get honest immediate feedback on my presentation quality, determine how important it is to fix, and improve if necessary.
+  * Find out what I don't know about
+
+Don't want to:
+  * Say lots about nothing.
+  * 
+
 ## Electronics Torture Chamber
 Want thermal cycling (freezing?), salt fog (salt won't evaporate normally). Thinking of just having a module in the freezer. 
 
