@@ -10,6 +10,21 @@ A good intro: https://www.thegamegal.com/2011/06/18/paper-telephone/
   * You want a detailed but interesting scene to start with. Just a word is boring
   * Now everyone receives a paper with just a drawing visible, and everyone writes the sentence that presumably could have led to that picture (usually with some humor thrown in). For example, Bob, given the above picture, might write this sentence underneath: “Once there was a family of tree huggers.” Then everyone folds over their paper so only the last sentence is visible and passes the paper to the right.
 
+### Trivia Murder Party 2
+Technically a trivia game, but quite well done, fun, and interactive.
+
+### Drawdio
+Guessing drawings game.
+
+### FRC game
+3 random interesting facts about a few people. Then others guess who they correspond to? Forget how it was done exactly.
+
+### Red black game
+It's really only for life coaching stuff. But it was interesting.
+https://cameronfreeman.com/personal/confessions-cult-leader-lifestream-seminar-experience/confessions-cult-leader-day-lifestream-basic-seminar-5/
+
+https://cameronfreeman.com/personal/confessions-cult-leader-lifestream-seminar-experience/
+
 ## Toastmasters (technical)
 Want to:
   * Know better what technical people are looking for in a presentation.
