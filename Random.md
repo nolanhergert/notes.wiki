@@ -1,3 +1,15 @@
+## Games
+What are some good people games?
+
+### Paper Telephone
+("v neck belly shirt" from college)
+
+https://drawphone.tannerkrewson.com/ is one online version of it.
+
+A good intro: https://www.thegamegal.com/2011/06/18/paper-telephone/
+  * You want a detailed but interesting scene to start with. Just a word is boring
+  * Now everyone receives a paper with just a drawing visible, and everyone writes the sentence that presumably could have led to that picture (usually with some humor thrown in). For example, Bob, given the above picture, might write this sentence underneath: “Once there was a family of tree huggers.” Then everyone folds over their paper so only the last sentence is visible and passes the paper to the right.
+
 ## Toastmasters (technical)
 Want to:
   * Know better what technical people are looking for in a presentation.
