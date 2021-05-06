@@ -14,6 +14,7 @@ https://www.doctorofcredit.com/penfed-pathfinder-rewards-card-relaunches-as-visa
 ### Bank of America
 It's not worth it for me with $2K **annual** everyday spend to work hard for 2.6% cash back (Platinum rewards) with the Bank of America Premium Rewards card ($95 annual fee) and the Platinum Honors level with a large Merrill Edge account.
   * Sure, stick with it for one year, but then cancel and go back to normal Fidelity. Not worth the $95 annual fee, and signing up for the travel rewards card (also 2.625%) has no signup bonus and is only worth $30 at my spending levels.
+  * $100 extra for incidental **airline** travel expenses and $100 for TSA+ (not worth it for me)
 
 ### Discover Debit
 Alerts page is here: https://bank.discover.com/bankac/alerts/enroll
