@@ -52,3 +52,4 @@ Something that's a good start/concept for asset location tradeoffs: https://obse
 
 ### Appetite
   * Why couldn't I get enough of barbecue chips two months ago but now can't really stand them?! Weird. It'll probably come back soon.
+    * <6 months later> Nope!
