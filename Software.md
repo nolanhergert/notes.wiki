@@ -11,5 +11,7 @@ Ensures master branch is always "green". A good amount of infrastructure goes in
 
 
 
-# Preventable bugs 
+# Preventable/Predictable bugs 
   * Backwards compatibility and forwards compatibility
+    * If something is optional, are you testing that it is able to be optional?
+    * 
