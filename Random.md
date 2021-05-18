@@ -1,3 +1,8 @@
+## Tape
+Specifically gaffers tape is nice.
+
+Trying out P-665W Shurtape ($25/roll) and Pro Gaff gaffers tape ($20/roll).
+
 ## Keyfob repeater security
 https://hackaday.com/2017/04/27/stealing-cars-for-20-bucks/
 
