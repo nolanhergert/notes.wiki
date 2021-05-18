@@ -3,6 +3,8 @@ Specifically gaffers tape is nice.
 
 Trying out P-665W Shurtape ($25/roll) and Pro Gaff gaffers tape ($20/roll).
 
+Duct tape is sticky for a while, but isn't great for the long term. Leaves residue and degrades fairly quickly.
+
 ## Keyfob repeater security
 https://hackaday.com/2017/04/27/stealing-cars-for-20-bucks/
 
