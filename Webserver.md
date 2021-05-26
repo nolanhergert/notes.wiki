@@ -1,6 +1,10 @@
 ## The Immigrant Story
 Watchdog timer for mysql? Really, I'd like a lower ram version. Why does it take so much RAM? Especially if so much of our stuff is cached and *not* in mysql? Weird.
 
+Digital Ocean's recommendations on load testing tools: https://www.digitalocean.com/community/tutorials/an-introduction-to-load-testing
+
+  * They don't recommend turning on swap for SSDs for making them last longer
+
 
 
 As proxy for performance improvements apparently.
