@@ -6,6 +6,7 @@
 ## Destinations
   * Old list: https://nolanhergert.github.io/notes_old/home/travel.html
   * The Enchantments? (outside of Seattle) https://www.earthtrekkers.com/how-to-hike-the-enchantments-in-one-day/
+  * Oregon Coast: God's Thumb (muddy but nice view)
 ## Checklist
 
 * One bag checklist: https://www.onebag.com/list.html, maybe Doomsday Prepping for less crazy folk: http://lcamtuf.coredump.cx/prep/, doomsday_prepping_for_less_crazy_folk.pdf
