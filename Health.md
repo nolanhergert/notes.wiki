@@ -3,6 +3,7 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
 ## HSA Expenses
 | Name | Date | Amount | EOB/Bill Uploaded? |
 |---|---|---|---|
+| Dental Cleaning | May 2021 | $17.10 | Yes |
 | Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 | Yep! |
 
 ## Vaccines
