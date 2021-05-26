@@ -1,4 +1,8 @@
 ## The Immigrant Story
+Watchdog timer for mysql? Really, I'd like a lower ram version. Why does it take so much RAM? Especially if so much of our stuff is cached and *not* in mysql? Weird.
+
+
+
 As proxy for performance improvements apparently.
 
 Currently have WP Rocket set up minifying and combining all CSS and JS files into one. I'm seeing some sequentialness in the responses from the server.
