@@ -1,3 +1,8 @@
+## RIPC Rollover
+Now can do it through the Bank of America app! Leaving it installed. Soon can do it through the Merrill Edge app directly. Pretty straightforward!
+
+If it doesn't work out, you can stop by a Merrill Lynch branch with an in-person cashier. Otherwise mail to the address "Darrell Member" sent to you in email
+
 ## Risk-Adjusted Return
 Sharpe ratio considers upside volatility the same as downside volatility, and calls them both risk! Weird. I would use a different measure of risk entirely, but if you just want to measure downside volatility, the Sortino Ratio can help you out.
 
