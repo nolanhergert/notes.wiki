@@ -1,4 +1,8 @@
+## Risk-Adjusted Return
+Sharpe ratio considers upside volatility the same as downside volatility, and calls them both risk! Weird. I would use a different measure of risk entirely, but if you just want to measure downside volatility, the Sortino Ratio can help you out.
+
 ## Just Starting Resources
+<Fill out>
 
 
 ### Oregon IDA
