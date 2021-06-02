@@ -7,9 +7,14 @@ Run through checklist beforehand.
 My referral link: https://www.sofi.com/invite/personal-loans/?gcp=f631e67a-5c46-440c-8890-b78545f10a5e
 
 ## Cards
+
 ### PenFed
 $425 back + $100 airline incidental fee credit. Wait for airline trip?
 https://www.doctorofcredit.com/penfed-pathfinder-rewards-card-relaunches-as-visa-with-50000-point-bonus/
+
+### USBank
+Central billing blah blah. 
+Ticket number is 210602143941
 
 ### Bank of America
 It's not worth it for me with $2K **annual** everyday spend to work hard for 2.6% cash back (Platinum rewards) with the Bank of America Premium Rewards card ($95 annual fee) and the Platinum Honors level with a large Merrill Edge account.
