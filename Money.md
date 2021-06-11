@@ -1,6 +1,11 @@
 ## Leverage
 If you can handle 100% in stocks, why not 101%?
 
+Matt uses IBKR <PRO>, at prime (currently 0.3%) plus 1.5%. IBKR lite is +2.5%. No monthly payment required. Just margin call opportunity.
+  * However, IBKR PRO seems to be basically $10 maintenance fee monthly. However, at loans not much more than $10K it makes sense to go with IBKR pro, at least with current interest rates.
+
+Still want to read a little bit on proper amount of leverage more before jumping in. 
+
 ## RIPC Rollover
 Now can do it through the Bank of America app! Leaving it installed. Soon can do it through the Merrill Edge app directly. Pretty straightforward!
 
