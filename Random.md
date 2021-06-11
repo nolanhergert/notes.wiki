@@ -1,3 +1,6 @@
+## Electrical
+The Hall sensor will outlast <a microswitch> in an application where the switching events number in the millions. However, a simple static discharge will destroy it at once.
+
 ## Tape
 Specifically gaffers tape is nice.
 
