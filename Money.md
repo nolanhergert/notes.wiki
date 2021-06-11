@@ -1,3 +1,6 @@
+## Leverage
+If you can handle 100% in stocks, why not 101%?
+
 ## RIPC Rollover
 Now can do it through the Bank of America app! Leaving it installed. Soon can do it through the Merrill Edge app directly. Pretty straightforward!
 
