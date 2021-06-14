@@ -16,6 +16,7 @@
 ### Fit
 #### Didn't try
   * Matrix
+  * Tesla dual motor, just for fun
 #### Good
   * Honda Fit, both gens I think. But require moving rear view mirror
   * Civic N-1, at least cockpit was good enough
