@@ -1,13 +1,29 @@
 ## New Car
 ### Requirements
-  * A/C
-  * Windshield wiper frequency. Should have more than just 4 positions, ideally automatic
+  * Inspection for accurate pricing
+  * A/C for passenger conversations
+  * Windshield wiper frequency. Should have two intermittent settings, ideally adjusted for speed too. Ideally automatic
   * 4-door, not 2-door
+  * Seat 4 of me in every seat (enough head room and space)
 ### Niceties
   * Leather
   * Sunroof
+### Ok
+  * Don't care *that* much about salvage or not. Need to have a good story though.
 ### Don't Want
-  * Air suspension
+  * Air/pneumatic suspension. A pain when they leak, can't rely on springs anymore.
+
+### Fit
+#### Didn't try
+  * Matrix
+#### Good
+  * Honda Fit, both gens I think. But require moving rear view mirror
+  * Civic N-1, at least cockpit was good enough
+  * C-Max, Focus
+
+#### Bad
+  * Scion xA (couldn't adjust steering wheel), Nissan Versa (can't lower seat enough), Mazda 3 (too low roof)
+  * Prius N and N-1, Civic N, Accord N & N-1, Corolla (back seat not tall enough), Avalon
 
 ## Ford Focus 2001
 Old notes on conditions and things wrong: https://nolanhergert.github.io/notes_old/home/cars.html#ford_focus_automatic_zx3
