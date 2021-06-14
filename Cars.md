@@ -1,5 +1,25 @@
+## New Car
+### Requirements
+  * A/C
+  * Windshield wiper frequency. Should have more than just 4 positions, ideally automatic
+  * 4-door, not 2-door
+### Niceties
+  * Leather
+  * Sunroof
+### Don't Want
+  * Air suspension
+
 ## Ford Focus 2001
 Old notes on conditions and things wrong: https://nolanhergert.github.io/notes_old/home/cars.html#ford_focus_automatic_zx3
+
+  * No headliner, rear wheel cover removed due to some mold
+  * Surface rust on rear frame
+  * Creaky in some spots, to be expected
+  * Slight brake squeak in back brakes
+  * Headlights flicker a little when idle. Idle is slightly too low perhaps / slight friction in inverter. But it hasn't gotten worse over three years.
+  * Left seat (thing to tip seat forward) is missing
+
+Should I say all this?
 
 | When?       | How Much? | What? |
 |-------------|-----------|-------|
