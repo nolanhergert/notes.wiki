@@ -6,7 +6,7 @@
   * 4-door, not 2-door
   * Seat 4 of me in every seat (enough head room and space)
 ### Niceties
-  * Leather
+  * Leather, black seats, fairly firm, right?
   * Sunroof
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
