@@ -7,9 +7,9 @@
   * Seat 4 of me in every seat (enough head room and space)
 ### Niceties
   * Leather, black seats, fairly firm, right?
-  * Sunroof
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
+  * Sunroof. But might cause extra moisture in car?
 ### Don't Want
   * Air/pneumatic suspension. A pain when they leak, can't rely on springs anymore.
 
