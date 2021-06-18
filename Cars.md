@@ -1,12 +1,13 @@
 ## New Car
 ### Requirements
-  * Inspection for accurate pricing
+  * Mechanic's inspection for accurate pricing
   * A/C for passenger conversations
   * Windshield wiper frequency. Should have two intermittent settings, ideally adjusted for speed too. Ideally automatic
   * 4-door, not 2-door
   * Seat 4 of me in every seat (enough head room and space)
 ### Niceties
   * Leather, black seats, fairly firm, right?
+  * Automatic lane keeping, either built-in or with Comma. _How much extra would I pay for this though?_
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
   * Sunroof. But might cause extra moisture in car?
