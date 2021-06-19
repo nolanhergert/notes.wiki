@@ -26,6 +26,8 @@ Auger doesn't necessarily guarantee mixing. The Australian Precious Plastics inj
 Need vent holes and screwdriver slots on side perhaps for easier opening?
 ### Machines 
 Most are small shot size. However, can shoot inner and then outer to get around that. (need two molds though)
+
+Great notes on realistic expectations and what machines to look for. https://www.manninginnovations.com/faq
 #### Beagle 
 $200 with not much assembly either! 
 #### Model 150A
