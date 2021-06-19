@@ -1,5 +1,6 @@
 ## OOO 
-  * 4 hour break morning of June 16.
+  * 5 hour break June 18 (Tree to Tree)
+  * 4 hour break morning of June 16 (try out tesla, repair car)
   * 1.5 hour break June 10. Didn't get great sleep last night (up until 1), so needed to nap.
   * 2 hour break Mar 23. Picked up new laptop!
   * .5 day afternoon for break on Feb 2 
