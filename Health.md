@@ -3,11 +3,13 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
 Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
 
 ## HSA Expenses
-| Name | Date | Amount | EOB/Bill Uploaded? |
+| Name | Date | Amount | EOB & Bill Uploaded? |
 |---|---|---|---|
+| NW Urology (initial exam) | June 21 2021 | $324.10 | Yes |
 | Dental Cleaning | May 2021 | $17.10 | Yes |
 | Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 | Yep! |
-| NW Urology (initial exam) | June 21 2021 | $324.10 | Yes |
+| Chalazion Removal (Finley) | Mar 2021 | $240.24 | Yes |
+
 
 ## Vaccines
 | Name  | Date  | Requirement  | 
