@@ -7,7 +7,8 @@
   * Seat 4 of me in every seat (enough head room and space)
 ### Niceties
   * Leather, black seats, fairly firm, right?
-  * Automatic lane keeping, either built-in or with Comma. _How much extra would I pay for this though?_
+  * Automatic lane keeping, either built-in or with Comma. _How much extra would I be willing to pay for this though? (need to buy a recently made vehicle)_
+  * Comfortable to full recline in. Remove the headrest.
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
   * Sunroof. But might cause extra moisture in car?
