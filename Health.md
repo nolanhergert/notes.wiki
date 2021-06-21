@@ -1,11 +1,13 @@
 Not sure where my old health expenses went... the table. Still on old page?! Weird. https://nolanhergert.github.io/notes_old/everyday/hsa.html
 
+Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
+
 ## HSA Expenses
 | Name | Date | Amount | EOB/Bill Uploaded? |
 |---|---|---|---|
 | Dental Cleaning | May 2021 | $17.10 | Yes |
 | Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 | Yep! |
-| NW Urology (initial exam) | $324.10 | Yes |
+| NW Urology (initial exam) | June 21 2021 | $324.10 | Yes |
 
 ## Vaccines
 | Name  | Date  | Requirement  | 
