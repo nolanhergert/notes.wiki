@@ -18,6 +18,9 @@ Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
 | Hepatitis A #2  | Apr 13 2021   | A year after #1 (two years) |
 | Hepatitis A #1  | June? 2019 (before Japan/Korea trip)  |   |
 
+## Rosacea
+Previous prescription was doxycycline monohydrate and some of metro cream
+
 ## Cancer
 ### Questions for Dr. Janoff
   * Shouldn't I get an MRI/CT scan soon to see if it spread?
