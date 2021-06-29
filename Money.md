@@ -5,6 +5,7 @@
   * Try "hacking" her account from your phone or laptop? (try copying cookie too?) Might want to set up one-time passcode to phone too
   * Pretty easy access to Merrill from BOfA, good and bad
 
+### Todo
 - [ ] Double check investment choices with Levi and maybe investment club
 
 
