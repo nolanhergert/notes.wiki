@@ -1,3 +1,14 @@
+## Aunt Sandi
+  * Show portfolio visualizer of short term dips and stuff for different asset classes
+  * She is welcome to ask questions at any point in the future. Increase risk too (although not really necessary for her), or try a little bit of risk with some of the money
+  * She can definitely understand it. Just keep asking questions. Thankfully it's pretty simple too.
+  * Try "hacking" her account from your phone or laptop? (try copying cookie too?) Might want to set up one-time passcode to phone too
+  * Pretty easy access to Merrill from BOfA, good and bad
+
+
+### What Helped
+  * Do little steps at a time. No need to put everything in at once
+
 ## Leverage
 If you can handle 100% in stocks, why not 101%?
 
