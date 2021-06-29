@@ -4,7 +4,7 @@
   * She can definitely understand it. Just keep asking questions. Thankfully it's pretty simple too. I really like portfolio visualizer, and you can test out the performance of funds there too if you want.
   * Try "hacking" her account from your phone or laptop? (try copying cookie too?) Might want to set up one-time passcode to phone too
   * Pretty easy access to Merrill from B of A, good and bad
-  * How does Merrill Make Money? 
+  * How does Merrill make money? 
     * Advisory fees of 1% AUM = $3K/year
     * Mutual funds, but can't find any
     * Lending out shares, pretty small
