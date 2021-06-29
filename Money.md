@@ -1,9 +1,9 @@
 ## Aunt Sandi
-  * Show portfolio visualizer of short term dips and stuff for different asset classes
+  * Show portfolio visualizer of short term dips and stuff for different asset classes. [https://www.portfoliovisualizer.com/backtest-asset-class-allocation?s=y&mode=1&timePeriod=4&startYear=1991&firstMonth=1&endYear=2021&lastMonth=12&calendarAligned=true&includeYTD=false&initialAmount=10000&annualOperation=0&annualAdjustment=0&inflationAdjusted=true&annualPercentage=0.0&frequency=4&rebalanceType=1&absoluteDeviation=5.0&relativeDeviation=25.0&benchmark=VFINX&portfolioNames=false&portfolioName1=Portfolio+1&portfolioName2=Portfolio+2&portfolioName3=Portfolio+3&asset1=TreasuryBills&allocation1_1=100&asset2=IntermediateTreasury&allocation2_2=100&asset3=LongTreasury&allocation3_3=100](4 Different Asset Classes)
   * She is welcome to ask questions at any point in the future. Increase risk too (although not really necessary for her), or try a little bit of risk with some of the money
-  * She can definitely understand it. Just keep asking questions. Thankfully it's pretty simple too.
+  * She can definitely understand it. Just keep asking questions. Thankfully it's pretty simple too. I really like portfolio visualizer, and you can test out the performance of funds there too if you want.
   * Try "hacking" her account from your phone or laptop? (try copying cookie too?) Might want to set up one-time passcode to phone too
-  * Pretty easy access to Merrill from BOfA, good and bad
+  * Pretty easy access to Merrill from B of A, good and bad
 
 ### Todo
 - [ ] Double check investment choices with Levi and maybe investment club
