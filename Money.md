@@ -12,6 +12,12 @@
 ### What Helped
   * Do little steps at a time. No need to put everything in at once
 
+### Interesting Points
+  * How does Merrill Make Money? 
+    * Advisory fees of 1% AUM = $3K/year
+    * Mutual funds, but can't find any
+    * Lending out shares, pretty small 
+
 ## Leverage
 If you can handle 100% in stocks, why not 101%?
 
