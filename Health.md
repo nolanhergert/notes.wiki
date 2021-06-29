@@ -2,6 +2,8 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
 
 Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
 
+Blood work is on Ledger Google sheet
+
 ## HSA Expenses
 | Name | Date | Amount | EOB & Bill Uploaded? |
 |---|---|---|---|
