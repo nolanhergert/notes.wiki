@@ -1,3 +1,16 @@
+
+
+## Monetary Sequence of Events
+| Date | Description |
+| --- | --- |
+| June 2021 | After contributions of ~5K/mo, NW is solid |
+| Jan 2020 | Got out of bonds too early for Corona crash. See https://nolanhergert.github.io/notes_old/money/timing.html |
+| ?? | FI (for a late 20s dude living like a college student, not so hard) |
+| Jan 2017 | First talked with Jeff Eischen. NW = ~20K all in bonds, soon transitioned to stocks |
+| Jan 1 2016 | Paid off all loans! (~$10K to G&G I think) |
+| July 2015 | Started work at Intel! |
+
+
 ## Aunt Sandi
   * Show portfolio visualizer of short term dips and stuff for different asset classes. [4 Different Asset Classes](https://www.portfoliovisualizer.com/backtest-asset-class-allocation?s=y&mode=1&timePeriod=4&startYear=1991&firstMonth=1&endYear=2021&lastMonth=12&calendarAligned=true&includeYTD=false&initialAmount=10000&annualOperation=0&annualAdjustment=0&inflationAdjusted=true&annualPercentage=0.0&frequency=4&rebalanceType=1&absoluteDeviation=5.0&relativeDeviation=25.0&benchmark=VFINX&portfolioNames=false&portfolioName1=Portfolio+1&portfolioName2=Portfolio+2&portfolioName3=Portfolio+3&asset1=TreasuryBills&allocation1_1=100&asset2=IntermediateTreasury&allocation2_2=100&asset3=LongTreasury&allocation3_3=100)
   * She is welcome to ask questions at any point in the future. Increase risk too (although not really necessary for her), or try a little bit of risk with some of the money
