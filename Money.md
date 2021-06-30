@@ -3,7 +3,7 @@
 ## Monetary Sequence of Events
 | Date | Description |
 | --- | --- |
-| June 2021 | After contributions of ~5K/mo, NW is solid |
+| June 2021 | After contributions of most of paycheck other than $1K/mo into stocks, NW is a lot. Too much? IDK |
 | Jan 2020 | Got out of bonds too early for Corona crash. See https://nolanhergert.github.io/notes_old/money/timing.html |
 | ?? | FI (for a late 20s dude living like a college student, not so hard) |
 | Jan 2017 | First talked with Jeff Eischen. NW = ~20K all in bonds, soon transitioned to stocks |
