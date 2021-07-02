@@ -12,6 +12,8 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Microspheres for diffusion
   * Electronics market
   * Manufacturing line somewhere?
+### JLCPCB
+  * How do they trim all the individual boards down to a good looking edge? That's a lot of work!
 
 ## Destinations
   * Old list: https://nolanhergert.github.io/notes_old/home/travel.html
