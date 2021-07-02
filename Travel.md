@@ -1,3 +1,10 @@
+## Off-Grid Communication
+
+  * I found these earlier. Bluetooth + ???? adapters for your phone. The only benefit for these over walkie talkies is that if the person falls / can't communicate, it is always sending out a GPS fix. However, just have a tie for the walkie talkie around the person and you should be fine. 
+    * Continuous GPS transmit seems like it'll drain the battery faster.
+
+See Mark Ocker's email with you about walkie talkies. I prefer them...
+
 ## Gorge Trails
   * Christopher G. liked Munra Point
 
