@@ -10,6 +10,8 @@
 | Jan 1 2016 | Paid off all loans! (~$10K to G&G I think) |
 | July 2015 | Started work at Intel! |
 
+## Should I continue to do a Traditional <retirement savings plan>?
+Fairly high tax bracket now, so I get good tax deductions going in. However by 60 that will grow to a lot of taxable income money! However, if you have a low income ("FI") phase at some point, then you can do Traditional->Roth conversions in a lower tax bracket and access your contributions after 5 years. And if you don't have contributions, then paying taxes isn't so bad, right?
 
 ## Aunt Sandi
   * Show portfolio visualizer of short term dips and stuff for different asset classes. [4 Different Asset Classes](https://www.portfoliovisualizer.com/backtest-asset-class-allocation?s=y&mode=1&timePeriod=4&startYear=1991&firstMonth=1&endYear=2021&lastMonth=12&calendarAligned=true&includeYTD=false&initialAmount=10000&annualOperation=0&annualAdjustment=0&inflationAdjusted=true&annualPercentage=0.0&frequency=4&rebalanceType=1&absoluteDeviation=5.0&relativeDeviation=25.0&benchmark=VFINX&portfolioNames=false&portfolioName1=Portfolio+1&portfolioName2=Portfolio+2&portfolioName3=Portfolio+3&asset1=TreasuryBills&allocation1_1=100&asset2=IntermediateTreasury&allocation2_2=100&asset3=LongTreasury&allocation3_3=100)
