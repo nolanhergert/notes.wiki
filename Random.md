@@ -1,3 +1,6 @@
+## Shenzhen
+Stuff from the Shenzhen market (with a little bit of bargaining) is 1/2 off the Aliexpress price usually: https://shift.newco.co/2016/10/13/what-50-buys-you-at-huaqiangbei-the-worlds-most-fascinating-electronic-market/
+
 ## Electrical
 The Hall sensor will outlast <a microswitch> in an application where the switching events number in the millions. However, a simple static discharge will destroy it at once.
 
