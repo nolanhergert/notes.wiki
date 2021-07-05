@@ -1,3 +1,15 @@
+## Intel Optane
+I was listening to Brendan Gregg talk about the future of performance technologies and he didn't have a lot of good stuff to say about Optane / 3D XPoint except it can scale to large storage sizes and might act as a good hard drive cache :)
+
+So, to defend that:
+  * Cost: PMem needs to meet or beat DDR/Flash on price/(performance or size) to get large adoption. Not sure if it's there or not.
+  * It won't beat DDR on latency and bandwidth, true. However, DDR loses info on <accidental> loss of power. Some companies will opt for a battery / supercapacitor / diesel generator and finish the flush to existing <flash/HD> disks, not sure how much that costs, but it's a higher performance option. Others might opt for Optane, with enough comparable speed and persistence.
+  * Close to DRAM performance at a higher density at a cheaper price point
+
+At the end of the day, you *don't know* as a company if it will work out! You need large groups of people to risk a lot of money wisely to determine if it's worth doing! Otherwise, it won't get invented/done!
+
+
+
 ## Editing PDFs
 Inserting pages is kind of ok with Linux tools (pdf shuffler). But requires you to have it in PDF format already.
 
