@@ -12,6 +12,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Microspheres for diffusion
   * Electronics market
   * Manufacturing line somewhere?
+  * Read Hacker Trip To China: https://httc.miraheze.org/wiki/HTTC2021 (plus older one for notes). Can't swing the vacation days at this time, but maybe another time.
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work!
 
