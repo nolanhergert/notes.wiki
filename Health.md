@@ -27,6 +27,14 @@ Previous prescription was doxycycline monohydrate and some of metro cream
 ### Questions for Dr. Janoff
   * Shouldn't I get an MRI/CT scan soon to see if it spread?
 
+### Sugar Accelerates Cancer Growth?
+Mayo: No. But don't abuse it.
+> But giving more sugar to cancer cells doesn't make them grow faster. Likewise, depriving cancer cells of sugar doesn't make them grow more slowly.
+  * https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/cancer-causes/art-20044714#:~:text=Myth%3A%20People%20who%20have%20cancer,sugar%20(glucose)%20for%20energy.
+  * https://news.cancerresearchuk.org/2020/10/20/sugar-and-cancer-what-you-need-to-know/
+
+Study on rats: "No", but sugary drinks (glucose + fructose) do! https://www.medicalnewstoday.com/articles/324773
+
 
 ## Resuscitation
 
