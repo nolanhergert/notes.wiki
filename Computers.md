@@ -1,5 +1,5 @@
 ## Intel Optane
-I was listening to Brendan Gregg talk about the future of performance technologies and he didn't have a lot of good stuff to say about Optane / 3D XPoint except it can scale to large storage sizes and might act as a good hard drive cache :)
+I was listening to Brendan Gregg talk about the future of performance technologies and he didn't have a lot of good stuff to say about Optane / 3D XPoint except it can scale to large storage sizes and might act as a good hard drive cache :) https://youtu.be/5nN1wjA_S30?t=1090
 
 So, to defend that:
   * Cost: PMem needs to meet or beat DDR/Flash on price/(performance or size) to get large adoption. Not sure if it's there or not.
