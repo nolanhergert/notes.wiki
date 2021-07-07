@@ -115,6 +115,9 @@ With a light amount of NaCl:
   * Sinks: Styrene (clear packaging material, think Harbor Freight), PETG (3D printing material)
 
 ## Phone
+### 4G Flip Phone for G&G
+  * Alcatel Go Flip 3 / V seem good. $50 new, but maybe breaks easily?
+  * There's a tougher phone, Sonim XP3
 ### Tello
 Voicemail setup, just enter your phone number in the voicemail field instead of *86? https://help.ting.com/hc/en-us/community/posts/115009509208-Voice-mail-The-feature-code-is-not-valid-
 
