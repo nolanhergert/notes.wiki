@@ -1,3 +1,8 @@
+## On Marriage or not
+Lots of family and friends recommend marriage, or ask how that is going. Right now (July 2021) I'm currently distracted by work, led strip controller, and hiking. It feels like I might be screwing something up, but I'm not immediately drawn to being in a relationship! It's gotta be pretty compatible over the long term!
+
+As Mark O. was saying, "I know people happily married, people unhappily married, people happily single, people unhappily single!"
+
 ## Advice from Two Cents
 Hard to believe this was 14 years ago today. Look at those serious faces!  😂  But, in actual seriousness, we are incredibly lucky that our relationship has gotten consistently better over time. I'm not saying it didn't feel like we did the one step forward two steps back dance now and then. Trust me, we've been through some intensely challenging seasons. But thankfully through a combo of luck and consistent work we've somehow managed to maintain a strong friendship and partnership. Now, I'm not about to frame us as some sort of relationship gurus. I feel like the MINUTE you do that, you are asking for trouble. But I'm happy to share a few things that have been amazing foundation-builders for us. 
 1. Counseling. Constantly. Seriously. Even in the easier seasons. That's when you actually get to the deep stuff because you're not distracted by the fight-of-the-week. 
