@@ -1,3 +1,9 @@
+## Epoxy casting
+  * Should be at least 60F for low bubbles and good cure. (bring it inside)
+  * Best debubbling with pressure pot. Can make with Harbor Freight paint pot
+
+
+
 ## Shenzhen
 Stuff from the Shenzhen market (with a little bit of bargaining) is 1/2 off the Aliexpress price usually: https://shift.newco.co/2016/10/13/what-50-buys-you-at-huaqiangbei-the-worlds-most-fascinating-electronic-market/
 
