@@ -118,6 +118,9 @@ With a light amount of NaCl:
 ### 4G Flip Phone for G&G
   * Alcatel Go Flip 3 / V seem good. $50 new, but maybe breaks easily?
   * There's a tougher phone, Sonim XP3
+### Coverage Map
+https://www.comparecellular.com/coverage-maps/verizon-wireless-coverage-map/
+  * Then sub-select on the map itself to see other providers
 ### Tello
 Voicemail setup, just enter your phone number in the voicemail field instead of *86? https://help.ting.com/hc/en-us/community/posts/115009509208-Voice-mail-The-feature-code-is-not-valid-
 
