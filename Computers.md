@@ -3,7 +3,7 @@ I was listening to Brendan Gregg talk about the future of performance technologi
 
 So, to defend that:
   * Cost: PMem needs to meet or beat DDR/Flash on price/(performance or size) to get large adoption. Not sure if it's there or not.
-  * It won't beat DDR on latency and bandwidth, true. However, DDR loses info on <accidental> loss of power. Some companies will opt for a battery / supercapacitor / diesel generator and finish the flush to existing <flash/HD> disks, not sure how much that costs, but it's a higher performance option. Others might opt for Optane, with enough comparable speed and persistence.
+  * It won't beat DDR on latency and bandwidth, true. However, DDR loses info on <accidental> loss of power. Some companies will opt for a battery / supercapacitor / diesel generator and finish the cache flush, not sure how much that costs (apparently high enough to not require it for all NVDIMM platforms https://www.usenix.org/system/files/login/articles/login_summer17_07_rudoff.pdf), but it's a higher performance option. Others might opt for Optane, with enough comparable speed and persistence, but more annoying flush issues.
   * Close to DRAM performance at a higher density at a cheaper price point
 
 At the end of the day, you *don't know* as a company if it will work out! You need large groups of people to risk a lot of money wisely to determine if it's worth doing! Otherwise, it won't get invented/done!
