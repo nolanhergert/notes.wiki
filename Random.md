@@ -1,3 +1,6 @@
+## Video Recording
+Audio with Moto G6 and headset works great. Now for video...
+
 ## Epoxy casting
   * Should be at least 60F for low bubbles and good cure. (bring it inside)
   * Best debubbling with pressure pot. Can make with Harbor Freight paint pot
