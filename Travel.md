@@ -6,6 +6,7 @@ I've tried working *remote*ly before, and my brain takes a few days to settle do
   * Good internet
     * Not always needed, but sometimes need to remote into a system
     * Wifi can be unreliable or not allowed. Getting a data plan is a game changer here though, and fairly cheap for 25GB of data or whatever. For $30/mo with cancellation!
+    * Might want a high gain usb antenna just in case. But if you're in an apartment complex, maybe direct routed is better?
   * Good-ish monitor. Work at a university or local library and plug in.
   * Food. Rent out an apartment for a month+, comes with fridge and laundry machine, food prep, utensils, etc. Knife and cutting board? Maybe just ask
   * Visit the apartments before signing.
