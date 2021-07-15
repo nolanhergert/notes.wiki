@@ -1,3 +1,16 @@
+## Slow Travel
+### While working
+I've tried working *remote*ly before, and my brain takes a few days to settle down. I think if I know I can spend a month in the same place, then it might work! Walk/jog a new route every evening.
+
+  * Comfortable and varied seating
+  * Good internet
+    * Not always needed, but sometimes need to remote into a system
+    * Wifi can be unreliable or not allowed. Getting a data plan is a game changer here though, and fairly cheap for 25GB of data or whatever. For $30/mo with cancellation!
+  * Good-ish monitor. Work at a university or local library and plug in.
+  * Food. Rent out an apartment for a month+, comes with fridge and laundry machine, food prep, utensils, etc. Knife and cutting board? Maybe just ask
+  * Visit the apartments before signing.
+  * Not need a car to travel. Bonus points for close to train, rentable bicycles, close to grocery store.
+
 ## Off-Grid Communication
 
   * I found these earlier, radacat. Bluetooth + ???? adapters for your phone. The only benefit for these over walkie talkies is that if the person falls / can't communicate, it is always sending out a GPS fix. However, just have a tie for the walkie talkie around the person and you should be fine. 
