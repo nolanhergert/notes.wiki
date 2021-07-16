@@ -15,6 +15,7 @@ I've tried working *remote*ly before, and my brain takes a few days to settle do
     * If under 90 days and from US, not needed for Japan: https://travel.stackexchange.com/a/74154
   * It will be a lot more difficult with children (or a different job!)
   * Would like to hang out with someone from Japan. Kiyoko :)
+  * What is theft like at that apartment? Don't want to have work laptop stolen.
 ## Off-Grid Communication
 
   * I found these earlier, radacat. Bluetooth + ???? adapters for your phone. The only benefit for these over walkie talkies is that if the person falls / can't communicate, it is always sending out a GPS fix. However, just have a tie for the walkie talkie around the person and you should be fine. 
