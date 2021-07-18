@@ -1,3 +1,8 @@
+## Links
+### Pick Automatic Investments
+  * Fidelity 401k BrokerageLink: On main BrokerageLink page in a box. (can't paste here due to account number >.<)
+  * Fidelity HSA (further down the page): https://workplaceservices.fidelity.com/mybenefits/healthsavings/navigation/hsa/investing/overview
+  * Fidelity Brokerage: https://digital.fidelity.com/ftgw/digital/scheduled-transfers/
 
 
 ## Monetary Sequence of Events
