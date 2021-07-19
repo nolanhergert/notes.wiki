@@ -124,6 +124,8 @@ With a light amount of NaCl:
   * Sinks: Styrene (clear packaging material, think Harbor Freight), PETG (3D printing material)
 
 ## Phone
+### Cheap Service
+  * Red Pocket (Verizon) is $2.50 / month, but limited calling minutes. https://www.ebay.com/itm/133196831828
 ### 4G Flip Phone for G&G
   * Alcatel Go Flip 3 / V seem good. $50 new, but maybe breaks easily?
   * There's a tougher phone, Sonim XP3
