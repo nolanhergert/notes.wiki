@@ -5,8 +5,9 @@ Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
 Blood work is on Ledger Google sheet
 
 ## HSA Expenses
-| Name | Date | Amount | EOB & Bill Uploaded? |
+| Name | Date | Amount | Bill Uploaded? |
 |---|---|---|---|
+| Blood work | June 21 2021 | $119.37 | Yes |
 | NW Urology (initial exam) | June 21 2021 | $324.10 | Yes |
 | Dental Cleaning | May 2021 | $17.10 | Yes |
 | Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 | Yep! |
