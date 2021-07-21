@@ -7,7 +7,6 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount | Bill Uploaded? |
 |---|---|---|---|
-
 | Cancer Surgery | June 23? | $411 total (2 bills) | Yes |
 | Cancer Blood work | June 21 2021 | $119.37 | Yes |
 | Cancer Ultrasound | June 15 | $229 | Yes |
