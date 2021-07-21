@@ -7,8 +7,10 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount | Bill Uploaded? |
 |---|---|---|---|
+
 | Cancer Surgery | June 23? | $411 total (2 bills) | Yes |
 | Cancer Blood work | June 21 2021 | $119.37 | Yes |
+| Cancer Ultrasound | June 15 | $229 | Yes |
 | NW Urology (initial exam) | June 21 2021 | $324.10 | Yes |
 | Dental Cleaning | May 2021 | $17.10 | Yes |
 | Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 | Yep! |
