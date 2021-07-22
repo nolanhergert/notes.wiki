@@ -2,6 +2,8 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
 
   * Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
   * GoodRx and Ulta Lab tests are low-cost ways of getting common things online
+    * Ulta lab tests were about $10 cheaper than providence. (20% or so). Not *that* much, and providence is in-network for me.
+  * Also yearly non-hdhp providence was $680 w/ deductible of $150, whereas HDHP was $1400 before deductible was reached. I'm still better off (based on history) with a HDHP. They tend to come in spurts of lots, then very little.
 
 
 ## Blood work history
