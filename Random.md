@@ -126,6 +126,9 @@ With a light amount of NaCl:
 ## Phone
 ### Cheap Service
   * Red Pocket (Verizon) is $2.50 / month, but limited calling minutes. https://www.ebay.com/itm/133196831828
+### Smartphone
+  * Moto E5 in Portland looks good, has case and screen protector. Call on Friday?
+  * If not, go with E6 in vancouver.
 ### 4G Flip Phone for G&G
   * Alcatel Go Flip 3 (has latest band 71). $50 new though, but maybe breaks easily?
   * There's a tougher phone, Sonim XP3
