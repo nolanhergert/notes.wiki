@@ -127,7 +127,7 @@ With a light amount of NaCl:
 ### Cheap Service
   * Red Pocket (Verizon) is $2.50 / month, but limited calling minutes. https://www.ebay.com/itm/133196831828
 ### 4G Flip Phone for G&G
-  * Alcatel Go Flip 3 / V seem good. $50 new, but maybe breaks easily?
+  * Alcatel Go Flip 3 (has latest band 71). $50 new though, but maybe breaks easily?
   * There's a tougher phone, Sonim XP3
 ### Coverage Map
 https://www.comparecellular.com/coverage-maps/verizon-wireless-coverage-map/
