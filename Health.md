@@ -1,8 +1,13 @@
 Not sure where my old health expenses went... the table. Still on old page?! Weird. https://nolanhergert.github.io/notes_old/everyday/hsa.html
 
-Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
+  * Providence EOBs: https://myprovidence.healthtrioconnect.com/app/index.page
+  * GoodRx and Ulta Lab tests are low-cost ways of getting common things online
 
+
+## Blood work history
 Blood work is on Ledger Google sheet
+
+
 
 ## HSA Expenses
 | Name | Date | Amount | Bill Uploaded? |
