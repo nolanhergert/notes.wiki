@@ -32,6 +32,8 @@ Blood work is on Ledger Google sheet
 Previous prescription was doxycycline monohydrate and some of metro cream
 
 ## Cancer
+### Dr. Pham
+
 ### Questions for Dr. Janoff
   * Shouldn't I get an MRI/CT scan soon to see if it spread?
 
