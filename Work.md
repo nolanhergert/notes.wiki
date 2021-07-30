@@ -1,5 +1,5 @@
 ## OOO 
-  * 6 hour break July 29
+  * 5 hour break July 29
   * 5 hour break June 18 (Tree to Tree)
   * 4 hour break morning of June 16 (try out tesla, repair car)
   * 1.5 hour break June 10. Didn't get great sleep last night (up until 1), so needed to nap.
