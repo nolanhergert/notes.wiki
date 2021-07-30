@@ -30,6 +30,9 @@ What are some good people games?
 ("v neck belly shirt" from college)
 
 https://drawphone.tannerkrewson.com/ is one online version of it.
+  * 120 seconds is good
+  * Max rounds
+  * Let player pick first word (really sentence)
 
 A good intro: https://www.thegamegal.com/2011/06/18/paper-telephone/
   * You want a detailed but interesting scene to start with. Just a word is boring
