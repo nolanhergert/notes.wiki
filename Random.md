@@ -38,8 +38,10 @@ A good intro: https://www.thegamegal.com/2011/06/18/paper-telephone/
 ### Trivia Murder Party 2
 Technically a trivia game, but quite well done, fun, and interactive.
 
-### Drawdio
-Guessing drawings game.
+### Skribbl.io
+Pictionary game online
+
+https://skribbl.io/
 
 ### FRC game
 3 random interesting facts about a few people. Then others guess who they correspond to? Forget how it was done exactly.
