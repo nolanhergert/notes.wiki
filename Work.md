@@ -1,4 +1,6 @@
-## OOO 
+## OOO
+- 3 days for health and wellness days. 
+
   * 5 hour break July 29
   * 5 hour break June 18 (Tree to Tree)
   * 4 hour break morning of June 16 (try out tesla, repair car)
