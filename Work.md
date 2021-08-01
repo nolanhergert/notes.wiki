@@ -1,4 +1,6 @@
 ## OOO
+Only 6.5 hours used?!
+
 - 3 days for health and wellness days. 
 
   * 5 hour break July 29
