@@ -17,7 +17,12 @@ Only 6.5 hours used?!
   * Biked to lawyer for signing Apr 15. 1 hour
 
 ## Career
+https://nolanhergert.github.io/notes_old/work.html
+
 I want to do stuff that matters. That people will use. Trying to get links working on a doxygen pdf output that no one will read? Yeah, not my idea of a fun time.
+
+### Feeling bummed not doing academically difficult things
+Remember, several people have told you the ML part is the fancy but minimal amount of work. The hard work is gathering all the data, etc.
 
 ### Other people leaving
 Why am I getting all huffy when certain <very good, more knowledge than me> coworkers leave Intel?
