@@ -14,6 +14,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount | Bill Uploaded? |
 |---|---|---|---|
+| Cancer CT Scan | July 8 | $46.37 | Yes |
 | Cancer Surgery Anesthesia | June 23 | $37 after insurance | Yes |
 | Cancer Surgery | June 23? | $411 total (2 bills) | Yes |
 | Cancer Blood work | June 21 2021 | $119.37 | Yes |
