@@ -4,7 +4,10 @@ Run through checklist beforehand.
 ## Brokerage 
 ### Merrill Edge
 Wait to transfer until after got new CC + spending, transferred out stocks for Donor Advised Fund.
-  * Calling phone rep Monday, Aug 9
+
+Want to get $500 additional, ideally deposited into the Roth IRA account.
+
+  * Calling phone rep Monday, Aug 9.
   * Emailed Calvin Vanness Monday Aug 2
   * Talked with phone rep on Tuesday July 27, who said the Roth IRA account was not added by Calvin to the bonus, and that he would need to talk with Calvin on Friday to resolve the issue. No response on Friday.
 
