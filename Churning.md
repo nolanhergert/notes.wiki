@@ -1,6 +1,14 @@
 Run through checklist beforehand.
   * Record video and upload to YouTube. Chase just said they have no evidence of me signing up through the promo page >.<
 
+## Brokerage 
+### Merrill Edge
+Wait to transfer until after got new CC + spending, transferred out stocks for Donor Advised Fund.
+  * Calling phone rep Monday, Aug 9
+  * Emailed Calvin Vanness Monday Aug 2
+  * Talked with phone rep on Tuesday July 27, who said the Roth IRA account was not added by Calvin to the bonus, and that he would need to talk with Calvin on Friday to resolve the issue. No response on Friday.
+
+
 ## Loans?! 
 
 ### SoFi
