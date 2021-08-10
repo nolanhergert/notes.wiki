@@ -7,7 +7,7 @@ Wait to transfer until after got new CC + spending, transferred out stocks for D
 
 Want to get $500 additional, ideally deposited into the Roth IRA.
 
-  * Calling phone rep Monday, Aug 9.
+  * Called Paulina 5pm Aug 9, nice lady. Said Calvin was already working on it, it'll get approved Thursday and be in account next Tuesday.
   * Emailed Calvin Vanness Monday Aug 2
   * Talked with phone rep on Tuesday July 27, who said the Roth IRA was not added by Calvin to the bonus, and that he would need to talk with Calvin on Friday to resolve the issue. No response on Friday.
   * Talked with Calvin to set up accounts ~January, he said it would be no problem to combine the balances from the two accounts into one bonus amount. Just talk with him in 6 months.
