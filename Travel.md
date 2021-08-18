@@ -44,7 +44,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
 
 * Get immunizations done, NOW
 * Update STEP, NOW: https://travelregistration.state.gov/STEP/Index.aspx
-* Driver's permit, passport, driver's license in safe place, plus picture backups of all of them. Is that it?
+* International Driver's Permit (if necessary), passport, driver's license (REAL ID necessary by May 2023) in safe place, plus picture backups of all of them. Is that it?
 * Put key lock on phone, encryption not really necessary. Can get 3G GSM on Nexus 5 North American version. See what cheap phones there are in Poland, but it'd be good insurance to have a data / phone plan for emergency uber ride.
 * Put lastpass on phone?
 * Chromebook for light battery-powered all-day plane/train computing as well as portable phone battery charger.
