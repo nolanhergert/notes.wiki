@@ -1,4 +1,6 @@
 ## OOO
+Taking 4 work days off. Friday through Wednesday Aug 20 - 25
+
 Only 6.5 hours used?!
 
 - 3 days for health and wellness days. 
