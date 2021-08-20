@@ -40,60 +40,58 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Oregon Coast: God's Thumb (muddy but nice view)
 ## Checklist
 
-* One bag checklist: https://www.onebag.com/list.html, maybe Doomsday Prepping for less crazy folk: http://lcamtuf.coredump.cx/prep/, doomsday_prepping_for_less_crazy_folk.pdf
-
-* Get immunizations done, NOW
-* Update STEP, NOW: https://travelregistration.state.gov/STEP/Index.aspx
-* International Driver's Permit (if necessary), passport, driver's license (REAL ID necessary by May 2023) in safe place, plus picture backups of all of them. Is that it?
-* Put key lock on phone, encryption not really necessary. Can get 3G GSM on Nexus 5 North American version. See what cheap phones there are in Poland, but it'd be good insurance to have a data / phone plan for emergency uber ride.
-* Put lastpass on phone?
-* Chromebook for light battery-powered all-day plane/train computing as well as portable phone battery charger.
-* Still not sure though. Seems annoying to take care of and make sure it's safe.
-* Accordingly, set up other computer with website.
-* Set up lastpass, make sure all needed logins work with OTP and remember chromebook. Maybe give M&D phone sim? Interesting.
-* Set up beneficiaries for … who?
-* Make physical copies of passport and important papers (visas), and have a picture for good measure. Save on phone/Dropbox.
-* Earbuds w/ microphone for calls. Make sure that it sounds good, especially compared to laptop microphone. Bring a backup.
-* Are the flight dates right
-* Tell credit cards / debit cards you are traveling.
-* Load up Charles Schwab debit card, they refund atm fees
-* Use Capital One Savor for 4% back on restaurants and no foreign transaction fee and no setup. But have a backup too.
-* Passport, minimal credit cards, Oregon ID. Emergency 4-5 days of money in case you need to transfer money from U.S. and the debit card doesn't work. 1% transaction fee. Store in middle of backpack. Ask at hostel to borrow a lock or keep in safe.
-* String / floss with hole in shorts or something similar? https://travel.stackexchange.com/questions/88235/are-there-types-of-fasteners-that-are-more-pick-pocket-resistant
-* Earmuffs so you can listen to things in peace, but also earplugs for sleeping at night comfortably (muffs are bulky).
-* 1 athletic shorts, 1 non athletic shorts.
-* Hurley nice shirt, 2 nicer one-layer shirt. Buying a reversible shirt would be good too, 2 styles in one! Maybe buy one or two there if styles are different? Like that spanish guy at CMU.
-* Wow, he recommends long sleeve linen or equivalent light-colored shirt, more than t-shirts and shorts. See what is at a goodwill in Poland or something. See what it's like in Poland…
-
-* Deodorant, brushing toiletries. Less toothpaste, more shampoo.
-* Package or two of fancy detergent to remove smells easier. Extra ziploc bags for anything.
-* Belt
-* Robust pair of decathlon sandals (my personal preference). 5. NH100, Arpenaz 50.
-* Sunscreen
-* 3 pairs of (polyester/etc?) underwear, 2 pairs of socks
-* Utensils: Metal (airport security w/ carryon), Spork (too annoying for me to use), Chipotle plasticware! Free, good looking, and robust.
-* Remove lighter from camping bag. Sweet, TSA is ok with them.
-* Target sealable plastic container with spork/knife, just in case nothing is at dorms. But, you can just buy/borrow it when you're there too.
-* Otherwise shopping bags for carrying food is just fine. No fine cuisine here…
-* Pre-load laptop or phone with some reading / videos / programming / thoughts. OpenCV camera shake tracking thing?
-* No contacts (just glasses) in 3rd world countries? Might want to get a slightly better prescription before leaving
-* Waterproof your backpack by lining with garbage bag?
-* Velcro on pockets w/ important things in them so you can hear pickpockets opening them.
-* Jerky/bars for plane ride and first hiking. Need predictable food and water at first.
-* Crampons for potential snow on hikes.
-* Insulating gloves.
-* More toilet paper than normal in case bidet isn't available.
-* Remove pocketknife from orange bag. Keep lighter though.
-* On normal phone:
-  * Forward SMS messages
-  * Cancel Parental Control on router for that device
-  * Turn off alarms
-* On travel phone:
-  * Make sure it's using knowbot0, or set a password
-  * Forward important emails from nolan.hergert to knowbot0
-* Appropriate winter/summer clothes if necessary, ideally worn on plane.
-* Carry-on weight and quantity is underneath flight limit. 1 bag, 8kg/18lb is worst case I think.
-* Contacts / glasses
-* Travel adapter + 3 outlet harbor freight splitter if needed
-* Mask
-* Make sure credit card used for rental car has collision coverage. Fidelity card doesn't have it anymore!
+  * One bag checklist: https://www.onebag.com/list.html, maybe Doomsday Prepping for less crazy folk: http://lcamtuf.coredump.cx/prep/, doomsday_prepping_for_less_crazy_folk.pdf
+  * Get immunizations done, NOW
+  * Update STEP, NOW: https://travelregistration.state.gov/STEP/Index.aspx
+  * International Driver's Permit (if necessary), passport, driver's license (REAL ID necessary by May 2023) in safe place, plus picture backups of all of them. Is that it?
+  * Put key lock on phone, encryption not really necessary. Can get 3G GSM on Nexus 5 North American version. See what cheap phones there are in Poland, but it'd be good insurance to have a data / phone plan for emergency uber ride.
+  * Put lastpass on phone?
+  * Chromebook for light battery-powered all-day plane/train computing as well as portable phone battery charger.
+  * Still not sure though. Seems annoying to take care of and make sure it's safe.
+  * Accordingly, set up other computer with website.
+  * Set up lastpass, make sure all needed logins work with OTP and remember chromebook. Maybe give M&D phone sim? Interesting.
+  * Set up beneficiaries for … who?
+  * Make physical copies of passport and important papers (visas), and have a picture for good measure. Save on phone/Dropbox.
+  * Earbuds w/ microphone for calls. Make sure that it sounds good, especially compared to laptop microphone. Bring a backup.
+  * Are the flight dates right
+  * Tell credit cards / debit cards you are traveling.
+  * Load up Charles Schwab debit card, they refund atm fees
+  * Use Capital One Savor for 4% back on restaurants and no foreign transaction fee and no setup. But have a backup too.
+  * Passport, minimal credit cards, Oregon ID. Emergency 4-5 days of money in case you need to transfer money from U.S. and the debit card doesn't work. 1% transaction fee. Store in middle of backpack. Ask at hostel to borrow a lock or keep in safe.
+  * String / floss with hole in shorts or something similar? https://travel.stackexchange.com/questions/88235/are-there-types-of-fasteners-that-are-more-pick-pocket-resistant
+  * Earmuffs so you can listen to things in peace, but also earplugs for sleeping at night comfortably (muffs are bulky).
+  * 1 athletic shorts, 1 non athletic shorts.
+  * Hurley nice shirt, 2 nicer one-layer shirt. Buying a reversible shirt would be good too, 2 styles in one! Maybe buy one or two there if styles are different? Like that spanish guy at CMU.
+  * Wow, he recommends long sleeve linen or equivalent light-colored shirt, more than t-shirts and shorts. See what is at a goodwill in Poland or something. See what it's like in Poland…
+  * Deodorant, brushing toiletries. Less toothpaste, more shampoo.
+  * Package or two of fancy detergent to remove smells easier. Extra ziploc bags for anything.
+  * Belt
+  * Robust pair of decathlon sandals (my personal preference). 5. NH100, Arpenaz 50.
+  * Sunscreen
+  * 3 pairs of (polyester/etc?) underwear, 2 pairs of socks
+  * Utensils: Metal (airport security w/ carryon), Spork (too annoying for me to use), Chipotle plasticware! Free, good looking, and robust.
+  * Remove lighter from camping bag. Sweet, TSA is ok with them.
+  * Target sealable plastic container with spork/knife, just in case nothing is at dorms. But, you can just buy/borrow it when you're there too.
+  * Otherwise shopping bags for carrying food is just fine. No fine cuisine here…
+  * Pre-load laptop or phone with some reading / videos / programming / thoughts. OpenCV camera shake tracking thing?
+  * No contacts (just glasses) in 3rd world countries? Might want to get a slightly better prescription before leaving
+  * Waterproof your backpack by lining with garbage bag?
+  * Velcro on pockets w/ important things in them so you can hear pickpockets opening them.
+  * Jerky/bars for plane ride and first hiking. Need predictable food and water at first.
+  * Crampons for potential snow on hikes.
+  * Insulating gloves.
+  * More toilet paper than normal in case bidet isn't available.
+  * Remove pocketknife from orange bag. Keep lighter though.
+  * On normal phone:
+    * Forward SMS messages
+    * Cancel Parental Control on router for that device
+    * Turn off alarms
+  * On travel phone:
+    * Make sure it's using knowbot0, or set a password
+    * Forward important emails from nolan.hergert to knowbot0
+  * Appropriate winter/summer clothes if necessary, ideally worn on plane.
+  * Carry-on weight and quantity is underneath flight limit. 1 bag, 8kg/18lb is worst case I think.
+  * Contacts / glasses
+  * Travel adapter + 3 outlet harbor freight splitter if needed
+  * Mask
+  * Make sure credit card used for rental car has collision coverage. Fidelity card doesn't have it anymore!
