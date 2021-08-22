@@ -95,3 +95,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Travel adapter + 3 outlet harbor freight splitter if needed
   * Mask
   * Make sure credit card used for rental car has collision coverage. Fidelity card doesn't have it anymore!
+  * Medication / pills / vitamins
