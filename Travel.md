@@ -82,6 +82,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Insulating gloves.
   * More toilet paper than normal in case bidet isn't available.
   * Remove pocketknife from orange bag. Keep lighter though.
+  * Pick Moto G6 phone instead of E5? Didn't work at beach.
   * On normal phone:
     * Forward SMS messages
     * Cancel Parental Control on router for that device
