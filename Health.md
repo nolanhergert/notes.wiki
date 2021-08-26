@@ -13,11 +13,12 @@ Blood work is on Ledger Google sheet
 
 ## HSA Expenses
 | Name | Date | Amount |
-|---|---|---|---|
+|---|---|---|
 | Cancer Initial Oncology Appt | July 14 | $19.40 |
 | Cancer CT Scan | July 8 | $46.37 |
-| Cancer Surgery Anesthesia | June 23 | $37 after insurance | 
-| Cancer Surgery | June 23? | $411 total (2 bills) |
+| Cancer Surgery Hospital Services | June 23 | $445 |
+| Cancer Anesthesia | June 23 | $37 after insurance | 
+| Cancer Surgeon | June 23? | $411 total (2 bills) |
 | Cancer Blood work | June 21 2021 | $119.37 |
 | Cancer Ultrasound | June 15 | $229 |
 | NW Urology (initial exam) | June 21 2021 | $324.10 |
