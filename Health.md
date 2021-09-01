@@ -32,6 +32,9 @@ Blood work is on Ledger Google sheet
 | Hepatitis A #2  | Apr 13 2021   | A year after #1 (two years) |
 | Hepatitis A #1  | June? 2019 (before Japan/Korea trip)  |   |
 
+## End of life
+Doctors don't want heroic measures (CPR, life support) because the outcomes are very unlikely and very uncomfortable. You shouldn't either. https://www.zocalopublicsquare.org/2011/11/30/how-doctors-die/ideas/nexus/
+
 ## Radzik
 https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog/2020/yun-cantley-vitamin-c
   * Why Vitamin C isn't studied as much as a cancer cure and otherwise.
