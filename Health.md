@@ -9,8 +9,6 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
 ## Blood work history
 Blood work is on Ledger Google sheet
 
-
-
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
@@ -33,6 +31,11 @@ Blood work is on Ledger Google sheet
 | Tdap Booster  | Apr 13 2021  | 10 years  | 
 | Hepatitis A #2  | Apr 13 2021   | A year after #1 (two years) |
 | Hepatitis A #1  | June? 2019 (before Japan/Korea trip)  |   |
+
+## Radzik
+https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog/2020/yun-cantley-vitamin-c
+  * Why Vitamin C isn't studied as much as a cancer cure and otherwise.
+
 
 ## Rosacea
 Previous prescription was doxycycline monohydrate and some of metro cream
