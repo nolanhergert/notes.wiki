@@ -33,7 +33,8 @@ Blood work is on Ledger Google sheet
 | Hepatitis A #1  | June? 2019 (before Japan/Korea trip)  |   |
 
 ## End of life
-Doctors don't want heroic measures (CPR, life support) because the outcomes are very unlikely and very uncomfortable. You probably don't want them either. https://www.zocalopublicsquare.org/2011/11/30/how-doctors-die/ideas/nexus/
+Doctors don't want heroic measures (CPR, life support) because the outcomes are very unlikely and very uncomfortable. You probably don't want them either, even though they won't tell you that because it sounds weird.
+  * https://www.zocalopublicsquare.org/2011/11/30/how-doctors-die/ideas/nexus/
 
 ## Radzik
 https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog/2020/yun-cantley-vitamin-c
