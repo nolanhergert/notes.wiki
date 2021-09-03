@@ -1,3 +1,6 @@
+## Nice people
+R. Gangwal
+
 ## On Marriage or not
 Lots of family and friends recommend marriage, or ask how that is going. Right now (July 2021) I'm currently distracted by work, led strip controller, and hiking. It feels like I might be screwing something up, but I'm not immediately drawn to being in a relationship! It's gotta be pretty compatible over the long term!
 
