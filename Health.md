@@ -37,6 +37,8 @@ Doctors don't want heroic measures (CPR, life support) because the outcomes are 
   * https://www.zocalopublicsquare.org/2011/11/30/how-doctors-die/ideas/nexus/
 
 ## Radzik
+I am noticing that I am even more sensitive to sugar, salt, and now the taste of chlorinated water once I remove them from my diet. Interesting, I think it's a good thing too.
+
 https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog/2020/yun-cantley-vitamin-c
   * Why Vitamin C isn't studied as much as a cancer cure and otherwise.
 
