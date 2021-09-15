@@ -1,4 +1,10 @@
 # Key Concepts
+Presentation to high school robotics kids. Should be interactive.
+
+https://docs.google.com/presentation/d/1frQkKaFT0bOdcqllrshNjaj2jLVIr6HJYRQ0E_OdkTM/edit
+  * But lots to throw away and start from scratch on.
+
+
 ## Version Control
 Most programmers in h.s. know this already. Really easy to detect differences in files.
 
