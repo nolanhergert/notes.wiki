@@ -1,4 +1,6 @@
 ## OOO
+3 hours off WW39 for robotics.
+
 Taking 4 work days off. Friday through Wednesday Aug 20 - 25
 
 Only 6.5 hours used?!
