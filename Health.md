@@ -12,6 +12,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
+| Radzik | Aug 11 | $104.21 |
 | Cancer Initial Oncology Appt | July 14 | $19.40 |
 | Cancer CT Scan | July 8 | $46.37 |
 | Cancer Surgery Hospital Services | June 23 | $445 |
