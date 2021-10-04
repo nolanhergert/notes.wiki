@@ -1,5 +1,10 @@
+## ffmpeg
+Trim edges without re-encoding.
+
+`ffmpeg -i in.mp4 -ss [start] -to [endtime] -c copy out.mp4`
+
 ## Video Recording
-Audio with Moto G6 and headset works great. Now for video...
+Audio with Moto G6 and headset works well, but audio is a bit noisy/crackly still. Now for video...
 
 ## Epoxy casting
   * Should be at least 60F for low bubbles and good cure. (bring it inside)
