@@ -4,7 +4,9 @@ Trim edges without re-encoding.
 `ffmpeg -i in.mp4 -ss [start] -to [endtime] -c copy out.mp4`
 
 ## Video Recording
-Audio with Moto G6 and headset works well, but audio is a bit noisy/crackly still. Now for video...
+Audio with Moto G6 and headset works well, but audio is a bit noisy/crackly still.
+
+Youtubers use Tascam and Marantz handheld recorders, but I've gotten great results (very low noise) with my dad's red usb capture box.
 
 ## Epoxy casting
   * Should be at least 60F for low bubbles and good cure. (bring it inside)
