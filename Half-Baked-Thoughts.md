@@ -1,3 +1,24 @@
+## Neurons
+Here's a thought experiment for you! 
+
+How would you listen to an audio signal if you could only look at it at a maximum of 100 times a second with only a yes/no output (best-case scenario of every neuron in the body)? Look at it...differently :)
+
+Great animation: https://www.youtube.com/watch?v=0jyxhozq89g, but more specifically, imagine a tube/wire resonating, similar to a spectrogram: https://www.youtube.com/watch?v=EGeTawy4pDo
+
+I can distinguish distinct impulses up until about 40 Hz, and then I just "hear" pitches. Crazy, huh?! 
+
+There's a similar deal
+Given that the maximum firing rate of a neuron is 200 times a second, how do we humans hear frequencies above that? 
+
+### Why are flies so fast?
+Another puzzler for you, why is it that flies are so fast? Are they smarter than people, or is there another reason? 
+
+Slow mo guys damselfly eating smaller fly really fast: https://www.youtube.com/watch?v=dOyc98tV5kA
+
+
+Given that the propagation speed of an action potential in a neuron in the body is 20-80 m/s and it takes 1msec for a signal to cross the gap between two neurons (a synapse), and the maximum firing rate of... 
+
+
 ## Light Kiting & Power Kiting Indoors 
 How many fans would you need?
   * From trying some Lasko 20" from home depot, a *lot* of them.
