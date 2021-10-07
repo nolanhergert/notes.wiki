@@ -1,5 +1,6 @@
 ## Light Kiting & Power Kiting Indoors 
 How many fans would you need?
+  * From trying some Lasko 20" from home depot, a *lot* of them.
 
 | Fan | CFM | Watts | $ |
 |---|---|---|---|
