@@ -1,3 +1,11 @@
+## Charitable Giving
+Fidelity Charitable is probably the cheapest way to do Donor-Advised Fund.
+
+However, why not just give double out of income this year? Cash flow...
+  * If doing this route, just use new credit card.
+
+
+
 ## ffmpeg
 Trim edges without re-encoding.
 
