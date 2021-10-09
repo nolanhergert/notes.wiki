@@ -1,5 +1,6 @@
 ## OOO
 ### Estimate
+6 days remaining, assuming 9 more weeks of 3 hours a week of robotics.
 
 3 hours off WW41 for robotics.
 
