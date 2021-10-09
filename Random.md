@@ -1,5 +1,7 @@
 ## Charitable Giving
 Fidelity Charitable is probably the cheapest way to do Donor-Advised Fund.
+  * Hesitant to do it, because Liberty High Robotics and Century Band probably aren't in GuideStar or whatever.
+    * Maybe give Fidelity Charitable a call?
   * Be sure to take notes on basis.
 
 However, why not just give double out of income this year? Cash flow...
