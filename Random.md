@@ -1,5 +1,6 @@
 ## Charitable Giving
 Fidelity Charitable is probably the cheapest way to do Donor-Advised Fund.
+  * Be sure to take notes on basis.
 
 However, why not just give double out of income this year? Cash flow...
   * If doing this route, just use new credit card.
