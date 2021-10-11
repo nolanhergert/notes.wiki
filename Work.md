@@ -38,6 +38,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Enabling lots of folks in Africa to have cheaper banking. https://www.wave.com/en/about/
   * Teaching/using computers to know how to do stuff automatically. (no code)
     * Seems kind of a first-world problem, but has very broad implications.
+    * Marek Michalowski (from CMU) has been working in this space for a while. Google Intrinsic. https://www.theverge.com/2021/7/23/22590109/google-intrinsic-industrial-robotics-company-software
 
 #### Hobby
   * Make a LED flash brighter than normal for POV effects
