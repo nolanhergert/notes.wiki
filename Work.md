@@ -30,7 +30,27 @@ Only 6.5 hours used?!
 ## Career
 https://nolanhergert.github.io/notes_old/work.html
 
-I want to do stuff that matters. That people will use. Trying to get links working on a doxygen pdf output that no one will read? Yeah, not my idea of a fun time.
+I want to do stuff that matters. That people will use.
+
+Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
+
+### Fun <for me>
+  * Enabling lots of folks in Africa to have cheaper banking. https://www.wave.com/en/about/
+  * Teaching/using computers to know how to do stuff automatically. (no code)
+    * Seems kind of a first-world problem, but has very broad implications.
+
+#### Hobby
+  * Make a LED flash brighter than normal for POV effects
+  * Individually addressable RBG led strip controller + diffusion
+
+I can't explain why it's fun for me. They aren't **that** useful. 
+
+### Not fun <for me>
+  * Oculus, **gaming** 3d VR thing. Cool engineering, but don't care about the application.
+  * Trying to get links working on a doxygen pdf output that no one will read
+  * 
+
+Retirement is for later...
 
 ### Feeling bummed not doing academically difficult things
 Remember, several people have told you the ML part is the fancy but minimal amount of work. The hard work is gathering all the data, etc.
