@@ -1,3 +1,13 @@
+## LA Trip
+### Car Rental
+Probably want to go with Hertz & Gold Membership. Reviews especially for Hertz Gold make it fast check out and fast check in.
+  * Aaaand Intel discount brings it to $234, the same as the cheap places! DONE!
+
+Every car rental spot is a shuttle away.
+
+Bring car insurance (GEICO proof).
+
+
 ## Slow Travel
 ### While working
 I've tried working *remote*ly before, and my brain takes a few days to settle down. I think if I know I can spend a month in the same place, then it might work! Walk/jog a new route every evening.
