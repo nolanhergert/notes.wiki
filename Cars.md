@@ -28,6 +28,14 @@
   * Scion xA (couldn't adjust steering wheel), Nissan Versa (can't lower seat enough), Mazda 3 (too low roof)
   * Prius N and N-1, Civic N, Accord N & N-1, Corolla (back seat not tall enough), Avalon
 
+## Engineering notes on Chevy Volt
+Here-ish: https://youtu.be/DMZ163EYmCY?t=1291
+### Mode 3
+Motor drives generator (A), which then electrically powers drivetrain motor (B). Conversion losses though.
+
+### Mode 4
+Motor directly drive wheels and generator. Gen 1 doesn't support this mode, but gen 2 does.
+
 ## Ford Focus 2001
 Old notes on conditions and things wrong: https://nolanhergert.github.io/notes_old/home/cars.html#ford_focus_automatic_zx3
 
