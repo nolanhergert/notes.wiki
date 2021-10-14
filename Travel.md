@@ -5,7 +5,7 @@ Probably want to go with Hertz & Gold Membership. Reviews especially for Hertz G
 
 Every car rental spot is a shuttle away.
 
-Bring car insurance (GEICO proof).
+Bring car insurance (GEICO proof), and book with Bank of America card that has collision coverage.
 
 
 ## Slow Travel
