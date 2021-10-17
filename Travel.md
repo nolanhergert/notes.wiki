@@ -69,7 +69,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
     * That was dumb of me to close it. $500 for keeping $100K investments for 1 year isn't that great of a deal. Oh well, I have capital one debit card which is similar: https://www.creditkarma.com/credit-cards/i/no-fee-debit-cards-for-international-travel
     * Or just reapply later?
   * Use Capital One Savor for 4% back on restaurants and no foreign transaction fee and no setup. But have a backup too.
-  * Vaccine card, passport, minimal credit cards, Oregon ID. Emergency 4-5 days of money in case you need to transfer money from U.S. and the debit card doesn't work. 1% transaction fee. Store in middle of backpack. Ask at hostel to borrow a lock or keep in safe.
+  * Vaccine card, passport, minimal credit cards, Oregon ID, photos of everything. Emergency 4-5 days of money in case you need to transfer money from U.S. and the debit card doesn't work. 1% transaction fee. Store in middle of backpack. Ask at hostel to borrow a lock or keep in safe.
   * String / floss with hole in shorts or something similar? https://travel.stackexchange.com/questions/88235/are-there-types-of-fasteners-that-are-more-pick-pocket-resistant
   * Earmuffs so you can listen to things in peace, but also earplugs for sleeping at night comfortably (muffs are bulky).
   * 1 athletic shorts, 1 non athletic shorts.
