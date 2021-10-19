@@ -2,6 +2,8 @@
 ### Estimate
 6 days remaining, assuming 9 more weeks of 3 hours a week of robotics.
 
+2 extra hours off WW43.1 for helping Jae get a house.
+
 3 hours off WW41 for robotics.
 
 3 hours off WW40 for robotics
