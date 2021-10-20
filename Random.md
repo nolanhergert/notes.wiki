@@ -12,7 +12,7 @@ Buy a few used and return the ones you don't like!
 
 I might like the more expensive pot style? (better nonstick surface)
 
-One commenter said just washing the <white> rice resulted in similar results with his normal cooker.
+One commenter said just pre-soaking the <washed> <white> rice resulted in similar results with his normal cooker.
   * How to wash rice by Zojirushi on YouTube. Quite in depth! https://www.youtube.com/watch?v=3k9ItS0QVTc
 
 ## Food Donations
