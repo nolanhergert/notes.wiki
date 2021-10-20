@@ -1,3 +1,10 @@
+## Rice Cooker
+Serious Eats article on rice cookers
+
+MICOM = microcontroller
+
+Why are there 3-4 different cuckoo cookers with the same features (pressure and induction) and same price point?!
+
 ## Food Donations
 http://www.wastenotfoodtaxi.org/volunteer.html over by Westview high school.
 
