@@ -5,6 +5,10 @@ MICOM = microcontroller
 
 Why are there 3-4 different cuckoo cookers with the same features (pressure and induction) and same price point?!
 
+Is 3 heating zones (bottom, sides, top) effectively the same as induction? 
+
+Buy a few used and return the ones you don't like!
+
 ## Food Donations
 http://www.wastenotfoodtaxi.org/volunteer.html over by Westview high school.
 
