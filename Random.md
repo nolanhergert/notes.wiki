@@ -10,6 +10,8 @@ Is 3 heating zones (bottom, sides, top) effectively the same as induction?
 
 Buy a few used and return the ones you don't like!
 
+I might like the more expensive pot style? (better nonstick surface)
+
 ## Food Donations
 http://www.wastenotfoodtaxi.org/volunteer.html over by Westview high school.
 
