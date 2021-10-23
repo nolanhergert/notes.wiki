@@ -15,6 +15,15 @@
 | Jan 1 2016 | Paid off all loans! (~$10K to G&G I think) |
 | July 2015 | Started work at Intel! |
 
+## Lawsuits / Insurance
+Someone can't sue for IRA / 401k assets, but they can garnish future wages.
+
+Trying to decide if I want an umbrella policy or not...
+
+Umbrella seems useful, but some MMM lawyers didn't think it necessary.
+  * https://forum.mrmoneymustache.com/welcome-to-the-forum/umbrella-insurance-119082/
+  * https://forum.mrmoneymustache.com/ask-a-mustachian/buy-umbrella-insurance/
+
 ## Should I continue to do a Traditional <retirement savings plan>?
 Fairly high tax bracket now, so I get good tax deductions going in. However by 60 that will grow to a lot of taxable income money! However, if you have a low income ("FI") phase at some point, then you can do Traditional->Roth conversions in a lower tax bracket and access your contributions after 5 years. And if you don't have contributions, then paying taxes isn't so bad, right?
 
