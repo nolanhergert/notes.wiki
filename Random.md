@@ -15,6 +15,8 @@ I might like the more expensive pot style? (better nonstick surface)
 One commenter said just pre-soaking the <washed> <white> rice resulted in similar results with his normal cooker.
   * How to wash rice by Zojirushi on YouTube. Quite in depth! https://www.youtube.com/watch?v=3k9ItS0QVTc
 
+Jae's first reaction to pressure cooker version was "tasted like you had less water", the slight chewiness was a bug not a feature to him. However, I like it, which means I might be able to emulate it by just having a little less water so it stops cooking sooner.
+
 ## Food Donations
 http://www.wastenotfoodtaxi.org/volunteer.html over by Westview high school.
 
