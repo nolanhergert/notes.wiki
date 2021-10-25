@@ -17,6 +17,11 @@ One commenter said just pre-soaking the <washed> <white> rice resulted in simila
 
 Jae's first reaction to pressure cooker version was "tasted like you had less water", the slight chewiness was a bug not a feature to him. However, I like it, which means I might be able to emulate it by just having a little less water so it stops cooking sooner.
 
+### Science
+https://www.youtube.com/watch?v=JOOSikanIlI
+  * 1:1 for rice, generally, but add 1/4 to 1/2 cup for evaporation.
+  * What about cooking time or temperature? Why let sit for 10-15 minutes afterwards?
+
 ## Food Donations
 http://www.wastenotfoodtaxi.org/volunteer.html over by Westview high school.
 
