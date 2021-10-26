@@ -5,7 +5,7 @@
 | Monday  | Six Flags MM, maybe stop by Griffith Park on way back? |
 | Tuesday | Disneyland day 1 |
 | Wednesday | Disneyland day 2 |
-| Thursday/Friday | * K1 Speed on birthday? ($25 for 2 races) <br /> * Hike Santiago Peak? (https://goo.gl/maps/7xS8dBYKorg1Cfpy7). <br /> * Dinner with Al? |
+| Thursday/Friday | * K1 Speed on birthday? ($25 for one race, get 2nd free) <br /> * Hike Santiago Peak? (https://goo.gl/maps/7xS8dBYKorg1Cfpy7). <br /> * Dinner with Al? |
 | Friday | Drop dead is ... 4pm for leaving for LAX? Not sure. Maybe do something on that side of town to be sure. Beverly Hills? |
 ### Car Rental
 Probably want to go with Hertz & Gold Membership. Reviews especially for Hertz Gold make it fast check out and fast check in.
