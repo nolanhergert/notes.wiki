@@ -118,3 +118,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Make sure credit card used for rental car has collision coverage. Fidelity card doesn't have it anymore!
   * Dashcam if needed.
   * Medication / pills / vitamins
+  * Hat / bandana, pants, long sleeve shirt for hiking. Sunscreen.
