@@ -5,7 +5,7 @@
 | Monday  | Six Flags MM, maybe stop by Griffith Park on way back? |
 | Tuesday | Disneyland day 1 |
 | Wednesday | Disneyland day 2 |
-| Thursday/Friday | * K1 Speed on birthday? ($25 for one race, get 2nd free) <br /> * Hike Modjeska/Santiago Peak? Holy Jim is closed, but other route is not <br />  https://www.alltrails.com/explore/trail/us/california/modjeska-peak-via-joplin-truck-trail?mobileMap=false&ref=sidebar-static-map <br /> * Dinner with Al? <br /> * Black Star Canyon w/ Falls https://goo.gl/maps/5fqZuVQGkTTvsDuE7 <br /> Hiking poles and 3L water bladder |
+| Thursday/Friday | * K1 Speed on birthday? ($25 for one race, get 2nd free) <br /> * Hike Modjeska/Santiago Peak? Holy Jim is closed, but other route is not <br />  https://www.alltrails.com/explore/trail/us/california/modjeska-peak-via-joplin-truck-trail?mobileMap=false&ref=sidebar-static-map <br /> * Dinner with Al? <br /> * Black Star Canyon w/ Falls https://goo.gl/maps/5fqZuVQGkTTvsDuE7 <br /> Hiking poles and 3L water bladder, food/lunch |
 | Friday | Drop dead is ... 4pm for leaving for LAX? Not sure. Maybe do something on that side of town to be sure. Beverly Hills? |
 ### Car Rental
 Probably want to go with Hertz & Gold Membership. Reviews especially for Hertz Gold make it fast check out and fast check in.
