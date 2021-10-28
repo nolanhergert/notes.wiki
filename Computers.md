@@ -1,3 +1,9 @@
+## Remote Keyboard
+Trying out old Macbook Pro laptop that I got for cheap. 
+
+Barrier is the open source successor of Synergy.
+  * https://github.com/debauchee/barrier/releases
+
 ## Vegas Pro
 | Action | Shortcut |
 |--------|----------|
