@@ -10,6 +10,9 @@ How to reset OS X laptop:
     * Download snow leopard from archive.org
   * New style, I think CMD + R at startup.
 
+### Install linux on 32 bit Apple laptop
+Need YUMI UEFI. Then install a 32-bit linux. Trying ubuntu for now.
+
 ## Vegas Pro
 | Action | Shortcut |
 |--------|----------|
