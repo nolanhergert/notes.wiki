@@ -1,4 +1,17 @@
 ## Rice Cooker
+
+### My opinion
+After trying two expensive (induction + pressure) and cheap (3 zone or 1 zone heating) rice cookers from Zojirushi and Cuckoo along with a standard Hamilton Beach rice cooker, I've found a few things out:
+  * Measuring matters. Rice cup ~ 3/4 cup. I wasn't hardly measuring the water before, and it's probably important to get the right final texture of rice. Not too mushy.
+    * My original rice cooker worked the same as the others with proper measurement.
+    * "The best way to cook rice is all about the right ratio": https://www.youtube.com/watch?v=JOOSikanIlI. 1:1 ratio plus 1/4 to 1/2 cup for evaporation.
+  * There was a slight al dente with the fancier cookers with sushi rice, but:
+    * I couldn't replicate it with black rice
+    * I feel like with a little less water or time on the other cookers I could emulate the same thing.
+
+It's a little annoying to only get two buttons (white rice / brown rice) on a normal rice cooker, but I can just set a timer too. If need more knobs, would recommend a cuckoo one.
+
+### Others
 Serious Eats article on rice cookers
 
 MICOM = microcontroller
