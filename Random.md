@@ -8,6 +8,7 @@ After trying two expensive (induction + pressure) and cheap (3 zone or 1 zone he
   * There was a slight al dente with the fancier cookers with sushi rice, but:
     * I couldn't replicate it with black rice
     * I feel like with a little less water or time on the other cookers I could emulate the same thing.
+  * A thin pan mattered only when using the warm function. The one with heater on the bottom tended to make the bottom crispy on warm, but it might've just been because the thermostat was too high too.
 
 It's a little annoying to only get two buttons (white rice / brown rice) on a normal rice cooker, but I can just set a timer too. If need more knobs, would recommend a cuckoo one.
 
