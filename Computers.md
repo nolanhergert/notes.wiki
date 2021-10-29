@@ -14,6 +14,9 @@ How to reset OS X laptop:
 Need YUMI UEFI. Then install a 32-bit linux. 
   * Need to adjust the kernel boot options in the grub.cfg in the drive. Append nomodeset to the "nofloppy" on the line that boots the iso. Trying ubuntu for now, but their support for 32-bit is too old. Now for debian
 
+### Barrier
+Need to start /snap/bin/barrier
+
 ## Vegas Pro
 | Action | Shortcut |
 |--------|----------|
