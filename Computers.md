@@ -11,7 +11,8 @@ How to reset OS X laptop:
   * New style, I think CMD + R at startup.
 
 ### Install linux on 32 bit Apple laptop
-Need YUMI UEFI. Then install a 32-bit linux. Trying ubuntu for now.
+Need YUMI UEFI. Then install a 32-bit linux. 
+  * Need to adjust the kernel boot options in the grub.cfg in the drive. Append nomodeset to the "nofloppy" on the line that boots the iso. Trying ubuntu for now, but their support for 32-bit is too old. Now for debian
 
 ## Vegas Pro
 | Action | Shortcut |
