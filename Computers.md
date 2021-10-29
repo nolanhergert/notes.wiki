@@ -5,7 +5,9 @@ Barrier is the open source successor of Synergy.
   * https://github.com/debauchee/barrier/releases
 
 How to reset OS X laptop:
-  * Old style: https://apple.stackexchange.com/questions/363738/os-x-snow-leopard-wont-boot-into-recovery-mode-need-to-reset-admin-password/363745#363745
+  * Old style(s): https://apple.stackexchange.com/questions/363738/os-x-snow-leopard-wont-boot-into-recovery-mode-need-to-reset-admin-password/363745#363745
+    * Cmd line magic that resets users
+    * Download snow leopard from archive.org
   * New style, I think CMD + R at startup.
 
 ## Vegas Pro
