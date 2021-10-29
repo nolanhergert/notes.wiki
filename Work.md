@@ -1,3 +1,11 @@
+## Questions
+
+
+Where do *you* (my boss) see me? What are the areas that I lack, I need opportunities to grow in these areas.
+  * Don't reveal what you think you are performing at.
+  * Ask manager for his opinion of where I am performing at.
+
+
 ## OOO
 ### Estimate
 6 days remaining, assuming 9 more weeks of 3 hours a week of robotics.
