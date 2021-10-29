@@ -121,3 +121,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Dashcam if needed.
   * Medication / pills / vitamins
   * Hat / bandana, pants, long sleeve shirt for hiking. Sunscreen.
+  * Offline dance-ish music for driving? Or turn on radio?
