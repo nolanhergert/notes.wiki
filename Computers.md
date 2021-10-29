@@ -4,6 +4,10 @@ Trying out old Macbook Pro laptop that I got for cheap.
 Barrier is the open source successor of Synergy.
   * https://github.com/debauchee/barrier/releases
 
+How to reset OS X laptop:
+  * Old style: https://apple.stackexchange.com/questions/363738/os-x-snow-leopard-wont-boot-into-recovery-mode-need-to-reset-admin-password/363745#363745
+  * New style, I think CMD + R at startup.
+
 ## Vegas Pro
 | Action | Shortcut |
 |--------|----------|
