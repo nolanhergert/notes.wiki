@@ -14,8 +14,15 @@ How to reset OS X laptop:
 Need YUMI UEFI. Then install a 32-bit linux. 
   * Need to adjust the kernel boot options in the grub.cfg in the drive. Append nomodeset to the "nofloppy" on the line that boots the iso. Trying ubuntu for now, but their support for 32-bit is too old. Now for debian
 
-### Barrier
+### Barrier Software
 Need to start /snap/bin/barrier
+
+### Just use a hardware thing?
+Keyboard tester: qk-ak7: https://www.aliexpress.com/item/4000943670751.html?src=google&memo1=freelisting&src=google&albch=shopping&acnt=708-803-3821&slnk=&plac=&mtctp=&albbt=Google_7_shopping&albagn=888888&isSmbAutoCall=false&needSmbHouyi=false&albcp=9765122064&albag=101238896618&trgt=1160925223909&crea=en4000943670751&netw=u&device=c&albpg=1160925223909&albpd=en4000943670751&gclid=CjwKCAjwoP6LBhBlEiwAvCcthOqWN0io5TrUJfqVvzTcBC15lW_eKqlpehWzq638f6XNppuBqsh_LBoCRuUQAvD_BwE&gclsrc=aw.ds&aff_fcid=8bc0f66231354002a44e6a163bc4e523-1635825482629-06639-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=8bc0f66231354002a44e6a163bc4e523-1635825482629-06639-UneMJZVf&terminal_id=8ee3dfae546145e18337e2979f1f23b8
+
+There are more expensive ones too.
+
+But won't have trackpad and still have to make case around it. We'll see long term.
 
 ## Vegas Pro
 | Action | Shortcut |
