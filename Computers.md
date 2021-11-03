@@ -22,6 +22,9 @@ Need to start /snap/bin/barrier
   * Latest python that has binary installer is 3.7.4 or something.
 
 ### Just use a hardware thing?
+Connector is 13mm, with 26 pins with .5mm spacing. QK-AK7 below might have the spacing, but doesn't have the proper width (although maybe can still use larger connector, not sure). And doesn't likely let you re-program the microcontroller to get backlight working? Maybe...
+
+
 Keyboard tester: qk-ak7: https://www.aliexpress.com/item/4000943670751.html?src=google&memo1=freelisting&src=google&albch=shopping&acnt=708-803-3821&slnk=&plac=&mtctp=&albbt=Google_7_shopping&albagn=888888&isSmbAutoCall=false&needSmbHouyi=false&albcp=9765122064&albag=101238896618&trgt=1160925223909&crea=en4000943670751&netw=u&device=c&albpg=1160925223909&albpd=en4000943670751&gclid=CjwKCAjwoP6LBhBlEiwAvCcthOqWN0io5TrUJfqVvzTcBC15lW_eKqlpehWzq638f6XNppuBqsh_LBoCRuUQAvD_BwE&gclsrc=aw.ds&aff_fcid=8bc0f66231354002a44e6a163bc4e523-1635825482629-06639-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=8bc0f66231354002a44e6a163bc4e523-1635825482629-06639-UneMJZVf&terminal_id=8ee3dfae546145e18337e2979f1f23b8
 
 There are more expensive ones too.
