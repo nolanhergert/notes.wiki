@@ -1,3 +1,13 @@
+## Music Listening Device
+I've found cheap earbuds from monoprice work quite well. Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?! 
+
+However, it's nice to not have buds in your ear all day, and it's nice to have bluetooth. So thinking about a pair of headphones to try out. I like the Q30 because:
+  * Seems less chinsy
+  * Has app, allows equalizer customization
+  * Good reviews on things, including ANC.
+  * Only $80. Just get at Best Buy so it's local and easy to return.
+  * Just try one and return it if not liking it much.
+
 ## Rice Cooker
 
 ### My opinion
