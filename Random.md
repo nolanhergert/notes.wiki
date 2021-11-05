@@ -1,7 +1,8 @@
 ## Music Listening Device
-I've found cheap earbuds from monoprice work quite well. Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?! 
+I've found cheap earbuds from monoprice + ear muffs work quite well. Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?! 
 
 However, it's nice to not have buds in your ear all day, and it's nice to have bluetooth. So thinking about a pair of headphones to try out. I like the Q30 because:
+  * I tried a bunch at Best Buy. Could tell equalizer differences, but not any real fidelity differences. 90% were comfortable, it's just some were 5X the price of others!
   * Seems less chinsy
   * Has app, allows equalizer customization
   * Good reviews on things, including ANC.
