@@ -1,3 +1,5 @@
+## S
+
 ## LA Trip
 ### Itinerary
 | Foo | Bar |
@@ -17,6 +19,11 @@ Bring car insurance (GEICO proof), and book with Bank of America card that has c
 
 
 ## Slow Travel
+### Van Life
+Seems preferable on the surface to staying in motels. Shower at Crunch Fitness / 24 hour fitness, stay overnight at Walmart if needed. Lets you go to Disneyland / California Adventure / etc. for N days! Take it slower and cheaper.
+
+Probably want a van over a small car for room for sink and heating instruments.
+
 ### While working
 I've tried working *remote*ly before, and my brain takes a few days to settle down. I think if I know I can spend a month in the same place, then it might work! Walk/jog a new route every evening.
 
