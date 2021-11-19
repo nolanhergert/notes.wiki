@@ -1,3 +1,13 @@
+## Cell phone
+Need band 66 for T-Mobile. I thought I wrote down these notes before...
+
+For Geico safe driving app, reasons I wanted a different phone:
+  * No need to drain current phone (although might not be an issue)
+  * Can make recordings / calls while driving. But hmm...maybe I shouldn't be doing that in the first place!
+  * Don't have to mark trip as passenger of another car. Pretty easy to do though.
+
+Maybe don't need one after all.
+
 ## Music Listening Device
 I've found cheap earbuds from monoprice + ear muffs work quite well. Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?! 
 
