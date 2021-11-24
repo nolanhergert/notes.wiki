@@ -1,13 +1,23 @@
 ## Questions
 
-
 Where do *you* (my boss) see me? What are the areas that I lack, I need opportunities to grow in these areas.
   * Don't reveal what you think you are performing at.
   * Ask manager for his opinion of where I am performing at.
 
+## Startups
+Be careful that you are not diluted out of your shares at the next funding rounds. 
+
+>Then a year after I got fired the series A investor led the next round of funding and decided to value the company at $0, so I got diluted by 99.99%. Sounds illegal, right? Well, it probably was, but what am I going to do about it? They have billions of dollars and I had no money.
+
+>> How does one go about learning about these things.
+
+> A very good question that I don't have a good answer to. Management likes that there's a steady stream of new people who don't know that there's a bunch of tricks that get used and so everyone learns them the hard way.
+
+From: https://news.ycombinator.com/item?id=29320078
+
 
 ## OOO
-### Estimate
+### Estimate 2021
 6 days remaining, assuming 9 more weeks of 3 hours a week of robotics.
 
 2 extra hours off WW43.1 for helping Jae get a house.
