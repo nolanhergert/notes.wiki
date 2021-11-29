@@ -1,6 +1,8 @@
 ## Margin instead of bonds
 Change my mind!
 
+Interest is tax deductible.
+
 ### Positive case
 Downturn of a year or two, then recovery
 
