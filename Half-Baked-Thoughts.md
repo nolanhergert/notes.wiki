@@ -1,3 +1,12 @@
+## Margin instead of bonds
+Change my mind!
+
+### Positive case
+Downturn of a year or two, then recovery
+
+### Negative case
+Prolonged downturn (decade?)
+
 ## Neurons
 Here's a thought experiment for you! 
 
@@ -11,7 +20,7 @@ There's a similar deal
 Given that the maximum firing rate of a neuron is 200 times a second, how do we humans hear frequencies above that? 
 
 ### Why are flies so fast?
-Another puzzler for you, why is it that flies are so fast? Are they smarter than people, or is there another reason? 
+Another puzzler for you, why is it that insects that fly are so fast? Are they smarter than people, or is there another reason? 
 
 Slow mo guys damselfly eating smaller fly really fast: https://www.youtube.com/watch?v=dOyc98tV5kA
 
