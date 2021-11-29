@@ -5,6 +5,8 @@ Interest is tax deductible.
 
 I-bonds. They rate reset, correct? High value now, 7%.
 
+ERN article on asset allocation.
+
 ### Positive case
 Downturn of a year or two, then recovery
 
