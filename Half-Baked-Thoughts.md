@@ -3,6 +3,8 @@ Change my mind!
 
 Interest is tax deductible.
 
+I-bonds. They rate reset, correct? High value now, 7%.
+
 ### Positive case
 Downturn of a year or two, then recovery
 
