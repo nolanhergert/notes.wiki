@@ -1,7 +1,16 @@
 ## Margin instead of bonds
 Change my mind!
 
-Interest is tax deductible.
+### Caveats
+  * I'm fairly emotionless. Ok with seeing assets drop 30%. I sold my bonds and bought more stocks in 2020's downturn.
+  * I'm young. It's still funny money to some extent instead of life savings. I can see it being a different story for someone older.
+
+### Pros
+  * Interest is tax deductible
+  * Only acquire stable assets when you need it. Overnight interest rates will be low at that point too.
+
+### Cons
+  * 
 
 I-bonds. They rate reset, correct? High value now, 7%.
 
