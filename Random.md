@@ -1,3 +1,12 @@
+## FIRST
+I have philosophical notes elsewhere
+
+### Using EasyLED controller
+Seems to be allowed, ish. As long as it's COTS and not reprogrammable, which it basically is to the students.
+
+https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/game-manual-part-1-traditional-events.pdf
+https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/legal-illegal-parts-list.pdf
+
 ## Cell phone
 Need band 66 for T-Mobile. I thought I wrote down these notes before...
 
