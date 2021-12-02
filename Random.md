@@ -3,6 +3,9 @@ Effects of Printing Parameters on the Fatigue Behaviour of 3D-Printed ABS under 
 
 Want larger nozzle size and larger layer thickness, interesting.
 
+But this other paper shows it as pretty similar strength, but not strain.
+
+ https://www.sculpteo.com/blog/2014/05/14/right-plastic-production-method-part-3/
 ## FIRST
 I have philosophical notes elsewhere
 
