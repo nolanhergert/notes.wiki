@@ -1,3 +1,8 @@
+## 3d Printed Strength vs Injection Molded
+Effects of Printing Parameters on the Fatigue Behaviour of 3D-Printed ABS under Dynamic Thermo-Mechanical Loa ....
+
+Want larger nozzle size and larger layer thickness, interesting.
+
 ## FIRST
 I have philosophical notes elsewhere
 
