@@ -1,3 +1,10 @@
+## Photogrammetry
+### Higher depth resolution
+Make sure that the images match each other (exposure, color balance, etc all are locked) so the albedo matches. They recommend RAW, but that seems overkill.
+
+https://www.reddit.com/r/photogrammetry/comments/gmbi6b/meshroom_how_to_achieve_higher_depth_resolution/
+
+
 ## Injection Molding 
 Just kinda cool for now. Don't have an immediate use for it unless I can get it to pot the electronics *with* external wires. "Overmolding" might be the keyword, and it just might work! Need to use up the clear art epoxy resin I already have for now.
 
