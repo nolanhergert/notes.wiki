@@ -15,7 +15,19 @@
 | Jan 1 2016 | Paid off all loans! (~$10K to G&G I think) |
 | July 2015 | Started work at Intel! |
 
-## Lawsuits / Insurance
+## Financial Advisor
+From: https://adviceonlyfinancial.com/advice-action-interview-allan-roth
+> My goal is to put them in the driver’s seat and fire myself, since I know I don’t know what the stock market will do next year, what the hot companies or sectors will be, even whether intermediate-term rates will rise or fall.
+
+> While every my model has conflicts, I wanted to be free to:
+
+>  * Recommend paying down a mortgage since it’s the inverse of a bond.
+>  * Recommending any product I saw anywhere such as CDs with early withdrawal penalties directly with banks or credit unions.
+>  * Recommend high quality fixed income as an AUM advisor might not recommend a bond fund yielding 2.3% if they were charging the client nearly half at 1%.
+>  * Not have a conflict in a pension analysis and be more objective in whether a client should roll over their 401K to an IRA, as many 401Ks have great options such as Vanguard Institutional class funds or the TSP with the G fund (I wish I had access to).
+>  * Most importantly, to be able to work toward simplicity since a client might not want to pay AUM for a simple portfolio.
+
+## Lawsuits / Insurance / Umbrella
 Someone can't sue for IRA / 401k assets, but they can garnish future wages.
 
 Trying to decide if I want an umbrella policy or not...
