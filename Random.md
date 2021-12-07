@@ -1,3 +1,10 @@
+## Name badge
+Ohh, man...does anyone else want to do one of these .if someone is feeling artsy and creative and wanting to design a badge, I can help out with the design and electronics! https://hackaday.com/2019/09/19/pictorial-guide-to-the-unofficial-electronic-badges-of-def-con-27/
+
+Diffuses LEDs (I think side lit or maybe backwards lit, not sure) with hot glue on back and substrate. https://youtu.be/rE-X1XRsXYE?t=109
+  * Hackaday on that one: https://hackaday.io/project/165320/components
+  * His defcon talk: https://www.youtube.com/watch?v=Sbkvza8cKQE
+
 ## 3d Printed Strength vs Injection Molded
 Effects of Printing Parameters on the Fatigue Behaviour of 3D-Printed ABS under Dynamic Thermo-Mechanical Loa ....
 
