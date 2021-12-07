@@ -8,6 +8,15 @@
 | March 2021 | Chalazion Surgery | $240.24 | 
 | March 2021 | Eye Drops for surgery | $12.92 | 
 
+## 2021
+
+### Bonuses needing 1099s
+  * Bank of America biz checking (500). Normal checking?
+  * Merrill Edge (500)
+  * Interactive Brokers (a little under a 1000)
+  * USBank (biz checking 300)
+#### Small
+  * Discover
 ## 2020
 
 
