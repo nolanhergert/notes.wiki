@@ -15,6 +15,7 @@
   * Merrill Edge (500)
   * Interactive Brokers (a little under a 1000)
   * USBank (biz checking 300)
+  * SoFi loan and referral income. $1K?
 #### Small
   * Discover
 ## 2020
