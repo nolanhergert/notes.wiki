@@ -1,5 +1,7 @@
 ## Questions
 
+
+## Salary
 Where do *you* (my boss) see me? What are the areas that I lack, I need opportunities to grow in these areas.
   * Don't reveal what you think you are performing at.
   * Ask manager for his opinion of where I am performing at.
@@ -53,6 +55,10 @@ https://nolanhergert.github.io/notes_old/work.html
 I want to do stuff that matters. That people will use.
 
 Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
+
+### Novocure
+  * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
+  * 
 
 ### Fun <for me>
   * Enabling lots of folks in Africa to have cheaper banking. https://www.wave.com/en/about/
