@@ -20,6 +20,25 @@ I have philosophical notes elsewhere
 Seems to be allowed, ish. As long as it's COTS and not reprogrammable, which it basically is to the students.
 
 https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/game-manual-part-1-traditional-events.pdf
+
+```
+<RE13> Light Sources - Functional and/or decorative light sources (including LEDs) are allowed with the
+following constraints:
+a. Focused or directed light sources (for example: lasers and mirrors) are not allowed except for the REV
+Robotics 2m Distance sensor (REV-31-1505).
+b. Light-source control by compatible ports on the REV Expansion Hub or REV Control Hub is allowed.
+c. Commercial Off the Shelf (COTS) interface modules (without user programmable microprocessors) are
+allowed between the light source and the components listed in <RE13>b.
+d. The only approved power sources for lights are as follows:
+i. Internal (as supplied by the Commercial Off the Shelf manufacturer) battery pack or battery
+holder.
+34 | FIRST® Tech Challenge Game Manual Part 1 – Traditional Events
+Revision 1.3: 12/1/2021
+ii. REV Expansion Hub or REV Control Hub Motor-control ports, XT30 ports, 5V auxiliary power
+ports, and I2C sensor ports.
+```
+
+
 https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/legal-illegal-parts-list.pdf
 
 ## Cell phone
