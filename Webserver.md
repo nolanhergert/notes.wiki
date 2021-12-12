@@ -1,4 +1,12 @@
 ## The Immigrant Story
+### Dec 11
+  * Crashed again, this time from someone spamming wp-login.
+  * Lots of errors from mysql. Was able to repair though?!
+```
+The wp_postmeta table is not okay. It is reporting the following error: 28 clients are using or haven't closed the table properly. WordPress will attempt to repair this table…
+    Successfully repaired the wp_postmeta table.
+```
+
 Watchdog timer for mysql? Really, I'd like a lower ram version. Why does it take so much RAM? Especially if so much of our stuff is cached and *not* in mysql? Weird.
 
 Digital Ocean's recommendations on load testing tools: https://www.digitalocean.com/community/tutorials/an-introduction-to-load-testing
