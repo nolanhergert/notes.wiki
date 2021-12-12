@@ -58,7 +58,9 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
 
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
-  * 
+  * I enjoy developing and optimizing algorithms
+    * Enjoyed 
+    * Developed a 
 
 ### Fun <for me>
   * Enabling lots of folks in Africa to have cheaper banking. https://www.wave.com/en/about/
