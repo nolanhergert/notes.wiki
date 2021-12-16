@@ -15,6 +15,9 @@
 | Jan 1 2016 | Paid off all loans! (~$10K to G&G I think) |
 | July 2015 | Started work at Intel! |
 
+## Quantitative Easing
+Why does QE lead to "everything bubble"? People have to take out loans in order to take advantage of QE, right? So lots of ppl are leveraged?
+
 ## Financial Advisor
 From: https://adviceonlyfinancial.com/advice-action-interview-allan-roth
 > My goal is to put them in the driver’s seat and fire myself, since I know I don’t know what the stock market will do next year, what the hot companies or sectors will be, even whether intermediate-term rates will rise or fall.
