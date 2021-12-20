@@ -94,8 +94,19 @@ To your taxable point, it is actually better in some situations to contribute to
 Something that's a good start/concept for asset location tradeoffs: https://observablehq.com/@russelldmatt/ira-tax-stuff
 
 ### Buying Stuff
+https://www.smbc-comics.com/comic/lions
+#### Logitech Mouse
+  * I like the infinity scroll mouse, right? Lost remote control for it. It's heavier too.
+  * But now my brain sees that lighter is better for gaming. Aaand all of a sudden it doesn't want a heavier mouse. Hahahaha. 
+
+
+#### Macbook Pro Keyboard
   * Just lost an eBay bid at the last second for an old-style MacBook Pro whose keyboard I kind of like. For whatever reason, I don't really feel like buying it anymore, despite feeling intense "hole burning in pocket" feelings before. Maybe later?
+  * I bought it a year or two later on Craigslist, the feeling came back. Aaand it was cool, but not cool enough to build a custom PCB around it. Since the laptop itself was so old, I couldn't easily install working remote control software that would work with work VPN, etc. So frustrating. Killed 10 hours.
+
+
 
 ### Appetite
   * Why couldn't I get enough of barbecue chips two months ago but now can't really stand them?! Weird. It'll probably come back soon.
     * <6 months later> Nope!
+    * <Dec 2021> Nope!
