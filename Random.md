@@ -1,3 +1,8 @@
+## Getting Action
+If your identity is stolen or you need a company to take action, it's subtle but useful to act like a professional lawyer. Kalzemeus 
+
+https://www.kalzumeus.com/2017/09/09/identity-theft-credit-reports/
+
 ## Name badge
 Ohh, man...does anyone else want to do one of these .if someone is feeling artsy and creative and wanting to design a badge, I can help out with the design and electronics! https://hackaday.com/2019/09/19/pictorial-guide-to-the-unofficial-electronic-badges-of-def-con-27/
 
