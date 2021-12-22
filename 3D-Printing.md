@@ -4,7 +4,27 @@
 Command to download existing firmware and settings: https://www.hubs.com/talk/t/should-i-update-my-firmware/9680/7
 
 Can use avrdude from sailfish ReplicatorG download. Connect to it first in the GUI, then you can run the below command to download firmware.
-`avrdude -Cavrdude.conf -pm1280 -P COM5 -cstk500v1 -b57600 -U flash:r:FFCP_flash.hex:i`
+`avrdude -p m1280 -P COM5 -c stk500v1 -b 57600 -U flash:r:makerbot_flash.hex:i`
+`avrdude -p m1280 -P COM5 -c stk500v1 -b 57600 -U eeprom:r:makerbot_eeprom.hex:i`
+
+Files are in uploads. Some other output
+
+`[20:54:20] Motherboard firmware v7.6 (Lower)
+[20:54:20] Bot StepsPerMM Axis 3: 96.275202 machine xml has: 96.275201, updating bot
+[20:54:20] Bot StepsPerMM Axis 4: 96.275202 machine xml has: 1.0, updating bot
+[20:54:20] Bot Length Axis 0: -1 machine xml has: 285, updating bot
+[20:54:20] Bot Length Axis 1: -1 machine xml has: 152, updating bot
+[20:54:20] Bot Length Axis 2: -1 machine xml has: 155, updating bot
+[20:54:20] Bot Length Axis 3: -1 machine xml has: 100000, updating bot
+[20:54:20] Bot Length Axis 4: -1 machine xml has: 0, updating bot
+[20:54:20] Bot Maximum Feed Rate Axis 0: -1.0 machine xml has: 18000.0, updating bot
+[20:54:20] Bot Maximum Feed Rate Axis 1: -1.0 machine xml has: 18000.0, updating bot
+[20:54:20] Bot Maximum Feed Rate Axis 2: -1.0 machine xml has: 1170.0, updating bot
+[20:54:21] Bot Maximum Feed Rate Axis 3: -1.0 machine xml has: 1600.0, updating bot
+[20:54:21] Bot Maximum Feed Rate Axis 4: -1.0 machine xml has: 0.0, updating bot
+[20:54:21] Reset Board
+[20:54:23] Read timed out.
+`
 
 
 ## Photogrammetry
