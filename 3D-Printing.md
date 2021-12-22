@@ -1,4 +1,10 @@
+## Makerbot with Prusaslicer
+Need to set up a profile. https://www.youtube.com/watch?v=Wz2Soog4HkQ
+
+Then convert gcode to x3g, or run with ReplicatorG ... for sailish? https://www.instructables.com/Gcode-to-X3g/. Since I can't run from sd card currently...
+
 ## Notes from Makerbot 3D Printer Sailfish
+Only benefit for using Sailfish newer version is better sd card support.
 
 
 Command to download existing firmware and settings: https://www.hubs.com/talk/t/should-i-update-my-firmware/9680/7
