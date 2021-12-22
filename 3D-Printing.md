@@ -1,3 +1,12 @@
+## Notes from Makerbot 3D Printer Sailfish
+
+
+Command to download existing firmware and settings: https://www.hubs.com/talk/t/should-i-update-my-firmware/9680/7
+
+Can use avrdude from sailfish ReplicatorG download. Connect to it first in the GUI, then you can run the below command to download firmware.
+`avrdude -Cavrdude.conf -pm1280 -P COM5 -cstk500v1 -b57600 -U flash:r:FFCP_flash.hex:i`
+
+
 ## Photogrammetry
 ### Higher depth resolution
 Make sure that the images match each other (exposure, color balance, etc all are locked) so the albedo matches. They recommend RAW, but that seems overkill.
