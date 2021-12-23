@@ -4,6 +4,8 @@ Think security cameras with logging but hopefully smarter.
 https://github.com/ccrisan/motioneyeos/wiki
 
 Probably want a raspberry pi for it?
+
+Maybe want to combine / go along with octoprint and spaghetti detection / remote monitoring for 3d printer?
 ## Getting Action
 If your credit card or identity is stolen or you need a company to take action, it's subtle but useful to act like a professional lawyer. Kalzemeus 
 
