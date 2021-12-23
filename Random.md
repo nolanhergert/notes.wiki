@@ -1,5 +1,11 @@
+## Remote Monitoring
+Think security cameras with logging but hopefully smarter.
+
+https://github.com/ccrisan/motioneyeos/wiki
+
+Probably want a raspberry pi for it?
 ## Getting Action
-If your identity is stolen or you need a company to take action, it's subtle but useful to act like a professional lawyer. Kalzemeus 
+If your credit card or identity is stolen or you need a company to take action, it's subtle but useful to act like a professional lawyer. Kalzemeus 
 
 https://www.kalzumeus.com/2017/09/09/identity-theft-credit-reports/
 
