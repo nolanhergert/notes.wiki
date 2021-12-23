@@ -11,14 +11,9 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
   * Will I still need reading glasses for up close work later on in life?
   * Work provides $2000 off with plus vision plan. Can sign up next week still.
 
-$2000 allowance both eyes for Custom
-LASIK, Custom PRK, Bladeless LASIK,
-LASIK, or PRK
+_$2000 allowance both eyes for Custom LASIK, Custom PRK, Bladeless LASIK, LASIK, or PRK_
 
-Average 15% off the regular price or 5%
-offthepromotionalprice; discounts only
-available from contracted facilities Once
-per lifetime
+_Average 15% off the regular price or 5% off the promotional price; discounts only available from contracted facilities Once per lifetime_
 
 ## Blood work history
 Blood work is on Ledger Google sheet
