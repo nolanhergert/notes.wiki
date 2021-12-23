@@ -6,6 +6,10 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
   * Also yearly non-hdhp providence was $680 w/ deductible of $150, whereas HDHP was $1400 before deductible was reached. I'm still better off (based on history) with a HDHP. They tend to come in spurts of lots, then very little. But if I was using it all the time, then it'd be better to do PCP (non-HDHP)
 
 
+## Lasik?
+  * Is it safe to do with -8? Need to ask
+  * Will I still need reading glasses for up close work later on in life?
+
 ## Blood work history
 Blood work is on Ledger Google sheet
 
