@@ -1,3 +1,19 @@
+## Oatmeal spice recipe
+Haha, this website has nearly the same thing for apple pie and mulling spice. 
+
+Thankfully, while mulling spices is out at Winco, I can buy the bulk ingredients by hand.
+```
+4 tablespoons ground cinnamon
+1 1/2 teaspoons ground nutmeg
+1/2 teaspoon ground allspice
+1 teaspoon ground ginger
+1 1/2 teaspoons ground cardamom
+<organic orange peel (or just zest? not sure), use potato peeler?>
+
+Dry the <fresh> ginger and orange peel overnight, then put them all in coffee (spice) grinder
+```
+
+
 ## Remote Monitoring
 Think security cameras with logging but hopefully smarter.
 
