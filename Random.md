@@ -6,7 +6,7 @@ Super capacitor? Wonder how long it would last with a stepper motor. Don't reall
 ### Motor
 I am liking a cheap stepper motor, potentially removing gears and microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
   * https://luni64.github.io/TeensyStep/
-  * Or use the 5V motor driver that you bought. TMC2208 is 4.5V minimum, great!
+  * Or use the 5V motor driver that you bought. TMC2208 is 4.5V minimum and way less noise than A4988 supposedly, great!
 
 Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
