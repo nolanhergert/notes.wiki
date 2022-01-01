@@ -10,7 +10,7 @@ I am liking a cheap stepper motor, potentially removing gears and microstepping 
 
 Not sure how powerful the cheap and small ones will be. Just gotta try it out.
 
-
+Need braking, so it rules most direct drive dc motors out unless they are geared and have position feedback.
 
 ## Oatmeal spice recipe
 Haha, this website has nearly the same thing for apple pie and mulling spice. 
