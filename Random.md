@@ -1,8 +1,16 @@
 ## Slow motion roller coaster with hot wheels tracks
 
+### Power
+Super capacitor? Wonder how long it would last with a stepper motor. Don't really want to be swapping coin cell batteries...
 
 ### Motor
-I am liking a cheap stepper motor, potentially microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
+I am liking a cheap stepper motor, potentially removing gears and microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
+  * https://luni64.github.io/TeensyStep/
+  * Or use the 5V motor driver that you bought.
+
+Not sure how powerful the cheap and small ones will be. Just gotta try it out.
+
+
 
 ## Oatmeal spice recipe
 Haha, this website has nearly the same thing for apple pie and mulling spice. 
