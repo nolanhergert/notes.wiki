@@ -7,6 +7,8 @@ https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References thi
 
 ### Power
 Super capacitor? Wonder how long it would last with a stepper motor. Don't really want to be swapping coin cell batteries...
+  * Ah = Farads * DeltaVolts / 3600. From: https://ivoras-electronics.tumblr.com/post/145113251107/converting-farads-to-mah
+  * So 5F * 1.5V / 3600 * 1000 = 2mAh. But I don't need one hour! I need seconds. Jury-rigging, 500mA for 15 seconds. Not so bad!
 
 ### Motor
 I am liking a cheap stepper motor, potentially removing gears and microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
