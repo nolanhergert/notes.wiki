@@ -1,3 +1,9 @@
+## Slow motion roller coaster with hot wheels tracks
+
+
+### Motor
+I am liking a cheap stepper motor, potentially microstepping it when needed, but still able to speed it up to fast speed (no gear reduction). Don't need a lot of torque, and would like it cheap so lots of people can implement it.
+
 ## Oatmeal spice recipe
 Haha, this website has nearly the same thing for apple pie and mulling spice. 
 
