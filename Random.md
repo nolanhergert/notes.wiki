@@ -1,5 +1,10 @@
 ## Slow motion roller coaster with hot wheels tracks
 
+### Camera streaming
+There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
+
+https://www.reddit.com/r/esp32/comments/mz6bnx/esp32_camera_fpv/. References this apparently good talk: https://media.ccc.de/v/36c3-10630-wifibroadcast. Project; https://github.com/jeanlemotan/esp32-cam-fpv
+
 ### Power
 Super capacitor? Wonder how long it would last with a stepper motor. Don't really want to be swapping coin cell batteries...
 
