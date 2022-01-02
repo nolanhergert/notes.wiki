@@ -1,6 +1,8 @@
 ## Slow motion roller coaster with hot wheels tracks
 
 ### Mounting track
+Off the shelf pipe? 
+  * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
 Want tightenable ball and socket so it's orientable, strong, and lasts a while hopefully. 
   * https://www.thingiverse.com/thing:5161432, or original. https://www.thingiverse.com/thing:2069128
   * Want to modify so it works for PVC pipe.
