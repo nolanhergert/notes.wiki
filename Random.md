@@ -1,5 +1,10 @@
 ## Slow motion roller coaster with hot wheels tracks
 
+### Mounting track
+Want tightenable ball and socket so it's orientable, strong, and lasts a while hopefully. 
+  * https://www.thingiverse.com/thing:5161432, or original. https://www.thingiverse.com/thing:2069128
+  * Want to modify so it works for PVC pipe.
+
 ### Camera streaming
 There are some good ESP32 projects, and the latency is great! (<100ms). I've tested with an action cam, and it's more like 200ms.
 
