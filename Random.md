@@ -1,5 +1,10 @@
 ## Slow motion roller coaster with hot wheels tracks
 
+### Realistic model
+
+### Realistic motion
+Use accelerometer, maybe gyroscope and use gravity at 1/16 or whatever. Also put down colored sticky things that the camera or color sensor pick up on to slow down, speed up, etc.
+
 ### Mounting track
 Off the shelf pipe? 
   * Duplos and legos break too easily with strain at top. Knex works, but seems too flexible and too long to set up?
