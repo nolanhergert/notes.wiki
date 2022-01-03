@@ -82,8 +82,9 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Earbuds w/ microphone for calls. Make sure that it sounds good, especially compared to laptop microphone. Bring a backup.
   * Are the flight dates right
   * Tell credit cards / debit cards you are traveling.
-  * Load up travel debit card, they refund atm fees. 
-    * Use capital one debit card? https://www.creditkarma.com/credit-cards/i/no-fee-debit-cards-for-international-travel
+  * Load up travel Charles Schwab debit card, as they refund foreign bank's atm fees and have no foreign transaction fees.
+    * Unfortunately closed it, but can reapply later if it's an issue. 
+    * Use capital one debit card? But doesn't refund bank atm fees. https://www.creditkarma.com/credit-cards/i/no-fee-debit-cards-for-international-travel
     * Unfortunately or fortunately closed Charles Schwab debit card. But can reapply later if it's an issue.
   * Use Capital One Savor for 4% back on restaurants, 3% on grocery, and no foreign transaction fee and no setup. But have a backup too.
   * Vaccine card, passport, minimal credit cards (include Fidelity card for CA flight), Oregon ID, photos of everything. Emergency 4-5 days of money in case you need to transfer money from U.S. and the debit card doesn't work. 1% transaction fee. Store in middle of backpack. Ask at hostel to borrow a lock or keep in safe.
