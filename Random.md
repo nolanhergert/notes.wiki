@@ -1,3 +1,7 @@
+## 2022 First FRC Season
+Monkey bars FTW? Probably easiest to obtain RP. However, can get it through individual performance to top bar or by lifting two others to 2nd bar. Interesting. 
+
+If have time to do a shooter, can simplify by gathering balls on ground and shoving over to station. Easier loading mechanism. Although intake and shooting isn't *that* bad.
 
 ## Oatmeal spice recipe
 Haha, this website has nearly the same thing for apple pie and mulling spice. 
