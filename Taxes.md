@@ -8,14 +8,22 @@
 | March 2021 | Chalazion Surgery | $240.24 | 
 | March 2021 | Eye Drops for surgery | $12.92 | 
 
+## 2022
+### Bonuses
+  * Schwab, $500
+  * USBank (biz checking 300)
+
 ## 2021
 
 ### Bonuses needing 1099s
   * Bank of America biz checking (500). Normal checking?
   * Merrill Edge (500)
   * Interactive Brokers (a little under a 1000)
-  * USBank (biz checking 300)
+  * ~~USBank normal checking $400~~
   * SoFi loan and referral income. $1K?
+  * Wells Fargo (checking 400)
+  * Fidelity, several signup bonuses.
+  * 
 #### Small
   * Discover
 ## 2020
