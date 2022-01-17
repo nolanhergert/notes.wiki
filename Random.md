@@ -3,8 +3,15 @@ Monkey bars FTW? Probably easiest to obtain RP. However, can get it through indi
 
 If have time to do a shooter, can simplify by gathering balls on ground and shoving over to station. Easier loading mechanism. Although intake and shooting isn't *that* bad.
 
-Vision tracking:
-  * More of theory: https://www.youtube.com/watch?v=rLwOkAJqImo
+### Vision
+  * More of theory: https://www.youtube.com/watch?v=rLwOkAJqImo. 254, emphasizes latency of vision relative to other sensors, but might not be a problem with the limelight.
+
+#### Distance Estimation
+Why is height best? 
+  * Area / width isn't great from off angles, ok makes sense.
+  * How much resolution can you get from height though? Probably enough.
+
+
 
 ## Oatmeal spice recipe
 Haha, this website has nearly the same thing for apple pie and mulling spice. 
