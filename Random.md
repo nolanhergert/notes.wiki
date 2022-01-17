@@ -3,6 +3,9 @@ Monkey bars FTW? Probably easiest to obtain RP. However, can get it through indi
 
 If have time to do a shooter, can simplify by gathering balls on ground and shoving over to station. Easier loading mechanism. Although intake and shooting isn't *that* bad.
 
+Vision tracking:
+  * More of theory: https://www.youtube.com/watch?v=rLwOkAJqImo
+
 ## Oatmeal spice recipe
 Haha, this website has nearly the same thing for apple pie and mulling spice. 
 
