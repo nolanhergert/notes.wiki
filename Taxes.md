@@ -21,7 +21,7 @@
   * Interactive Brokers (a little under a 1000)
   * ~~USBank normal checking $400~~
   * SoFi loan and referral income. $1K?
-  * Wells Fargo (checking 400)
+  * ~~Wells Fargo (checking 400)~~
   * Fidelity, several signup bonuses.
   * 
 #### Small
