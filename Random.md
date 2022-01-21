@@ -229,6 +229,7 @@ https://cameronfreeman.com/personal/confessions-cult-leader-lifestream-seminar-e
 https://cameronfreeman.com/personal/confessions-cult-leader-lifestream-seminar-experience/
 
 ## Toastmasters (technical)
+### Goals
 Want to:
   * Know better what technical people are looking for in a presentation.
   * Get honest immediate feedback on my presentation quality, determine how important it is to fix, and improve if necessary.
@@ -237,6 +238,26 @@ Want to:
 Don't want to:
   * Say lots about nothing that matters.
   * Spend endless hours on improving the last 10% of speaking ability. I don't value it *that* much.
+
+### Table Topics
+https://toastmasters.fandom.com/wiki/Table_Topics_Ideas
+
+Describe modern inventions (and how people typically use them) to someone from long ago. 
+Selfie stick, iphone, traffic light, 
+I like objects that don't just solve problems that didn't exist 500 years ago, but solve problems caused by inventions that didn't exist 500 years ago. For example:
+
+Traffic light
+Football helmet
+Bowling pin
+Selfie stick
+Lawnmower
+Outlet cover
+Exercise ball
+Cat tower
+DVD
+
+
+Made to stick / memorable practice ideas
 
 ## Electronics Torture Chamber
 Want thermal cycling (freezing?), salt fog (salt won't evaporate normally). Thinking of just having a module in the freezer. 
