@@ -11,6 +11,9 @@ Why is height best?
   * Area / width isn't great from off angles, ok makes sense.
   * How much resolution can you get from height though? Probably enough.
 
+### Control
+Will is saying that ramsete includes friction while turning inside its effective track width figure.
+
 
 
 ## Oatmeal spice recipe
