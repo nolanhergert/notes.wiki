@@ -1,6 +1,7 @@
 ## Good Contact Numbers
   * Fidelity 401k: 1(866) 630-9722
   * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
+  * Citi: 1-800-846-5200, press 0 for immediate access since you don't have a registered checking account.
 
 ## HSA
 | Date | Name | Amount |
