@@ -1,5 +1,10 @@
-## Links
-### Pick Automatic Investments
+## Good Contacts
+### Numbers
+  * Fidelity 401k: 1(866) 630-9722
+  * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
+  * Citi: 1-800-846-5200, press 0 for immediate access since you don't have a registered checking account.
+
+### Links: Pick Automatic Investments
   * Fidelity 401k BrokerageLink: On main BrokerageLink page in a box. (can't paste here due to account number >.<)
   * Fidelity HSA (further down the page): https://workplaceservices.fidelity.com/mybenefits/healthsavings/navigation/hsa/investing/overview
   * Fidelity Brokerage: https://digital.fidelity.com/ftgw/digital/scheduled-transfers/
