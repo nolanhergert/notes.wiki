@@ -1,3 +1,8 @@
+## Work Week Clock Windows
+I use T-Clock. Here's the format:
+
+`h:nn "WW"Wi.wi\n yyyy-mm-dd`
+
 ## 2022 First FRC Season
 Monkey bars FTW? Probably easiest to obtain RP. However, can get it through individual performance to top bar or by lifting two others to 2nd bar. Interesting. 
 
