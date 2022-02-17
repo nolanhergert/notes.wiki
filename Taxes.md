@@ -11,6 +11,8 @@
 
 ## 2021
 
+Write off biz expenses as sole prop? Stuff? It's more like a hobby at this point though.
+
 ### Bonuses needing 1099s
   * Bank of America biz checking (500). Normal checking?
   * Merrill Edge (500)
