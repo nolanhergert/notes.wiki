@@ -21,14 +21,15 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
-| Radzik | Aug 11 | $104.21 |
-| Cancer Initial Oncology Appt | July 14 | $19.40 |
-| Cancer CT Scan | July 8 | $46.37 |
-| Cancer Surgery Hospital Services | June 23 | $445 |
-| Cancer Anesthesia | June 23 | $37 after insurance | 
-| Cancer Surgeon | June 23? | $411 total (2 bills) |
+| Pham remote appt | Feb 22 2022 | $201.05 |
+| Radzik | Aug 11 2021 | $104.21 |
+| Cancer Initial Oncology Appt | July 14 2021 | $19.40 |
+| Cancer CT Scan | July 8 2021 | $46.37 |
+| Cancer Surgery Hospital Services | June 23 2021 | $445 |
+| Cancer Anesthesia | June 23 2021 | $37 after insurance | 
+| Cancer Surgeon | June 23? 2021 | $411 total (2 bills) |
 | Cancer Blood work | June 21 2021 | $119.37 |
-| Cancer Ultrasound | June 15 | $229 |
+| Cancer Ultrasound | June 15 2021 | $229 |
 | NW Urology (initial exam) | June 21 2021 | $324.10 |
 | Dental Cleaning | May 2021 | $17.10 |
 | Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 |
