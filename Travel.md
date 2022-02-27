@@ -1,4 +1,6 @@
-## S
+## Naxos, Greece
+Mom heard about this island. Just writing this place down: https://en.spitogatos.gr/property/2111593860
+
 
 ## LA Trip
 ### Itinerary
