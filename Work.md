@@ -23,6 +23,7 @@ From: https://news.ycombinator.com/item?id=29320078
 Tuesday and Thursday left at 3pm for robotics.
 
 1.65 days off for robotics in WW5-6. 
+2 days off for robotics in WW10 and WW11.
 
 ### Estimate 2021
 6 days remaining, assuming 9 more weeks of 3 hours a week of robotics.
