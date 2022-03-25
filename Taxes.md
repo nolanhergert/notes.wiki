@@ -10,6 +10,7 @@
   * USBank (biz checking 300)
 
 ## 2021
+Is refund from previous tax year taxable? Something about only if it's itemized...weird. https://www.hrblock.com/tax-center/filing/adjustments-and-deductions/is-a-state-refund-taxable/
 
 Write off biz expenses as sole prop? Stuff? It's more like a hobby at this point though.
 
