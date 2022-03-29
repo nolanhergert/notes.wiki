@@ -1,3 +1,18 @@
+## High School Investment Simulation Activity
+End goal is to show a scaled version of reality. Expected outcomes:
+  * While you can bet the farm on a few stocks (and need to in order to outperform), in aggregate you can't outperform the index. 
+  * Index funds take no effort and guarantee average, that's ok here! 
+
+### Scaling Reality
+  * Insulated from the real stock market, yet inspired by it.
+  * Shares are traded among the class, prices are set based on these transactions.
+  * Dividends are paid periodically, making value investing a thing
+  * Throw some "cool" brands (and "bad" brands?) in there, so that "castles in the sky" is also a thing, and is indistinguishable from actual value too.
+  * Give each student $25 in real money to invest? (paid out at the end)
+  * Bad and good events get pulled from a pile and happen randomly to each company. Affects dividend going forward
+
+Wonder what Khan Academy has put out on this.
+
 ## Margin instead of bonds
 Change my mind!
 
