@@ -13,6 +13,8 @@ End goal is to show a scaled version of reality. Expected outcomes:
 
 Wonder what Khan Academy has put out on this.
 
+Matt had a good idea too, compress a *real* time period of stock market from 1 month down to 1 day. So long time period effects.
+
 ## Margin instead of bonds
 Change my mind!
 
