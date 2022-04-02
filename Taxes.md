@@ -18,10 +18,12 @@ Do I need to pay new metro housing tax?
 
 Write off margin interest (some at IBKR, some at Schwab), total of $150? Itemized deductions, if applicable.
 
+Only counting 10% of IDA contribution as deductible because of Federal Charitable Allowance. 90% is getting returned to me for Oregon as tax gift thing.
+
 ### Bonuses needing 1099s
-  * Bank of America biz checking (500). Normal checking?
-  * Merrill Edge (500)
-  * Interactive Brokers (a little under a 1000)
+  * ~~Bank of America biz checking (500). Normal checking?~~
+  * ~~Merrill Edge (500)~~
+  * ~~Interactive Brokers (a little under a 1000)~~
   * ~~USBank normal checking $400~~
   * SoFi loan and referral income. $1K?
   * ~~Wells Fargo (checking 400)~~
