@@ -16,6 +16,8 @@ Write off biz expenses as sole prop? Stuff? It's more like a hobby at this point
 
 Do I need to pay new metro housing tax?
 
+Write off margin interest (some at IBKR, some at Schwab), total of $150? Itemized deductions, if applicable.
+
 ### Bonuses needing 1099s
   * Bank of America biz checking (500). Normal checking?
   * Merrill Edge (500)
