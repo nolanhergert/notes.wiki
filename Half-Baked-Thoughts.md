@@ -9,7 +9,7 @@ End goal is to show a scaled version of reality. Expected outcomes:
   * Dividends are paid periodically, making value investing a thing
   * Throw some "cool" brands (and "bad" brands?) in there? (Instead of A,B,C,D) so that "castles in the sky" is also a thing, which is indistinguishable from actual value too. "whatever the market will bear"
   * Give each student $25 in real money to invest? (paid out at the end)
-  * Add some "Life" elements, such as random expenses or bonuses that show up? 
+  * Add some "Life" elements, such as random expenses or bonuses that show up for each person? 
   * A die roll for each day determines small dividend movements up and down for that day. If, say, a middle-ish number is hit, you pull from the good and bad events pile. These can affect dividends right now, or dividends a few days in the future.
   * How to implement an index fund? I think I can do it realistically. Have it sort of act like market maker. Pay a spread / premium based on what stocks you need / don't need. Will have tracking error!
   * Kalzemeus has a great set of writeups on implementing this for his failed startup, Starfighter / Stockfighter.
