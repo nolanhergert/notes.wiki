@@ -4,6 +4,8 @@
 | March 2021 | Chalazion Surgery | $240.24 | 
 | March 2021 | Eye Drops for surgery | $12.92 | 
 
+## General Notes
+  * Start with most niche deductions first, to ensure your tax software supports it. Cash App Taxes didn't support nearly any of the Oregon ASC deductions/credits/etc. https://www.oregon.gov/dor/forms/FormsPubs/schedule-or-asc_101-063_2021.pdf
 ## 2022
 ### Bonuses
   * Schwab, $500
