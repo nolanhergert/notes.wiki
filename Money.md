@@ -89,7 +89,9 @@ Sharpe ratio considers upside volatility the same as downside volatility, and ca
 
 ### Oregon IDA
 
-_I think any Oregonian older than 12 with modest income would qualify for this program. It seems quite lucrative and educational, both for the giver (90% OR tax credit up to 5 million total https://oregonidainitiative.org/donateold/faq-for-donors/) and receiver (3 to 1 match on savings + educational classes https://oregonidainitiative.org/applicant-faqs/)_
+_I think any Oregonian older than 12 with modest income would qualify for this program. It seems quite lucrative and educational, both for the giver (90% OR tax *credit* up to 5 million total https://oregonidainitiative.org/donateold/faq-for-donors/, and the remaining 10% is a federal tax deduction) and receiver (3 to 1 match on savings + educational classes https://oregonidainitiative.org/applicant-faqs/)_
+
+Good catch. I skipped over that 10% detail in my initial reading, but it is still based on the selling price and not the basis (buying price) like I mentioned. It's like a little cherry on top, made even smaller by the fact that it's a deduction (subtracted away from taxable income). The 90% Oregon amount is a *credit* (subtracted away from the final tax bill). That's a big deal!
 
 _https://oregonidainitiative.org/overview/_
 
