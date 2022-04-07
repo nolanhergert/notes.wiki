@@ -18,6 +18,10 @@ Write off biz expenses as sole prop? Stuff? It's more like a hobby at this point
 
 Do I need to pay new metro housing tax?
 
+Do standard or itemized deduction?
+
+Ensure that 3600 from HSA contributions is deducted, as well as $19500
+
 Write off margin interest (some at IBKR, some at Schwab), total of $150? Itemized deductions, if applicable.
   * Need to put $157.86 into form 4952, from IBKR and Schwab margin interest. https://ttlc.intuit.com/community/tax-credits-deductions/discussion/is-margin-interest-paid-tax-deductible/00/31234
 
