@@ -19,15 +19,15 @@ Write off biz expenses as sole prop? Stuff? It's more like a hobby at this point
 
 Do I need to pay new metro housing tax?
 
-Do standard or itemized deduction?
+~~Do standard or itemized deduction?~~
 
 ~~Ensure that 3600 from HSA contributions is deducted, as well as $19500~~ Deducted already on W2 explained page
 
 ~~Make SoFi as direct deposit payee~~
 
-Put final tax into estimated tax spreadsheet. Make extra April payment to Oregon and Fed if necessary for 2022 taxes to meet 100% of 2021 taxes.
+~~Put final tax into estimated tax spreadsheet. Make extra April payment to Oregon and Fed if necessary for 2022 taxes to meet 100% of 2021 taxes.~~
 
-Need to make federal payment of ~$1544 when have funds and note on document somewhere?
+~~Need to make federal payment of ~$1544 when have funds and note on document somewhere?~~
 
 ~~Write off margin interest (some at IBKR, some at Schwab), total of $150? Itemized deductions, if applicable.~~
   * ~~Need to put $157.86 into form 4952, from IBKR and Schwab margin interest. https://ttlc.intuit.com/community/tax-credits-deductions/discussion/is-margin-interest-paid-tax-deductible/00/31234~~
