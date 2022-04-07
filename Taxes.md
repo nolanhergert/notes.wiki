@@ -22,10 +22,15 @@ Do standard or itemized deduction?
 
 Ensure that 3600 from HSA contributions is deducted, as well as $19500
 
-Write off margin interest (some at IBKR, some at Schwab), total of $150? Itemized deductions, if applicable.
-  * Need to put $157.86 into form 4952, from IBKR and Schwab margin interest. https://ttlc.intuit.com/community/tax-credits-deductions/discussion/is-margin-interest-paid-tax-deductible/00/31234
+Make SoFi as direct deposit payee
 
-Only counting 10% of IDA contribution as deductible because of Federal Charitable Allowance. 90% is getting returned to me for Oregon as tax credit.
+
+
+
+~~Write off margin interest (some at IBKR, some at Schwab), total of $150? Itemized deductions, if applicable.
+  * Need to put $157.86 into form 4952, from IBKR and Schwab margin interest. https://ttlc.intuit.com/community/tax-credits-deductions/discussion/is-margin-interest-paid-tax-deductible/00/31234~~
+
+~~Only counting 10% of IDA contribution as deductible because of Federal Charitable Allowance. 90% is getting returned to me for Oregon as tax credit.~~
 
 ### Bonuses needing 1099s
   * ~~Bank of America biz checking (500). Normal checking?~~
