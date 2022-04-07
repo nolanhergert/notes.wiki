@@ -21,7 +21,7 @@ Do I need to pay new metro housing tax?
 
 Do standard or itemized deduction?
 
-Ensure that 3600 from HSA contributions is deducted, as well as $19500
+~~Ensure that 3600 from HSA contributions is deducted, as well as $19500~~ Deducted already on W2 explained page
 
 ~~Make SoFi as direct deposit payee~~
 
