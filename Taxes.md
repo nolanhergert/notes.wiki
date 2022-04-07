@@ -25,7 +25,7 @@ Ensure that 3600 from HSA contributions is deducted, as well as $19500
 
 ~~Make SoFi as direct deposit payee~~
 
-Put final tax into estimated tax spreadsheet. 
+Put final tax into estimated tax spreadsheet. Make extra April payment to Oregon and Fed if necessary for 2022 taxes to meet 100% of 2021 taxes.
 
 
 ~~Write off margin interest (some at IBKR, some at Schwab), total of $150? Itemized deductions, if applicable.
