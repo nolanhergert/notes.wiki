@@ -1,3 +1,8 @@
+## Sheets
+Determine basis of stock on a date: =H21*INDEX(GOOGLEFINANCE(G21,"close",DATE(2022,3,10)),2,2)
+
+
+
 ## Visual Studio Code
 Set up remote ssh proxy by doing Ctrl+Shift+P, then look for proxy settings on remote system tab. Override local http_proxy with normal intel proxy address.
 
