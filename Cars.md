@@ -11,9 +11,9 @@
   * Comfortable to full recline in. Remove the headrest.
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
-  * Sunroof. But might cause extra moisture in car?
 ### Don't Want
   * Air/pneumatic suspension. A pain when they leak, can't rely on springs anymore.
+  * Sunroof (drains can get clogged, requires evaporation internally). Maybe ok is a full panoramic roof, but won't the sun on you with no cover get annoying?
 
 ### Fit
 #### Didn't try
