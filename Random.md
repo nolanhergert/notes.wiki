@@ -1,3 +1,16 @@
+## Liberty Student Project
+Ibrahim
+
+He probably should make his own PCB, do it modularly, design a case, etc.
+
+### Rail Gun
+  * https://www.youtube.com/watch?v=fKEaDhDTciQ (canadian guys)
+### Coil Gun
+  * Has spreadsheet and more explanation: https://www.youtube.com/watch?v=Zm_oZZZBLj8
+  * Great scott: https://www.youtube.com/watch?v=PMU9TQUDhow
+  * PCB design! Electronoobs: https://www.youtube.com/watch?v=id90kjYh-Qw
+
+
 ## Work Week Clock Windows
 I use T-Clock. Here's the format:
 
