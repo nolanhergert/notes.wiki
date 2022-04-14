@@ -5,6 +5,7 @@ He probably should make his own PCB, do it modularly, design a case, etc.
 
 ### Rail Gun
   * https://www.youtube.com/watch?v=fKEaDhDTciQ (canadian guys)
+    * But interestingly even the canadian guys end up switching to a coil gun in later episodes. I wonder why? Limited power. https://youtu.be/qXXYkxCSiUY?t=66
 ### Coil Gun
   * Has spreadsheet and more explanation: https://www.youtube.com/watch?v=Zm_oZZZBLj8
   * Great scott: https://www.youtube.com/watch?v=PMU9TQUDhow
