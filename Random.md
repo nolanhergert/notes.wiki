@@ -10,6 +10,7 @@ He probably should make his own PCB, do it modularly, design a case, etc.
   * Has spreadsheet and more explanation: https://www.youtube.com/watch?v=Zm_oZZZBLj8
   * Great scott: https://www.youtube.com/watch?v=PMU9TQUDhow
   * PCB design! Electronoobs: https://www.youtube.com/watch?v=id90kjYh-Qw
+  * More explanation and optimization, magnets?: https://www.youtube.com/watch?v=g2p4P36VtQE
 
 
 ## Work Week Clock Windows
