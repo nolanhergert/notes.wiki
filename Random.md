@@ -3,6 +3,10 @@ Ibrahim
 
 He probably should make his own PCB, do it modularly, design a case, etc.
 
+Put sensor in middle by making a hole and wrapping around it?
+
+Run in negative direction once passing through using an h bridge?
+
 ### Rail Gun
   * https://www.youtube.com/watch?v=fKEaDhDTciQ (canadian guys)
     * But interestingly even the canadian guys end up switching to a coil gun in later episodes. I wonder why? Limited power. https://youtu.be/qXXYkxCSiUY?t=66
