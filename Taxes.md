@@ -17,7 +17,7 @@ Is refund from previous tax year taxable? Something about only if it's itemized.
 
 Write off biz expenses as sole prop? Stuff? It's more like a hobby at this point though.
 
-Do I need to pay new metro housing tax?
+Do I need to pay new metro housing tax? No, didn't make over $125000 taxable income this year.
 
 ~~Do standard or itemized deduction?~~
 
