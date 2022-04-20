@@ -20,6 +20,8 @@ From: https://news.ycombinator.com/item?id=29320078
 
 ## OOO
 ### 2022
+Lauren's wedding on Thursday, APril 21
+
 Tuesday and Thursday left at 3pm for robotics.
 
 1.65 days off for robotics in WW5-6. 
