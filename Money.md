@@ -20,6 +20,12 @@
 | Jan 1 2016 | Paid off all loans! (~$10K to G&G I think) |
 | July 2015 | Started work at Intel! |
 
+## Indexing
+I have some more notes on notes_old. 
+Downsides: https://web.archive.org/web/20210129002936/https://seekingalpha.com/article/4401831-consequences-of-passive-investing
+  * Most of his points are rebuttable. More volatility for active investors because of limited volume? Means less can stay in the biz. Up until 99% passive that's probably fine, as long as a bunch of people don't head for the exits.
+  * A true downside though is biasing stocks towards ones where market cap derivations for the S&P 500 (and other indices) were changed to use float-adjusted (number of shares available on the open market) market cap at some point. This biases towards companies that sell all their shares to the detriment of closely held public companies
+
 ## Quantitative Easing
 Why does QE lead to "everything bubble"? People have to take out loans in order to take advantage of QE, right? So lots of ppl are leveraged?
 
