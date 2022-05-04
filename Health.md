@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
+| Blood work | Mar 9 2022 ??? | $101.43 |
 | Pham remote appt | Feb 22 2022 | $201.05 |
 | Radzik | Aug 11 2021 | $104.21 |
 | Cancer Initial Oncology Appt | July 14 2021 | $19.40 |
