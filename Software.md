@@ -15,7 +15,9 @@ Container spec files allow you to easily version control your scriptable instruc
 Ensures master branch is always "green". A good amount of infrastructure goes into this. Show Quickbuild?
   * Can run unit tests too, also have checklists for reviews.
 
-
+# Fuzzing
+Main components:
+  * Any payload responses from firmware, no matter how bad, should not cause us to buffer over-read / overflow. 
 
 # Preventable/Predictable bugs 
   * Backwards compatibility and forwards compatibility
