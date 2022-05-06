@@ -33,6 +33,10 @@ Ensures master branch is always "green". A good amount of infrastructure goes in
 Main components:
   * Any payload responses from firmware, no matter how bad, should not cause us to buffer over-read / overflow. 
 
+AFL performance tips, need to do these: https://afl-1.readthedocs.io/en/latest/tips.html
+
+Probably want to use AFL++ for persistent mode: https://github.com/AFLplusplus/AFLplusplus/blob/stable/instrumentation/README.persistent_mode.md
+
 # Preventable/Predictable bugs 
   * Backwards compatibility and forwards compatibility
     * If something is optional, are you testing that it is able to be optional?
