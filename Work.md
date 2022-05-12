@@ -20,6 +20,8 @@ From: https://news.ycombinator.com/item?id=29320078
 
 ## OOO
 ### 2022
+Robotics and everything else on this list total: 6.5 (robotics) + 5 = 11.5 days so far. (May 15)
+
 Lauren's wedding on Thursday, APril 21
 
 Tuesday and Thursday left at 3pm for robotics.
