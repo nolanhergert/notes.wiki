@@ -1,9 +1,3 @@
-## HSA
-| Date | Name | Amount |
-| ---- | ---- | ------ |
-| March 2021 | Chalazion Surgery | $240.24 | 
-| March 2021 | Eye Drops for surgery | $12.92 | 
-
 # Long-Term Notes
 ## Qualified Charitable Distribution
 Great donations from Traditional IRA
