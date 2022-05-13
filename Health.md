@@ -36,6 +36,8 @@ Blood work is on Ledger Google sheet
 | Dental Cleaning | May 2021 | $17.10 |
 | Vaccinations (TDAP, Hep A II), Blood draw for physical | April 2021 | $105 |
 | Chalazion Removal (Finley) | Mar 2021 | $240.24 |
+| Eye Drops for surgery | March 2021 | $12.92 | 
+
 
 
 ## Vaccines
