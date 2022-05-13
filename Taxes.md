@@ -4,6 +4,20 @@
 | March 2021 | Chalazion Surgery | $240.24 | 
 | March 2021 | Eye Drops for surgery | $12.92 | 
 
+# Long-Term Notes
+## Qualified Charitable Distribution
+Great donations from Traditional IRA
+```
+Do you plan to give to charity while in retirement? Are you familiar with QCDs?
+A Qualified Charitable Distribution (QCD) allows an IRA withdrawal (ex. RMD) made after age 70.5 to be tax-free as long as that withdrawal is transferred directly to a qualified charity (DAFs are NOT eligible). QCDs reduce your AGI without having to itemize deductions, and they can satisfy RMD requirements.
+Prior to learning about QCDs, I was a little unsettled about how much money I had in pre-tax accounts and was wishing more was in Roth. Given that I do plan to donate generously to charity in retirement, I am now less concerned about my pre-tax balance and the effect RMDs might have on my income in retirement.
+QCD Benefits
+· Reduce overall amount of income subject to taxation
+· Potentially reduce amount of Social Security benefit that will be taxed and potentially reduce Medicare premium (by removing some/all of your RMD from taxable income)
+· Enable tax benefit by making charitable contribution even when not itemizing deductions on tax return
+· Satisfy RMD requirements
+```
+
 ## General Notes
   * Start with most niche deductions first, to ensure your tax software supports it. Cash App Taxes didn't support nearly any of the Oregon ASC deductions/credits/etc. https://www.oregon.gov/dor/forms/FormsPubs/schedule-or-asc_101-063_2021.pdf
   * Enter in final taxes into estimated tax spreadsheet for next year. Probably want to avoid anomalous year of 2021 OR giving.
