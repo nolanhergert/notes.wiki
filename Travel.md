@@ -71,7 +71,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Container ship?
   * Somewhere really cold?
 ## Checklist
-
+  * Book flight, car, hotel, using Intel travel codes. Search on Money Matters for Prout posting "the whole website for all the various codes", or maybe on circuit for "travel rewards". Not providing link because IT. https://circuit.intel.com/content/hr/mobility/travel/travel-rewards.html
   * One bag checklist: https://www.onebag.com/list.html, maybe Doomsday Prepping for less crazy folk: http://lcamtuf.coredump.cx/prep/, doomsday_prepping_for_less_crazy_folk.pdf
   * Get immunizations done, NOW
   * Update STEP, NOW: https://travelregistration.state.gov/STEP/Index.aspx
