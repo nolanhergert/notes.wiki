@@ -1,8 +1,16 @@
 ## Sandals Tires
 Just try re-soling old sandals using trailer tire? Why bother??? It's cool :)  $20.
   * Nice video on cutting them easily using razor blade. https://www.youtube.com/watch?v=lGT5RCMMeQw
+  * Re-soling advice: https://www.youtube.com/watch?v=QTsLv3Kc_xE
 
 Agressively sipe the inside sole of the tire sandal for better grip in water/mud? 
+
+> The details....You have to grind or sand the old rubber sole flat so that you have a lot of contact for the sole/cement...better results in the end. I used my bench grinder to remove any of the remaining tread and it took about 5min per shoe. Use a marker to trace the outline of the shoe on the new tread. It is better to leave a bit extra vs cutting directly on the line to allow for the curving of your shoe...sandles will not matter.
+
+> Do not use ShoeGoo if you have access to the contact cement as the contact stuff is much stronger. You will also need about 5-8 clamps to squeeze the sole to the shoe, more is better and I used a 4"x10" piece of wood between the clamps and the sole to help even out the clamping pressure. I used a small block of woo on the inside of the shoe for the heal area and it worked well. I did one shoe at a time and let each shoe sit for two days before removing the clamps. It is worth your time to go slow and get a good bond.
+
+> The end result is good adhesion with no gaps and the soles work and do the job...new shoes for $10.
+
 
 ## Liberty Student Project
 Ibrahim
