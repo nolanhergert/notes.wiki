@@ -1,5 +1,5 @@
 ## Sandals Tires
-Just try re-soling old sandals using trailer tire? Why bother??? It's cool :)  $20.
+Just try re-soling old sandals using trailer tire? Why bother??? It's cool :)  $20. Maybe I don't even want the sponge bottom on my current sandals!
   * Nice video on cutting them easily using razor blade. https://www.youtube.com/watch?v=lGT5RCMMeQw
   * Re-soling advice: https://www.youtube.com/watch?v=QTsLv3Kc_xE
 
