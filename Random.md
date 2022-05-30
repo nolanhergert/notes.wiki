@@ -17,6 +17,13 @@ Agressively sipe the inside sole of the tire sandal for better grip in water/mud
 
 Probably will not be able to pull out the steel belt, it's just too much and seems pretty hard. Might be worth a try with a free tire though? https://www.idmsvcs.com/2vmod/suspension/wheels/tires/beadairleak/PICT5932.jpg
 
+### Pre-made
+Luna Sandals Origen 2.0 https://lunasandals.com/products/origen-2-0
+  * Want to try the lace style vs. NH100 style
+  * Seems less likely to smell when gets wet, since there's less surface area to mold. And can clean a little easier.
+  * Might be able to grip better than NH100.
+  * Worth $100 to try out I think. And can easily retread them later technically.
+
 ## Liberty Student Project
 Ibrahim
 
