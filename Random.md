@@ -15,6 +15,7 @@ Agressively sipe the inside sole of the tire sandal for better grip in water/mud
 
 > The end result is good adhesion with no gaps and the soles work and do the job...new shoes for $10.
 
+Probably will not be able to pull out the steel belt, it's just too much and seems pretty hard. Might be worth a try with a free tire though? https://www.idmsvcs.com/2vmod/suspension/wheels/tires/beadairleak/PICT5932.jpg
 
 ## Liberty Student Project
 Ibrahim
