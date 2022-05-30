@@ -7,6 +7,7 @@ Can get chunks of big rubber by getting an old tractor or forklift tire. Can rep
 
 Agressively sipe the inside sole of the tire sandal for better grip in water/mud? 
   * can make cutting / siping tool by bending razor blade. https://youtu.be/0genMTQKdIE?t=338
+  * Or simply just bend it around! https://youtu.be/oGuoMmY7pnc?t=261
 
 > The details....You have to grind or sand the old rubber sole flat so that you have a lot of contact for the sole/cement...better results in the end. I used my bench grinder to remove any of the remaining tread and it took about 5min per shoe. Use a marker to trace the outline of the shoe on the new tread. It is better to leave a bit extra vs cutting directly on the line to allow for the curving of your shoe...sandles will not matter.
 
