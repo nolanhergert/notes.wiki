@@ -1,3 +1,9 @@
+## Sandals Tires
+Just try re-soling old sandals using trailer tire? Why bother??? It's cool :)  $20.
+  * Nice video on cutting them easily using razor blade. https://www.youtube.com/watch?v=lGT5RCMMeQw
+
+Agressively sipe the inside sole of the tire sandal for better grip in water/mud? 
+
 ## Liberty Student Project
 Ibrahim
 
