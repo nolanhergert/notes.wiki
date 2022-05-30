@@ -24,6 +24,8 @@ Luna Sandals Origen 2.0 https://lunasandals.com/products/origen-2-0
   * Might be able to grip better than NH100.
   * Worth $100 to try out I think. And can easily retread them later technically.
 
+Mono gordo, or bedrock cairn 3D? Can try bedrock in downtown REI.
+
 ## Liberty Student Project
 Ibrahim
 
