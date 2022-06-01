@@ -1,9 +1,10 @@
 ## Sandals Tires
 Just try re-soling old sandals using trailer or motorcycle tire (no radial tires, they have steel belts)? Why bother??? It's cool :)  $20. Maybe I don't even want the sponge bottom on my current sandals!
+  * Trailer tire, *$20 new*. https://www.discounttire.com/buy-tires/carlisle-sport-trail
   * Nice video on cutting them easily using razor blade. https://www.youtube.com/watch?v=lGT5RCMMeQw
   * Re-soling advice: https://www.youtube.com/watch?v=QTsLv3Kc_xE
 
-Can get chunks of big rubber by getting an old tractor or forklift tire. Can replace chunk in ramp potentially!
+Can get chunks of big rubber by getting an old tractor or forklift tire. Can replace missing chunk in car ramp potentially!
 
 Agressively sipe the inside sole of the tire sandal for better grip in water/mud? 
   * can make cutting / siping tool by bending razor blade. https://youtu.be/0genMTQKdIE?t=338
