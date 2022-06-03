@@ -1,8 +1,13 @@
 ## Naxos, Greece
 Mom heard about this island. Just writing this place down: https://en.spitogatos.gr/property/2111593860
 
+## Destinations
+  * San Jose, Costa Rica. There's an Intel campus there too. Sankar liked it.
+  * San Juan islands.
 ## US
 Several people I've talked to say they were most impressed with Utah's outdoor sites the most. Moab Utah (town to stay in), arches and Bryce canyon.
+
+
 
 ## LA Trip
 ### Itinerary
