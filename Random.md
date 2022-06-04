@@ -1,3 +1,8 @@
+## Satellite Communicators
+Why do we need them again? Avoid avoidable deaths.
+
+Garmin Inreach has monthly cancellable subscription for $15. Provides unlimited preset messages with gps coordinates, and allows two way comms for a small fee or something. Seems like a good deal to me! https://hikingguy.com/hiking-gear/in-depth-garmin-inreach-explorer-review/
+
 ## Sandals Tires
 Just try re-soling old sandals using trailer or motorcycle tire (no radial tires, they have steel belts)? Why bother??? It's cool :)  $20. Maybe I don't even want the sponge bottom on my current sandals!
   * Trailer tire, *$20 new*. https://www.discounttire.com/buy-tires/carlisle-sport-trail
