@@ -4,6 +4,7 @@ Mom heard about this island. Just writing this place down: https://en.spitogatos
 ## Destinations
   * San Jose, Costa Rica. There's an Intel campus there too. Sankar liked it.
   * San Juan islands.
+  * Rome, Bangkok?
 ## US
 Several people I've talked to say they were most impressed with Utah's outdoor sites the most. Moab Utah (town to stay in), arches and Bryce canyon.
 
@@ -142,3 +143,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Offline dance-ish music for driving? Or turn on radio?
   * Check hiking checklist
   * Priority Pass
+  * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
