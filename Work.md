@@ -71,7 +71,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
 ### Openwater
   * What has working at Openwater been like for you? Pace, environment.
     * While I think I would tolerate some degree of intensity and risk, I don't really want to deal with politics or pressure. I have savings, I can leave easily.
-  * Single, would be interested in moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while young and single.
+  * Single, would be interested in moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while I am still young and unmarried.
 
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
