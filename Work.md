@@ -68,6 +68,10 @@ https://nolanhergert.github.io/notes_old/work.html
 I want to do stuff that matters. That people will use.
 
 Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
+### Openwater
+  * What has working at Openwater been like for you?
+  * Single, open to moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while young and single.
+  * 
 
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
