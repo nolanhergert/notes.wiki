@@ -69,7 +69,7 @@ I want to do stuff that matters. That people will use.
 
 Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
 ### Openwater
-  * What has working at Openwater been like for you? Pace, environment.
+  * What has working at Openwater been like for you? Pace, environment. What is a typical day or week like?
     * While I think I would tolerate some degree of intensity and risk, I don't really want to deal with politics or pressure. I have savings, I can leave easily.
   * Single, would be interested in moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while I am still young and unmarried.
 
