@@ -73,6 +73,9 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
     * While I think I would tolerate some degree of intensity and risk, I don't really want to deal with politics or pressure. I have savings, I can leave easily.
   * Single, would be interested in moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while I am still young and unmarried.
 
+
+  * Are they pulling from Novocure tech on low frequency irradiation of cancer tumors?
+
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
   * I enjoy developing and optimizing algorithms
