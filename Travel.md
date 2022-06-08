@@ -6,7 +6,7 @@ Mom heard about this island. Just writing this place down: https://en.spitogatos
   * San Juan islands.
   * Rome, Bangkok?
 ### Oregon
-  * Visit ~~~mcspaddens~~~ Haskells in .... central oregon somewhere.
+  * Visit ~~Mcspaddens~~ Haskells in .... central oregon somewhere.
   * Visit Ockers at beach.
 
 ## US
