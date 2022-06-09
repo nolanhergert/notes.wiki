@@ -76,6 +76,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
 
   * Are they pulling from Novocure tech on low frequency irradiation of cancer tumors?
   * I understand what Kernel is doing, but it seems super low fidelity, not very scalable at all. Am I getting that right? Why would they continue down that road?
+  * What is the team's philosophy on code reviews, code change management (git), etc? Open to it, or rejecting it?
 
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
