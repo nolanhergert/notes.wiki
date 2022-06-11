@@ -86,6 +86,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
 
   * Are they pulling from Novocure tech on low frequency irradiation of cancer tumors?
   * I understand what Kernel is doing, but it seems super low fidelity, not very scalable at all. Am I getting that right? Why would they continue down that road?
+  * Why do they have a reacquire step when they have to compensate for blood flowing too? Slightly Non contact handheld scanning possible, at least in theory?
 
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
