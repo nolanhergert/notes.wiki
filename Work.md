@@ -79,6 +79,9 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Number of vacation days?
   * Need to take a week and a few days off in mid-August for family reunion and wedding in Oregon. Can work remotely for a few days in there, but would ideally not want to "commute" back to SF and back to Portland. Don't have any other vacations <Fall> planned at this time.
   * Get agreement in writing. Maybe negotiate in writing too
+  * Most, if not all of my work is software. While it's hard to find wages for "Senior Instrumentation Engineer", isn't Software Engineer similar?
+    * Why make it so specific on the job req?
+    * 
 #### Tech
 
   * Are they pulling from Novocure tech on low frequency irradiation of cancer tumors?
