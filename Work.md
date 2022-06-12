@@ -78,6 +78,10 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Why are contractors not hired? Do they not want to be hired?
   * Why San Francisco? Mary Lou likes the place? Easy to find talented employees?
   * Maybe the Staff Software Engineer is a more appropriate position? Not sure. I have a non-trivial amount of experience with imaging pipelines in OpenCV, although I am a little weak on intense SoC development. Could be possible to ramp quickly though! https://www.openwater.cc/jobs/staff-software-engineer
+  * What is likelihood of success? What is success considered for Openwater?
+  * Why did Brad or _______ join Openwater?
+
+Is the job kind of a dumping ground of work to do? 
 #### Schedule/Negotiation
   * Number of vacation days?
   * Need to take a week and a few days off in mid-August for family reunion and wedding in Oregon. Can work remotely for a few days in there, but would ideally not want to "commute" back to SF and back to Portland. Don't have any other vacations <Fall> planned at this time.
@@ -90,6 +94,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Are they pulling from Novocure tech on low frequency irradiation of cancer tumors?
   * I understand what Kernel is doing, but it seems super low fidelity, not very scalable at all. Am I getting that right? Why would they continue down that road?
   * Why do they have a reacquire step when they have to compensate for blood flowing too? Slightly Non contact handheld scanning possible, at least in theory?
+  * How does inversion step work? (to get the laser to come back out the other side? It's not free space we are talking about here...and are not imaging the muscle technically). 
 
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
