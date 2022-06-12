@@ -77,7 +77,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Interview, visit San Francisco, meet the team, ensure no red flags before starting? See a demo? :)
   * Why are contractors not hired? Do they not want to be hired?
   * Why San Francisco? Mary Lou likes the place? Easy to find talented employees?
-  * 
+  * Maybe the Staff Software Engineer is a more appropriate position? Not sure. I have a non-trivial amount of experience with imaging pipelines in OpenCV, although I am a little weak on intense SoC development. Could be possible to ramp quickly though! https://www.openwater.cc/jobs/staff-software-engineer
 #### Schedule/Negotiation
   * Number of vacation days?
   * Need to take a week and a few days off in mid-August for family reunion and wedding in Oregon. Can work remotely for a few days in there, but would ideally not want to "commute" back to SF and back to Portland. Don't have any other vacations <Fall> planned at this time.
