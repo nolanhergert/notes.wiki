@@ -74,6 +74,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Single, would be interested in moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while I am still young and unmarried.
 
 #### Other questions
+  * What will happen if the overall stock market takes a two year dive? Will funding dry up?
   * Interview, visit San Francisco, meet the team, ensure no red flags before starting? See a demo? :)
   * Why are contractors not hired? Do they not want to be hired?
   * Why San Francisco? Mary Lou likes the place? Easy to find talented employees?
