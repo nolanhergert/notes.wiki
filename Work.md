@@ -73,6 +73,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
     * While I think I would tolerate some degree of intensity and risk, I don't really want to deal with politics or pressure. I have savings, I can leave easily.
   * Single, would be interested in moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while I am still young and unmarried.
 
+
 #### Other questions
   * What will happen if the overall stock market takes a two year dive? Will funding dry up?
   * Interview, visit San Francisco, meet the team, ensure no red flags before starting? See a demo? :)
@@ -81,8 +82,8 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Maybe the Staff Software Engineer is a more appropriate position? Not sure. I have a non-trivial amount of experience with imaging pipelines in OpenCV, although I am a little weak on intense SoC development. Could be possible to ramp quickly though! https://www.openwater.cc/jobs/staff-software-engineer
   * What is likelihood of success? What is success considered for Openwater?
   * Why did Brad or _______ join Openwater?
+  * Is the job kind of a dumping ground of work to do? 
 
-Is the job kind of a dumping ground of work to do? 
 #### Schedule/Negotiation
   * Number of vacation days?
   * Need to take a week and a few days off in mid-August for family reunion and wedding in Oregon. Can work remotely for a few days in there, but would ideally not want to "commute" back to SF and back to Portland. Don't have any other vacations <Fall> planned at this time.
