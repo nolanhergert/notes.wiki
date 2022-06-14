@@ -100,7 +100,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
 
 #### Later
   * What did they like about me? How many other people applied to the positions? How long have they been open?
-  * What sort of pills does Mary Lou take? What was the experimentation process like?
+  * What sort of pills does Mary Lou take? What was the experimentation process like? Is she superhuman now? :)
 
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
