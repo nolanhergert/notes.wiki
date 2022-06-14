@@ -98,6 +98,9 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Why do they have a reacquire step when they have to compensate for blood flowing too? Slightly Non contact handheld scanning possible, at least in theory?
   * How does inversion step work? (to get the laser to come back out the other side? It's not free space we are talking about here...and are not imaging the muscle technically). 
 
+#### Later
+  * What did they like about me? How many other people applied to the positions? How long have they been open?
+
 ### Novocure
   * Don't start in a high pressure position. Hopefully will have some degree of mentor there already, although unlikely at 1000 person company.
   * I enjoy developing and optimizing algorithms
