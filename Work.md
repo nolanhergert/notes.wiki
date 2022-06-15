@@ -84,6 +84,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Why did Brad or _______ join Openwater?
   * Is the job kind of a dumping ground of work to do?
   * Would I prefer doing OpenVX "development" work vs. "validation" work? Do they value validation engineers? It seems there is a ceiling perhaps, compared to the "cool" work of algorithm development.
+    * Maybe I want to be familiar with the whole system! From algorithm to customer. Lots of benefit with that. It's frustrating needing to ramp on annoying details 3-4 levels removed from this flow though (quirks of python or c, reorganizing code, etc)
 
 #### Schedule/Negotiation
   * Number of vacation days?
