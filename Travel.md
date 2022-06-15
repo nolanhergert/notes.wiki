@@ -146,5 +146,5 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Hat / bandana, pants, long sleeve shirt for hiking. Sunscreen.
   * Offline dance-ish music for driving? Or turn on radio?
   * Check hiking checklist
-  * Priority Pass
+  * Priority Pass, travel card (Clipper card for SF)
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
