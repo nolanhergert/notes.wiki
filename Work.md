@@ -82,7 +82,8 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * Maybe the Staff Software Engineer is a more appropriate position? Not sure. I have a non-trivial amount of experience with imaging pipelines in OpenCV, although I am a little weak on intense SoC development. Could be possible to ramp quickly though! https://www.openwater.cc/jobs/staff-software-engineer
   * What is likelihood of success? What is success considered for Openwater?
   * Why did Brad or _______ join Openwater?
-  * Is the job kind of a dumping ground of work to do? 
+  * Is the job kind of a dumping ground of work to do?
+  * Would I prefer doing OpenVX "development" work vs. "validation" work? Do they value validation engineers? It seems there is a ceiling perhaps, compared to the "cool" work of algorithm development.
 
 #### Schedule/Negotiation
   * Number of vacation days?
@@ -97,7 +98,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * I understand what Kernel is doing, but it seems super low fidelity, not very scalable at all. Am I getting that right? Why would they continue down that road?
   * Why do they have a reacquire step when they have to compensate for blood flowing too? Slightly Non contact handheld scanning possible, at least in theory?
   * How does inversion step work? (to get the laser to come back out the other side? It's not free space we are talking about here...and are not imaging the muscle technically). 
-  * Nice nature article on ultrasound for the brain: https://www.nature.com/articles/d41586-017-05479-7. What sort of challenges are remaining, or are you pretty confident it will work and we're just putting a box around it? :-)
+  * Nice nature article on ultrasound for the brain: https://www.nature.com/articles/d41586-017-05479-7. What sort of challenges are remaining, or are you pretty confident it will work at the right price point and sell and we're just putting a box around it? :-)
 
 #### Later
   * What did they like about me? How many other people applied to the positions? How long have they been open?
