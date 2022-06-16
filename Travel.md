@@ -5,9 +5,13 @@ Mom heard about this island. Just writing this place down: https://en.spitogatos
   * San Jose, Costa Rica. There's an Intel campus there too. Sankar liked it.
   * San Juan islands.
   * Rome, Bangkok?
+
 ### Oregon
   * Visit ~~Mcspaddens~~ Haskells in .... central oregon somewhere.
   * Visit Ockers at beach.
+### Alaska
+Uncle Marty recommends. Alaska, deadhorse, Mile Post walmart. Everything is bigger up there. Go in the summer, plenty of sun. Katmai national Park. Cabin on plane landing on glacier in Katmai park in Alaska. 500 normally the flight, but what is hut price?
+
 
 ## US
 Several people I've talked to say they were most impressed with Utah's outdoor sites the most. Moab Utah (town to stay in), arches and Bryce canyon.
