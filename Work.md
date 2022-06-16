@@ -99,6 +99,7 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * I understand what Kernel is doing, but it seems super low fidelity, not very scalable at all. Am I getting that right? Why would they continue down that road?
   * Why do they have a reacquire step when they have to compensate for blood flowing too? Slightly Non contact handheld scanning possible, at least in theory?
   * How does inversion step work? (to get the laser to come back out the other side? It's not free space we are talking about here...and are not imaging the muscle technically). 
+    * And the laser pulse is fast enough to freeze moving blood? Or maybe that is just noise because they are so small...
   * Nice nature article on ultrasound for the brain: https://www.nature.com/articles/d41586-017-05479-7. What sort of challenges are remaining, or are you pretty confident it will work at the right price point and sell and we're just putting a box around it? :-)
 
 #### Later
