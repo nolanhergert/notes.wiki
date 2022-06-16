@@ -101,6 +101,8 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
   * How does inversion step work? (to get the laser to come back out the other side? It's not free space we are talking about here...and are not imaging the muscle technically). 
     * And the laser pulse is fast enough to freeze moving blood? Or maybe that is just noise because they are so small...
   * Nice nature article on ultrasound for the brain: https://www.nature.com/articles/d41586-017-05479-7. What sort of challenges are remaining, or are you pretty confident it will work at the right price point and sell and we're just putting a box around it? :-)
+  * Did he say they were dropping ultrasound for imaging? (getting through the skull / bone?)
+    * How do they know they hit the voxel properly?
 
 #### Later
   * What did they like about me? How many other people applied to the positions? How long have they been open?
