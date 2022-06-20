@@ -108,6 +108,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
     * Unfortunately or fortunately closed Charles Schwab debit card. But can reapply later if it's an issue.
   * Use Capital One Savor for 4% back on restaurants, 3% on grocery, and no foreign transaction fee and no setup. But have a backup too.
   * Vaccine card, passport, minimal credit cards (include Fidelity card for CA flight), Oregon ID, photos of everything. Emergency 4-5 days of money in case you need to transfer money from U.S. and the debit card doesn't work. 1% transaction fee. Store in middle of backpack. Ask at hostel to borrow a lock or keep in safe.
+  * Lock for hostel or ask if you can borrow one. 
   * String / floss with hole in shorts or something similar? https://travel.stackexchange.com/questions/88235/are-there-types-of-fasteners-that-are-more-pick-pocket-resistant
   * Earmuffs so you can listen to things in peace, but also earplugs for sleeping at night comfortably (muffs are bulky).
   * 1 athletic shorts, 1 non athletic shorts.
@@ -150,6 +151,8 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Medication / pills / vitamins
   * Hat / bandana, pants, long sleeve shirt for hiking. Sunscreen.
   * Offline dance-ish music for driving? Or turn on radio?
-  * Check hiking checklist
+  * Check hiking checklist (hiking bag mostly)
   * Priority Pass, travel card (Clipper card for SF)
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
+  * Towel, check if hostel / hotel provides one
+  * 
