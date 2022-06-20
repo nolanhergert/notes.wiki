@@ -155,4 +155,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Priority Pass, travel card (Clipper card for SF)
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
   * Towel, check if hostel / hotel provides one
-  * 
+  * Bag for dirty laundry?
