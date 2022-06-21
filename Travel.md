@@ -156,3 +156,5 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
   * Towel, check if hostel / hotel provides one
   * Bag for dirty laundry?
+  * Airalo as low cost competitor to Google Fi? Although probably don't need a number, might be able to get away with local sim, although annoying. $1-3 extra, ready to go instantly
+  * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
