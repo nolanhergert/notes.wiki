@@ -20,6 +20,8 @@ From: https://news.ycombinator.com/item?id=29320078
 
 ## OOO
 ### 2022
+1.5 days off for San Francisco trip
+
 Lunch at Fogo, 3 hours.
 
 
