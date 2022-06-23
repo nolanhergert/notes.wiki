@@ -75,6 +75,8 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
     * While I think I would tolerate some degree of intensity and risk, I don't really want to deal with politics or pressure. I have savings, I can leave easily.
   * Single, would be interested in moving to San Francisco and working onsite, but also interested in having bits of traveling / working remotely while I am still young and unmarried.
 
+Nice bay area map of rent per sq foot: https://renthub.com/maps/cbsa_census_tract/San%20Francisco-Oakland-Fremont,%20CA
+
 
 #### Other questions
   * What will happen if the overall stock market takes a two year dive? Will funding dry up?
