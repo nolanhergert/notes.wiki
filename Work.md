@@ -107,6 +107,8 @@ Nice bay area map of rent per sq foot: https://renthub.com/maps/cbsa_census_trac
   * Nice nature article on ultrasound for the brain: https://www.nature.com/articles/d41586-017-05479-7. What sort of challenges are remaining, or are you pretty confident it will work at the right price point and sell and we're just putting a box around it? :-)
   * Did he say they were dropping ultrasound for imaging? (getting through the skull / bone?)
     * How do they know they hit the voxel properly?
+  * Are they constantly looking for more applications, basically? Makes sense to me. Why not apply cardiac output estimation for more people if you can do it cheaply.
+
 
 #### Later
   * What did they like about me? How many other people applied to the positions? How long have they been open?
