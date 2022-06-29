@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
+| Dentist | June 29 2022 | $30.70 |
 | CT and Xray scan | Mar 9 2022 | $685.11 |
 | Blood work | Mar 9 2022 | $101.43 |
 | Pham remote appt | Feb 22 2022 | $201.05 |
