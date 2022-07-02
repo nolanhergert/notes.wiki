@@ -95,7 +95,12 @@ Nice bay area map of rent per sq foot: https://renthub.com/maps/cbsa_census_trac
   * Need to take a week and a few days off in mid-August for family reunion and wedding in Oregon. Can work remotely for a few days in there, but would ideally not want to "commute" back to SF and back to Portland. Don't have any other vacations <Fall> planned at this time.
   * Get agreement in writing. Maybe negotiate in writing too
   * Most, if not all of my work is software. While it's hard to find wages for "Senior Instrumentation Engineer", isn't Software Engineer similar?
-    * Why make it so specific on the job req?
+    * Why make it so specific on the job req? When in practice it will likely be a number of roles.
+  * I like the novocure job posting:
+    * Support system-level integrations
+    * Optimize, refactor, test, and integrate algorithms and 3rd party code into our software products.
+    * Maintain, update and upgrade algorithms integrated into the product’s software
+    * Collaborate with the software, physics, and algorithm teams as well as with contractors providing code.
   
 #### Tech
 
