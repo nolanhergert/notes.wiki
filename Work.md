@@ -113,6 +113,7 @@ Nice bay area map of rent per sq foot: https://renthub.com/maps/cbsa_census_trac
   * Did he say they were dropping ultrasound for imaging? (getting through the skull / bone?)
     * How do they know they hit the voxel properly?
   * Are they constantly looking for more applications, basically? Makes sense to me. Why not apply cardiac output estimation for more people if you can do it cheaply.
+  * What happened to Craig Newswanger? I remember Mary Lou talking about him a while back.
 
 
 #### Later
