@@ -101,6 +101,7 @@ Nice bay area map of rent per sq foot: https://renthub.com/maps/cbsa_census_trac
     * Optimize, refactor, test, and integrate algorithms and 3rd party code into our software products.
     * Maintain, update and upgrade algorithms integrated into the product’s software
     * Collaborate with the software, physics, and algorithm teams as well as with contractors providing code.
+  * "However, the IRA or Roth could acquire pre-IPO stock by buying it from the company or an unrelated person."
   
 #### Tech
 
