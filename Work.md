@@ -20,6 +20,7 @@ From: https://news.ycombinator.com/item?id=29320078
 
 ## OOO
 ### 2022
+.3 + .3 + .4 = 1 day off total for beach trip.
 1.5 days off for San Francisco trip
 
 Lunch at Fogo, 3 hours.
