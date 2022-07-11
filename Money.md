@@ -13,6 +13,7 @@
 ## Monetary Sequence of Events
 | Date | Description |
 | --- | --- |
+| Early 2022 | Following advice of Ray Dalio and putting more investments (10%) into VXUS (total stock market ex-US) |
 | June 2021 | After contributions of most of paycheck other than $1K/mo into stocks, NW is a lot. Too much? IDK |
 | Jan 2020 | Got out of bonds too early for Corona crash. See https://nolanhergert.github.io/notes_old/money/timing.html |
 | ?? | FI (for a late 20s dude living like a college student, not so hard) |
