@@ -4,6 +4,16 @@ Why do we need them again? Avoid avoidable deaths.
 Garmin Inreach has monthly cancellable subscription for $15. Provides unlimited preset messages with gps coordinates, and allows two way comms for a small fee or something. Seems like a good deal to me! https://hikingguy.com/hiking-gear/in-depth-garmin-inreach-explorer-review/
 
 ## Sandals Tires
+Multiple use cases
+  * playing outside, twisting a lot wears out rubber quickly I think. Needs to have fairly deep tread to not slip in wet weather and last a while.
+  * rubber, even thick, isn't good enough for running in gorge. (Think the original rubber only sandal things). Need impact distributor that works for tough running impacts. 
+
+How long do chacos "last"?
+
+Still might be worthwhile to order retread tread from Eugene?? If find good long lasting sole material. But don't have yet.
+
+Otherwise, even $20 a year for shoes is pretty affordable.
+
 Just try re-soling old sandals using trailer or motorcycle tire (no radial tires, they have steel belts)? Why bother??? It's cool :)  $20. Maybe I don't even want the sponge bottom on my current sandals!
   * Trailer tire, *$20 new*. https://www.discounttire.com/buy-tires/carlisle-sport-trail
   * Nice video on cutting them easily using razor blade. https://www.youtube.com/watch?v=lGT5RCMMeQw
