@@ -19,6 +19,8 @@ QCD Benefits
 ### Bonuses
   * Schwab, $500
   * USBank (biz checking 300)
+  * Citi, $1K
+  * Streetbeat, $1020? Might not get a proper mailing though.
 
 ## 2021
 Is refund from previous tax year taxable? Something about only if it's itemized...weird. https://www.hrblock.com/tax-center/filing/adjustments-and-deductions/is-a-state-refund-taxable/
