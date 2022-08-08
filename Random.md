@@ -1,3 +1,9 @@
+## MIT OCW Introduction to Biology
+Hacker news thread: https://news.ycombinator.com/item?id=32035054, specifically the section talking about Eric Lander and OCW. Original article is good too.
+  * Currently watching through: https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/
+
+
+
 ## Satellite Communicators
 Why do we need them again? Avoid avoidable deaths.
 
