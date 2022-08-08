@@ -13,6 +13,7 @@ Why do we need them again?
     * Need tracking turned on (extra $20/month on inreach, more for others) and someone to watch it. 
 
 Garmin Inreach has monthly cancellable subscription for $15. Provides unlimited preset messages with gps coordinates, and allows two way comms for a small fee or something. Seems like a good deal to me! https://hikingguy.com/hiking-gear/in-depth-garmin-inreach-explorer-review/
+  * A nice thing about the mini is that you don't need a phone to be working to enter or receive messages back and forth
 
 ## Sandals Tires
 Multiple use cases
