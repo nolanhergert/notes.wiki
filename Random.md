@@ -5,7 +5,12 @@ Hacker news thread: https://news.ycombinator.com/item?id=32035054, specifically 
 
 
 ## Satellite Communicators
-Why do we need them again? Avoid avoidable deaths.
+Why do we need them again? 
+  * Not hiking near other people or cell service AND
+  * Get into an accident and need help AND
+  * Be conscious still (99%? of situations)
+  * Unconscious (1%?)
+    * Need tracking turned on (extra $20/month on inreach, more for others) and someone to watch it. 
 
 Garmin Inreach has monthly cancellable subscription for $15. Provides unlimited preset messages with gps coordinates, and allows two way comms for a small fee or something. Seems like a good deal to me! https://hikingguy.com/hiking-gear/in-depth-garmin-inreach-explorer-review/
 
