@@ -116,9 +116,11 @@ Dry the <fresh> ginger and orange peel overnight, then put them all in coffee (s
 
 
 ## Remote Monitoring
+For 3D printers or for neighborhood nighttime pests
 Think security cameras with logging but hopefully smarter.
-
-https://github.com/ccrisan/motioneyeos/wiki
+  * https://github.com/ccrisan/motioneyeos/wiki
+  * Another solution is to stream to a local computer that runs all the time and scans for motion at the appropriate times
+  * IP Camera Pro, runs on android and lets you set rules and send emails
 
 Probably want a raspberry pi for it?
 
