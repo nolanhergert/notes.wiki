@@ -47,6 +47,12 @@ Agressively sipe the inside sole of the tire sandal for better grip in water/mud
 Probably will not be able to pull out the steel belt, it's just too much and seems pretty hard. Might be worth a try with a free tire though? https://www.idmsvcs.com/2vmod/suspension/wheels/tires/beadairleak/PICT5932.jpg
 
 ### Pre-made
+#### Chaco
+Feel tough and likely longer lasting than Decathlon sandals.
+  * However, the things that stick up on the back sides are easy to step on, unlike the Decathlon pair.
+  * Feel more sweaty than Decathlon on bottom of foot, since it's not foam
+
+
 Luna Sandals Origen 2.0 https://lunasandals.com/products/origen-2-0
   * Want to try the lace style vs. NH100 style
   * Seems less likely to smell when gets wet, since there's less surface area to mold. And can clean a little easier.
