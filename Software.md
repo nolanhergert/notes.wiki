@@ -1,5 +1,5 @@
 ## Sheets
-Determine basis of stock on a date: =H21*INDEX(GOOGLEFINANCE(G21,"close",DATE(2022,3,10)),2,2)
+Determine basis of stock on a date: =H21*INDEX(GOOGLEFINANCE(G21,"close",DATE(2022,3,10)),2,2). Here's an example: https://docs.google.com/spreadsheets/d/1PcGAPJ0BNTKDWY6e0f_9tsjkSERN2YbKal5D8Yi7WZk/edit#gid=1275783025
 
 
 
