@@ -60,7 +60,10 @@ https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog/2020/yun-ca
 
 
 ## Rosacea
-Previous prescription was doxycycline monohydrate and some of metro cream
+Previous prescription was doxycycline monohydrate and some of metro cream.
+
+Going with doxycycline again at a super low dose (20mg). It is way below antibiotic levels, but it breaks up lipase, supposedly. Although that's not really what I read.
+
 
 ## Cancer
 ### Dr. Pham
