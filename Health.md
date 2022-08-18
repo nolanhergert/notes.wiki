@@ -64,6 +64,8 @@ Previous prescription was doxycycline monohydrate and some of metro cream.
 
 Going with doxycycline again at a super low dose (20mg). It is way below antibiotic levels, but it breaks up lipase, supposedly. Although that's not really what I read.
 
+"The tetracyclines have the ability to down-regulate production of proinflammatory cytokines such as interleukin-1 and tumor necrosis factor alpha. They also inhibit proteolytic enzymes produced by inflammatory cells that degrade collagen, thereby decreasing inflammation that is seen during the inflammatory response in rosacea.26 Tetracyclines are most effective against PPR; however, relapse rates are high if they are used as monotherapy without a topical agent."
+
 
 ## Cancer
 ### Dr. Pham
