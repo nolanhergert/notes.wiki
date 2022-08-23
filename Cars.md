@@ -8,7 +8,8 @@
 ### Niceties
   * Leather, black seats, fairly firm, right?
   * Automatic lane keeping, either built-in or with Comma. _How much extra would I be willing to pay for this though? (need to buy a recently made vehicle)_
-  * Comfortable to full recline in. Remove the headrest.
+  * Comfortable to full recline in. Remove the headrest. Maybe do a full sleep position too? (car camping style)
+  * Sort of easy to replace the headlight bulbs
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
 ### Don't Want
