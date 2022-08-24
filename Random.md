@@ -50,6 +50,8 @@ Agressively sipe the inside sole of the tire sandal for better grip in water/mud
 Probably will not be able to pull out the steel belt, it's just too much and seems pretty hard. Might be worth a try with a free tire though? https://www.idmsvcs.com/2vmod/suspension/wheels/tires/beadairleak/PICT5932.jpg
 
 ### Pre-made
+#### Decathlon $15 (black)
+Feel tough, except a slight tough rub on the edges of the straps was annoying. On the brown ones, there is a bit more flex and softness on the edges. Returning
 #### Chaco
 Feel tough and likely longer lasting than Decathlon sandals.
   * However, the things that stick up on the back sides are easy to step on, unlike the Decathlon pair.
