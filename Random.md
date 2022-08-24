@@ -18,6 +18,8 @@ Why do we need them again?
 Garmin Inreach has monthly cancellable subscription for $15. Provides unlimited preset messages with gps coordinates, and allows two way comms for a small fee or something. Seems like a good deal to me! https://hikingguy.com/hiking-gear/in-depth-garmin-inreach-explorer-review/
   * A nice thing about the mini is that you don't need a phone to be working to enter or receive messages back and forth
 
+Bivy is another one
+
 ## Sandals Tires
 Multiple use cases
   * playing outside, twisting a lot wears out rubber quickly I think. Needs to have fairly deep tread to not slip in wet weather and last a while.
