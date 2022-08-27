@@ -14,7 +14,7 @@ Mom heard about this island. Just writing this place down: https://en.spitogatos
 
 ### Oregon
   * Visit ~~Mcspaddens~~ Haskells in .... central oregon somewhere.
-  * Visit Ockers at beach.
+  * Tamanawas Falls on east side of Mt Hood
 ### Alaska
 Uncle Marty recommends. Alaska, deadhorse, Mile Post walmart. Everything is bigger up there. Go in the summer, plenty of sun. Katmai national Park. Cabin on plane landing on glacier in Katmai park in Alaska. 500 normally the flight, but what is hut price?
 
