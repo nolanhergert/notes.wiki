@@ -1,3 +1,13 @@
+## Carbonation
+See here for some old notes: https://nolanhergert.github.io/notes_old/home/random3.html#carbonation
+
+Current thought is to have:
+  * Cheap 2L keg with lid. Silicone hose connected to diffuser going to bottom of keg. Output from bottom (coldest), and fill on the top (warmest).
+  * Optionally add a pump to continue mixing it internally? Or something more violent. Nah, we need to chill the incoming water.
+
+### Questions
+Why is a float switch needed? Do you need to maintain a minimum head space? In the above model, the CO2 is coming from the bottom using a diffuser...
+
 ## Secure Browsing
 Need to use secure DNS too. Chrome is enabling it by default now, except for managed IT laptops. :(
 
