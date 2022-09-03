@@ -5,8 +5,14 @@ Current thought is to have:
   * Cheap 2L keg with lid. Silicone hose connected to diffuser going to bottom of keg. Output from bottom (coldest), and fill on the top (warmest).
   * Optionally add a pump to continue mixing it internally? Or something more violent. Nah, we need to chill the incoming water.
 
+### Location/Use
+  * Can't really put a keg in the kitchen area currently, so connecting it to that water line is out of the question. Darn. So that leaves:
+    * Expensive refrigerator + water line tap somewhere else (nah)
+    * Refilling beverages manually and storing in fridge. With an optional dispenser if you have a large keg thing, but don't need it currently.
+
 ### Questions
 Why is a float switch needed? Do you need to maintain a minimum head space? In the above model, the CO2 is coming from the bottom using a diffuser...
+  * You can't fill up the container full with water If you have a solenoid on the water input, you can 
 
 ## Secure Browsing
 Need to use secure DNS too. Chrome is enabling it by default now, except for managed IT laptops. :(
