@@ -12,7 +12,8 @@ Current thought is to have:
 
 ### Questions
 Why is a float switch needed? Do you need to maintain a minimum head space? In the above model, the CO2 is coming from the bottom using a diffuser...
-  * You can't fill up the container full with water If you have a solenoid on the water input, you can 
+  * You need the water at a higher pressure than the CO2 in order for it to enter the chamber. But you need CO2 to go in as well (assume it stays always on). So the water needs to shut off for things to work properly. Float valve is one passive way, but requires the container to be upright. Another is to use a solenoid, which allows you to use it upright or on its side.
+    * I think the solenoid would work. Keep a constant CO2 headspace, but refill water 1:1 from output. So switch on dispenser causes solenoid on output **and water input** to open. Need to not have leaking. Hmmm...
 
 ## Secure Browsing
 Need to use secure DNS too. Chrome is enabling it by default now, except for managed IT laptops. :(
