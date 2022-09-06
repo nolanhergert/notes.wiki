@@ -1,4 +1,9 @@
-## Questions
+## Career
+https://nolanhergert.github.io/notes_old/work.html
+
+I want to do stuff that matters. That a number of people will use. No first world problems.
+
+Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
 
 
 ## Salary
@@ -67,12 +72,6 @@ Only 6.5 hours used?!
   * Biked to yearly checkup Apr 13, 3 hours?
   * Biked to lawyer for signing Apr 15. 1 hour
 
-## Career
-https://nolanhergert.github.io/notes_old/work.html
-
-I want to do stuff that matters. That people will use.
-
-Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
 ### Openwater
   * What has working at Openwater been like for you? Pace, environment. What is a typical day or week like?
     * While I think I would tolerate some degree of intensity and risk, I don't really want to deal with politics or pressure. I have savings, I can leave easily.
