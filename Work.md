@@ -3,6 +3,8 @@ https://nolanhergert.github.io/notes_old/work.html
 
 I want to do stuff that matters. That a number of people will use. No first world problems.
 
+I'm leaning towards revolutionary changes and not incremental changes. Although I realize I might not like it after all (stressful like robotics, except all the time)
+
 Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
 
 
