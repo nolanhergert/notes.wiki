@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
+| Blood work | Aug ~15 2022 | $102.00 |
 | Eye Dr | Aug 5 2022 | $139.26 |
 | Dentist | June 29 2022 | $30.70 |
 | CT and Xray scan | Mar 9 2022 | $685.11 |
