@@ -5,6 +5,9 @@ Current thought is to have:
   * Cheap 2L keg with lid. Silicone hose connected to diffuser going to bottom of keg. Output from bottom (coldest), and fill on the top (warmest).
   * Optionally add a pump to continue mixing it internally? Or something more violent. Nah, we need to chill the incoming water.
 
+### Notes
+  * In the words of one person (can't find), diffuser doesn't replace the need for shaking, since the bubbles last so short. It probably reduces the shaking required by 2X (my guess).
+
 ### Location/Use
   * Can't really put a keg in the kitchen area currently, so connecting it to that water line is out of the question. Darn. So that leaves:
     * Expensive refrigerator + water line tap somewhere else (nah)
@@ -13,7 +16,7 @@ Current thought is to have:
 ### Questions
 Why is a float switch needed? Do you need to maintain a minimum head space? In the above model, the CO2 is coming from the bottom using a diffuser...
   * You need the water at a higher pressure than the CO2 in order for it to enter the chamber. But you need CO2 to go in as well (assume it stays always on). So the water needs to shut off for things to work properly. Float valve is one passive way, but requires the container to be upright. Another is to use a solenoid, which allows you to use it upright or on its side.
-    * I think the solenoid would work. Keep a constant CO2 headspace, but refill water 1:1 from output. So switch on dispenser causes solenoid on output **and water input** to open. Need to not have leaking. Hmmm...
+    * I think the solenoid would work. Keep a constant CO2 headspace, but refill water 1:1 from output. So switch on dispenser causes solenoid on output **and water input** to open **and close CO2 input** (so we keep water as 1:1). Need to not have leaking. Hmmm...
 
 ## Secure Browsing
 Need to use secure DNS too. Chrome is enabling it by default now, except for managed IT laptops. :(
