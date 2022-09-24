@@ -1,3 +1,9 @@
+## Glare reduction
+
+### 2D Stage
+#### Lego test
+https://stackoverflow.com/questions/63658480/how-can-mindstorms-ev3-communicate-with-my-pc-via-bluetooth
+
 ## Carbonation
 See here for some old notes: https://nolanhergert.github.io/notes_old/home/random3.html#carbonation
 
