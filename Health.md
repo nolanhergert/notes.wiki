@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
+| Prescription for rosacea | Aug 15, Sep 15 | $11.50 * 2 |
 | Blood work | Aug ~15 2022 | $102.00 |
 | Eye Dr | Aug 5 2022 | $139.26 |
 | Dentist | June 29 2022 | $30.70 |
