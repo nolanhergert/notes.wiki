@@ -19,9 +19,11 @@ Current plan is to have just one camera facing the driver, detecting when the ob
 Won't work
   * Something that hangs down from sunvisor. Too close to eyes and difficult to stop from swaying
   * Double jointed arm. Might work, but needs to be strong-ish to support weight and potentially needs to be really long. Plus you need to mount a servo in the middle somewhere...annoying!
+  * 2D stage like etch a sketch or 3D printer. I mean, it'll *work* but it requires a rail on the y axis far side, which is super annoying. Can't simplify it.
 
-#### 2D Stage
-Like an etch a sketch or 3d printer, except super light.
+#### Art drawing bot
+Except with 3 lines instead of 2, in a y shape. This *should* work...
+
 ##### Lego test
 https://stackoverflow.com/questions/63658480/how-can-mindstorms-ev3-communicate-with-my-pc-via-bluetooth
 
