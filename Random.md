@@ -14,6 +14,12 @@ Several ways that won't work.
     * Do I need a bearing, or can I get away with no bearing and just a groove in the middle? (https://www.amazon.com/Hyamass-Plastic-Suction-without-Diameter/dp/B076ZCBVBS)
     * https://www.dollartree.com/mobile-phone-holders-29x21x21-in/328353 or https://www.dollartree.com/tool-bench-suction-cup-hooks-9ct-packs/196952. 
 
+#### Motors
+Would like to run the system on 5V only. Need ~500 RPM, 10 rotations per second.
+  * *might* rule out steppers, since you can't overdrive them, but a larger stepper might work.
+  * Geared down DC motors would work, but the brushes wear out over time and maybe sound like servos.
+
+
 ## Carbonation
 See here for some old notes: https://nolanhergert.github.io/notes_old/home/random3.html#carbonation
 
