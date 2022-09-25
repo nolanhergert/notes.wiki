@@ -1,20 +1,29 @@
 ## Glare reduction
 
-### Don't work
+### Blocking the light!
+Won't work
   * Sunglasses, darken everything else too
     * LCD screen, same problem. Although they can make the light go black!
 
-### 2D Stage
-#### Lego test
+Something physical blocking just the headlights would work though. As long as you can move it fairly quickly
+
+### Mounting
+Won't work
+  * Something that hangs down from sunvisor. Too close to eyes and difficult to stop from swaying
+  * Double jointed arm. Might work, but needs to be strong-ish to support weight and potentially needs to be really long. Plus you need to mount a servo in the middle somewhere...annoying!
+
+#### 2D Stage
+Like an etch a sketch or 3d printer, except super light.
+##### Lego test
 https://stackoverflow.com/questions/63658480/how-can-mindstorms-ev3-communicate-with-my-pc-via-bluetooth
 
-#### Mounting
-Several ways that won't work.
-  * Suction cups. They allow you to tighten the line perfectly!
-    * Do I need a bearing, or can I get away with no bearing and just a groove in the middle? (https://www.amazon.com/Hyamass-Plastic-Suction-without-Diameter/dp/B076ZCBVBS)
-    * https://www.dollartree.com/mobile-phone-holders-29x21x21-in/328353 or https://www.dollartree.com/tool-bench-suction-cup-hooks-9ct-packs/196952. 
+##### Mounting
+Suction cups would work well though. They allow you to tighten the line perfectly!
+  * Do I need a bearing, or can I get away with no bearing and just a groove in the middle? (https://www.amazon.com/Hyamass-Plastic-Suction-without-Diameter/dp/B076ZCBVBS)
+    * I don't think I need a bearing just yet...If I do need them, v groove bearings look like what I want
+  * Go 3D! Make the back line pass behind the blocking object. Bend the wire in the dollar tree suction cups to give, say, 1 cm of z depth. https://www.dollartree.com/tool-bench-suction-cup-hooks-9ct-packs/196952 
 
-#### Motors
+##### Motors
 Would like to run the system on 5V only. Need ~500 RPM, 10 rotations per second.
   * *might* rule out steppers, since you can't overdrive them, but a larger stepper might work.
   * Geared down DC motors would work, but the brushes wear out over time and maybe sound like servos.
