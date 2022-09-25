@@ -1,8 +1,18 @@
 ## Glare reduction
 
+### Don't work
+  * Sunglasses, darken everything else too
+    * LCD screen, same problem. Although they can make the light go black!
+
 ### 2D Stage
 #### Lego test
 https://stackoverflow.com/questions/63658480/how-can-mindstorms-ev3-communicate-with-my-pc-via-bluetooth
+
+#### Mounting
+Several ways that won't work.
+  * Suction cups. They allow you to tighten the line perfectly!
+    * Do I need a bearing, or can I get away with no bearing and just a groove in the middle? (https://www.amazon.com/Hyamass-Plastic-Suction-without-Diameter/dp/B076ZCBVBS)
+    * https://www.dollartree.com/mobile-phone-holders-29x21x21-in/328353 or https://www.dollartree.com/tool-bench-suction-cup-hooks-9ct-packs/196952. 
 
 ## Carbonation
 See here for some old notes: https://nolanhergert.github.io/notes_old/home/random3.html#carbonation
