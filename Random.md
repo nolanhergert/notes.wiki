@@ -13,7 +13,7 @@ Current plan is to have just one camera facing the driver, detecting when the ob
     * <strikethrough>However, a nose gap at one foot distance is going to let light in, darn.</strikethrough> Nevermind, seems to work great?! More testing and thought needed. If can't use nose gap, then can't look at face reliably and need to do more robust control with a front-facing camera.
   * Will it fail with super dark skin? I can still detect the whites of the eyes, but I really need to detect the car motion. Maybe need a front-facing camera too for better control.
   * Tracking: Most do some kind of optical flow. Might want to implement LK tracking by hand using this? https://github.com/tovask/ESP32-CAM. Eyes and mouth would be good
-    * ESP-DL image functions: https://github.com/espressif/esp-dl/blob/9fe4b60f4d0bbf6b702d7a053edd00ab81b18a4a/include/image/dl_image.hpp
+    * ESP-DL image functions: https://github.com/espressif/esp-dl/blob/9fe4b60f4d0bbf6b702d7a053edd00ab81b18a4a/include/image/dl_image.hpp. Might want ESP-WHO.
 
 ### Mounting
 Won't work
