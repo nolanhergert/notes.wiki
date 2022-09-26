@@ -1,4 +1,9 @@
+## Cheap uC
+PIC10f200, from https://www.youtube.com/watch?v=300HMv6gOs8
+
 ## Remote Keyboard
+If on Windows, use Mouse Without Borders
+
 Trying out old Macbook Pro laptop that I got for cheap. 
 
 Barrier is the open source successor of Synergy.
