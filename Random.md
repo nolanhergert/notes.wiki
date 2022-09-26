@@ -46,6 +46,10 @@ Current thought is to have:
   * Cheap 2L keg with lid. Silicone hose connected to diffuser going to bottom of keg. Output from bottom (coldest), and fill on the top (warmest).
   * Optionally add a pump to continue mixing it internally? Or something more violent. Nah, we need to chill the incoming water.
 
+Great source for the physics of the thing: https://web.archive.org/web/20050307180456/https://www.truetex.com/carbonation.htm
+  * Recommends using pre-frozen ice in the bottle, then break and fill with water. Then carbonate. Keeps it cold
+  * Physics of various commercial carbonation methods.
+  * Turn off gas, then shake some more to reduce the head pressure and use up the gas. Need to purge my lines at the beginning too.
 ### Notes
   * In the words of one person (can't find), diffuser doesn't replace the need for shaking, since the bubbles last so short. It probably reduces the shaking required by 2X (my guess).
 
