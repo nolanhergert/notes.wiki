@@ -37,7 +37,7 @@ Suction cups would work well though. They allow you to tighten the line perfectl
 Would like to run the system on 5V only. Need ~500 RPM, 10 rotations per second.
   * *might* rule out steppers, since you can't overdrive them, but a larger stepper might work.
   * Geared down DC motors would work, but the brushes wear out over time and maybe sound like servos.
-
+  * String needs to be an equal radius on the pulley...
 
 ## Carbonation
 See here for some old notes: https://nolanhergert.github.io/notes_old/home/random3.html#carbonation
