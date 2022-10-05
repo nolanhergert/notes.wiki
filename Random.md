@@ -1,3 +1,8 @@
+## Invention
+https://photos.app.goo.gl/h67kX1zXcekJbrPz6
+
+The inventor sees just the invention, but in practice the customer has to go through the whole onboarding process. And will stumble along the way!
+
 ## Glare reduction
 
 ### Blocking the light!
