@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Date | Amount |
 |---|---|---|
+| Eye Dr | Billed Oct 5 | $201.96 Longer appt apparently, so an extra $100 | 
 | Prescription for rosacea | Aug 15, Sep 15 | $11.50 * 2 |
 | Blood work | Aug ~15 2022 | $102.00 |
 | Eye Dr | Aug 5 2022 | $139.26 |
