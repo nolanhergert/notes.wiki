@@ -1,4 +1,16 @@
 ## The Immigrant Story
+### Image quality
+For whatever reason, the Jetpack image caching/CDN (called Photon) didn't have great image quality. Bumped it up to 90% by adding the below to functions.php: https://theimmigrantstory.org/wp-admin/theme-editor.php?file=functions.php&theme=sydney-child
+
+```
+function jeherve_custom_photon( $args ) {
+    $args['quality'] = 90;
+    return $args;
+}
+add_filter( 'jetpack_photon_pre_args', 'jeherve_custom_photon' );
+```
+
+
 ### Dec 11
   * Crashed again, this time from someone spamming wp-login.
   * Lots of errors from mysql. Was able to repair though?!
