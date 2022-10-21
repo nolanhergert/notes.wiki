@@ -7,6 +7,9 @@ I'm leaning towards revolutionary changes and not incremental changes. Although 
 
 Do I need to invent the algorithms? No, although I'm not above/below doing it either. 
 
+## Areas
+### No
+https://inteon.co/, Justin Gottschlich and Machine Programming and Intel. Three Pillars of Machine Programming is one paper, but he has a good YouTube channel. https://www.youtube.com/channel/UCDN47rjzNMRTkGY3182ApaQ
 
 ## Salary
 Where do *you* (my boss) see me? What are the areas that I lack, I need opportunities to grow in these areas.
