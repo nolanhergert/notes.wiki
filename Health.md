@@ -19,8 +19,9 @@ _Average 15% off the regular price or 5% off the promotional price; discounts on
 Blood work is on Ledger Google sheet
 
 ## HSA Expenses
-| Name | Date | Amount |
+| Name | Billing Date | Amount |
 |---|---|---|
+| Pham remote appt | Oct 26 | $80.42 |
 | XRay/CT scan | Sep 14 | $59.22 |
 | Eye Dr | Billed Oct 5 | $201.96 Longer appt apparently, so an extra $100 | 
 | Prescription for rosacea | Aug 15, Sep 15 | $11.50 * 2 |
