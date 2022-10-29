@@ -3,6 +3,9 @@ https://photos.app.goo.gl/h67kX1zXcekJbrPz6
 
 The inventor sees just the invention, but in practice the customer has to go through the whole onboarding process. And will stumble along the way!
 
+### Patents
+Headlight blocker potential prior art that itself has prior art: https://patents.google.com/patent/US20200290439A1/en?q=vehicle+glare+blocking+camera&oq=vehicle+glare+blocking+camera
+
 
 ## Carbonation
 See here for some old notes: https://nolanhergert.github.io/notes_old/home/random3.html#carbonation
