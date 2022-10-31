@@ -1,5 +1,9 @@
-## Invention
-https://photos.app.goo.gl/h67kX1zXcekJbrPz6
+## Room lighting
+Dim non-dimmable LED lights with a safety capacitor...somehow. https://www.youtube.com/watch?v=JH68wBXO5j0
+
+## Invention and business
+![image](https://user-images.githubusercontent.com/377502/198941029-96e124d0-106a-4821-ba56-bbc0b115c416.png)
+
 
 The inventor sees just the invention, but in practice the customer has to go through the whole onboarding process. And will stumble along the way!
 
