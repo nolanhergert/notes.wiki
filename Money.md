@@ -1,6 +1,7 @@
 ## Good Contacts
 ### Numbers
   * Fidelity Brokeragelink: 866-956-3193.., 401k (planning somewhat): 1(866) 630-9722. 
+    * Can do RIPC rollover to Roth IRA directly here: https://workplaceservices.fidelity.com/mybenefits/savings2/disb/rollimm/options
   * Merrill Edge: (not good for hangout) 1.877.653.4732, maybe try their other number? 1 (888) 637-3343
   * Citi: 1-800-846-5200, press 0 for immediate access since you don't have a registered checking account.
 
