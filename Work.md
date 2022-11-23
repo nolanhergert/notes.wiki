@@ -30,6 +30,12 @@ From: https://news.ycombinator.com/item?id=29320078
 
 ## OOO
 ### 2022
+4 weeks total vacation (wellness days plus 3.5 weeks). 20 days. So...right about the limit for this year, about what I was expecting.
+
+5.5 + .6 + 1 + .3 + 11.5 = 19 days.
+
+Fall/winter robotics: 45 hours total. 5.5 days.
+
 .3 + .3 EXTRA WORKING HOURS
 
 .3 + .3 + .4 = 1 day off total for beach trip.
