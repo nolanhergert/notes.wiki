@@ -2,6 +2,7 @@
 Keeping the file here for safekeeping. A nice original paper documenting the different design tradeoffs and how they got to their design.
 
 Current design uses inductive power transmission instead of probably unreliable slip rings, and IR leds instead of wireless for data transmission.
+
 [A Low-Cost Laser Distance Sensor.pdf](https://github.com/nolanhergert/notes/files/10135424/A.Low-Cost.Laser.Distance.Sensor.pdf)
 
 
