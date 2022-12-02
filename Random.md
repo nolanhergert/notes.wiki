@@ -1,3 +1,8 @@
+## Mechanical Kinematic diagram
+https://engineering.stackexchange.com/questions/7736/schematic-diagrams-for-mechanical-systems
+
+![image](https://user-images.githubusercontent.com/377502/205224574-a007f7a4-97ae-484f-aa72-d707984c40db.png)
+
 ## Neato Laser Distance Scanner
 Keeping the file here for safekeeping. A nice original paper documenting the different design tradeoffs and how they got to their design.
 
