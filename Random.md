@@ -1,3 +1,12 @@
+## Romans 9 and Pharaoh
+Long-time discussion on this.
+
+Chad and sharon podcast link: https://subspla.sh/bfv6zs9. "God's Hand and the Pharaoh's heart". 
+
+One of John Piper's sermons on Romans 9 and pharaoh. https://www.desiringgod.org/messages/the-hardening-of-pharaoh-and-the-hope-of-the-world
+
+Calvinism vs armenianism is the complete predestination vs free will debate. However, the Bible describes both. A contradiction of sorts. And it's one thing for God to foreknow your future decisions, but another to not allow you to change, as in Pharaoh's case or Canaanites
+  * Another term is reprobation.
 ## Mechanical Kinematic diagram
 https://engineering.stackexchange.com/questions/7736/schematic-diagrams-for-mechanical-systems
 
