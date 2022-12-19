@@ -1,3 +1,8 @@
+## Moonshots
+Safi Bahcall book, nice. Talks about separating the scientists from the more process-oriented military style of production, de-risk. Need both, so you have to keep them separate but yet together.
+
+Interesting story about the enigma machine and Germany. Despite popular accounts, cracking the code did not turn the war. And the Germans were intercepting allied transmissions too! https://youtu.be/JvSAhGsCRWk?t=1620
+
 ## Romans 9 and Pharaoh
 Long-time discussion on this.
 
