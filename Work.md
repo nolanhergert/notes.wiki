@@ -155,7 +155,7 @@ I can't explain why it's fun for me. They aren't **that** useful.
 ### Not fun <for me>
   * Oculus, **gaming** 3d VR thing. Cool engineering, but don't care about the application.
   * Trying to get links working on a doxygen pdf output that no one will read
-  * 
+  * For a one-line change: _"Also, once CCB is approved on Wed, please also submit your dev ticket w the proposed change for gatekeeper approval as usual and we will need to submit for IFWI TF approval by ww53.2 at the latest"_
 
 Retirement is for later...
 
