@@ -1,3 +1,18 @@
+## Christmas Lights
+Spent about an hour or two … or three on it.
+
+Might prefer RGB LED ones. They are pretty affordable ($20) for 200 LEDs sort of arranged like Christmas Lights. Good enough with current ones though.
+
+Can run them off of DC, just need to connect them together every N lights, depending on desired brightness and voltage. I *think* that works, but it’d be good to test with simulator, not sure how voltage drops and wiring actually works.
+
+The lights disappear very quickly after Christmas Day! 
+
+I think I like white wiring with warm white color best. If they are just $8-10 for an LED strip that runs off of 12V, that’s pretty awesome. Next time when you get the urge
+
+Otherwise your current strand works well and you have a good number of replacement bulbs.  Be diligent about replacing them right away. Wait until next year, should 
+
+Make reminder to buy on day after christmas?
+
 ## Theme Park Visiting
 My current thought is to just take it slow and stay for several weeks if possible, ideally in off season. Much cheaper per day, much less stressful, etc.
 
