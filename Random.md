@@ -1,3 +1,10 @@
+## Theme Park Visiting
+My current thought is to just take it slow and stay for several weeks if possible, ideally in off season. Much cheaper per day, much less stressful, etc.
+
+### Fast pass
+Really great breakdown of a simulation and consequences of fast pass by Defunctland: https://youtu.be/9yjZpBq1XBE?t=3403
+
+
 ## Moonshots
 Safi Bahcall book, nice. Talks about separating the scientists from the more process-oriented military style of production, de-risk. Need both, so you have to keep them separate but yet together.
 
