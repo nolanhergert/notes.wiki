@@ -29,6 +29,10 @@ From: https://news.ycombinator.com/item?id=29320078
 
 
 ## OOO
+### 2023
+Worked sufficiently for WW2. No time off needed
+
+
 ### 2022
 4 weeks total vacation (wellness days plus 3.5 weeks). 20 days. So...right about the limit for this year, about what I was expecting.
 
