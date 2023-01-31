@@ -21,6 +21,7 @@ QCD Benefits
   * USBank (biz checking 300)
   * Citi, $1K
   * Streetbeat, $1020? Might not get a proper mailing though.
+  * American express egg green checking thing..
 
 ## 2021
 Is refund from previous tax year taxable? Something about only if it's itemized...weird. https://www.hrblock.com/tax-center/filing/adjustments-and-deductions/is-a-state-refund-taxable/
