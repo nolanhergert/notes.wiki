@@ -19,7 +19,7 @@ QCD Benefits
 ### Bonuses
   * Schwab, $500
   * USBank (biz checking 300)
-  * Citi, $1K
+  * <strikethrough>Citi, $1K</strikethrough>
   * Streetbeat, $1020? Might not get a proper mailing though.
   * American express egg green checking thing..
 
