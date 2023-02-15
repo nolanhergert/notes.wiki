@@ -15,13 +15,15 @@ QCD Benefits
 ## General Notes
   * Start with most niche deductions first, to ensure your tax software supports it. Cash App Taxes didn't support nearly any of the Oregon ASC deductions/credits/etc. https://www.oregon.gov/dor/forms/FormsPubs/schedule-or-asc_101-063_2021.pdf
   * Enter in final taxes into estimated tax spreadsheet for next year. Probably want to avoid anomalous year of 2021 OR giving.
+## 2023
+  * Amex biz checking
 ## 2022
 ### Bonuses
-  * Schwab, $500
-  * USBank (biz checking 300)
+  * <strikethrough>Schwab, $500</strikethrough>
+  * <strikethrough>USBank (biz checking 300)<strikethrough>
   * <strikethrough>Citi, $1K</strikethrough>
   * Streetbeat, $1020? Might not get a proper mailing though.
-  * American express egg green checking thing..
+  * <strikethrough>American express egg green checking thing..</strikethrough>
 
 ## 2021
 Is refund from previous tax year taxable? Something about only if it's itemized...weird. https://www.hrblock.com/tax-center/filing/adjustments-and-deductions/is-a-state-refund-taxable/
