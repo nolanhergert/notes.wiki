@@ -18,12 +18,13 @@ QCD Benefits
 ## 2023
   * Amex biz checking
 ## 2022
+Metro and max tax
 ### Bonuses
-  * <strikethrough>Schwab, $500</strikethrough>
-  * <strikethrough>USBank (biz checking 300)<strikethrough>
-  * <strikethrough>Citi, $1K</strikethrough>
+  * ~~Schwab, $500~~
+  * ~~USBank (biz checking 300)~~
+  * ~~Citi, $1K~~
   * Streetbeat, $1020? Might not get a proper mailing though.
-  * <strikethrough>American express egg green checking thing..</strikethrough>
+  * ~~American express egg green checking thing..~~
 
 ## 2021
 Is refund from previous tax year taxable? Something about only if it's itemized...weird. https://www.hrblock.com/tax-center/filing/adjustments-and-deductions/is-a-state-refund-taxable/
