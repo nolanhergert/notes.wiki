@@ -31,6 +31,7 @@ From: https://news.ycombinator.com/item?id=29320078
 ## OOO
 ### 2023
 Worked sufficiently for WW2. No time off needed
+7 weeks of robotics so far, leaving at 3:15 or so 4 days per week. So 7 days so far as of Feb 28.
 
 
 ### 2022
