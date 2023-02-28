@@ -1,4 +1,5 @@
-## Resetting Stratasys eeprom chips
+## Stratasys Dimension 1200es
+### Resetting Stratasys eeprom chips
 Need to figure out the dumb setting we want to do still. Don't care about color, amount filled (it has a run-out sensor), ???. But might have a button and light for configuring material (ABS and ... flex?).
 
 Arduino ds2433 implementation with onewire: https://github.com/meawoppl/eepromTool-ds2433
@@ -15,6 +16,10 @@ Original ledgerwood video: https://www.youtube.com/watch?v=M94D-Pot6c8
   * Use prodigy in above software for Dimension 1200es
   * Use d-limonene and old support material for better adhesion??
 
+### Other stuff
+_Use latest firmware._
+_I just tried this. It works, with one caveat. You can no longer put in 99,999 or whatever, you have to put in 56.3 for initial quantity (which is the default I believe). Works with the newest firmware as of today. Upgraded from firmware version 7.xx to 10.xx. Updated through GrabCAD print. Hope you see this/already figured it out. Good luck!_
+https://www.reddit.com/r/3Dprinting/comments/a4nzzw/stratasys_dimension_1200es_firmware_update_safe/
 
 ## Christmas Lights
 Spent about an hour or two … or three on it.
