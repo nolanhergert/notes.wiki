@@ -1,3 +1,13 @@
+## Resetting Stratasys eeprom chips
+Need to figure out the dumb setting we want to do still. Don't care about color, amount filled (it has a run-out sensor), ???. But might have a button and light for configuring material (ABS and ... flex?).
+
+Arduino ds2433 implementation with onewire: https://github.com/meawoppl/eepromTool-ds2433
+  * Put a sticker on the back so you can find the github
+
+https://electronics.stackexchange.com/questions/62092/1-wire-and-the-resistor
+
+Eventually unnecessary GUI: https://github.com/slaytonrnd/CartridgeWriter
+
 ## Christmas Lights
 Spent about an hour or two … or three on it.
 
