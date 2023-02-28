@@ -8,6 +8,9 @@ https://electronics.stackexchange.com/questions/62092/1-wire-and-the-resistor
 
 Eventually unnecessary GUI: https://github.com/slaytonrnd/CartridgeWriter
 
+https://github.com/bvanheu/stratatools#automation-with-a-raspberry-pi
+_A helper script is available if you wish to automatically rewrite cartridges using a Raspberry Pi. The script will set the manufacturing date to 'today'. It will also randomize the serial number and set the current material qty to the initial material quantity._
+
 ## Christmas Lights
 Spent about an hour or two … or three on it.
 
