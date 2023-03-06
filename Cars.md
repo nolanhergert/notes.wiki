@@ -59,7 +59,7 @@ Should I say all this?
 | When?       | How Much? | What? |
 |-------------|-----------|-------|
 | June 2021 | $380 | Water pump bearing was making very low frequency noise. Had Ting replace it along with the serpentine belt and new coolant |
-| Feb 2021 | $220 | Rear ball bearings on both motors aren't great. Rear brakes are fine though |
+| Feb 2021 | $220 | Rear ball bearings on both wheels aren't great. Rear brakes are fine though |
 | Spring 2020 |    $50    |  Leak in radiator pipe/hose, fixed with Stop Leak. However pipe split on trip to beach, thankfully at the beach. Got replacement part and more coolant/stop leak just in case  |
 | Apr 2019 | $300 + 5 hours | Bolt on outer tie rod wasn't tightened properly by me (doh), so came off while driving. No accident! I couldn't easily find the right bolt, so ended up buying new tie rod end, but couldn't get it off (too rusty). Cut it off, installed new inner tie rod and had Paceway do the other side and alignment + tire rotation. $50 / hour of labor is cheap in my book. |
 | Apr 2019  | $50 | $50 for ball bearing (fixed the sound!) and $50 for repair, plus time      |
