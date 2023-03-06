@@ -1,16 +1,22 @@
 ## New Car
+### Observations
+  * I get a lot of features with an older car except auto driving.
 ### Requirements
   * Mechanic's inspection for accurate pricing
   * A/C for passenger conversations
   * Windshield wiper frequency. Should have two intermittent settings, ideally adjusted for speed too. Ideally automatic
   * 4-door, not 2-door
   * Seat 4 of me in every seat (enough head room and space)
+  * Don't block my vision with rear view mirror (I sit up close)
+  * Curtain airbags
 ### Niceties
-  * Leather, black seats, fairly firm, right?
+  * Leather, black seats, (easy to clean) fairly firm, right?
   * Automatic lane keeping, either built-in or with Comma. _How much extra would I be willing to pay for this though? (need to buy a recently made vehicle)_
   * Comfortable to full recline in. Remove the headrest. Maybe do a full sleep position too? (car camping style)
-  * Sort of easy to replace the headlight bulbs
+  * Sort of easy to replace the headlight bulbs if necessary
   * Keypad input?
+  * Hatchback
+  * Ease of getting parts and repairability, reliability.
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
 ### Don't Want
