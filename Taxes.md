@@ -18,7 +18,10 @@ QCD Benefits
 ## 2023
   * Amex biz checking
 ## 2022
-Metro and max tax. Swagbucks $175
+Metro and max tax.
+_hey Dzung - in my W2, I see in box # 19 (local income tax) has a $ number and box# 20 (locality name) says 'METRO' (i'm in WA county, so only the SHS applies_
+
+ Swagbucks $175
 ### Bonuses
   * ~~Schwab, $500~~
   * ~~USBank (biz checking 300)~~
