@@ -58,6 +58,7 @@ Should I say all this?
 
 | When?       | How Much? | What? |
 |-------------|-----------|-------|
+| Mar 2023 | $50 + 2 hours | Belt tensioner metal housing broke, Jae fixed it with a little of my help. Ready for a newer car now, since even metal parts can break at annoying times |
 | June 2021 | $380 | Water pump bearing was making very low frequency noise. Had Ting replace it along with the serpentine belt and new coolant |
 | Feb 2021 | $220 | Rear ball bearings on both wheels aren't great. Rear brakes are fine though |
 | Spring 2020 |    $50    |  Leak in radiator pipe/hose, fixed with Stop Leak. However pipe split on trip to beach, thankfully at the beach. Got replacement part and more coolant/stop leak just in case  |
