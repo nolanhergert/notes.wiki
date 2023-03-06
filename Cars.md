@@ -16,7 +16,8 @@
   * Sort of easy to replace the headlight bulbs if necessary
   * Keypad input?
   * Hatchback
-  * Ease of getting parts and repairability, reliability.
+  * Ease of getting parts and repairability, reliability. It's worth $500 a year extra for reliability from a newer car, no?
+
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
 ### Don't Want
