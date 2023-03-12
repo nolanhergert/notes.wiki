@@ -1,4 +1,9 @@
 ## New Car
+### Style
+Electric: 250 miles is good for the beach and back
+Hybrid:
+Gas:
+
 ### Observations
   * I get a lot of features with an older car except auto driving.
 ### Requirements
@@ -27,11 +32,12 @@
 ### Fit
 #### Didn't try
   * Matrix
-  * Tesla dual motor, just for fun
+
 #### Good
   * Honda Fit, both gens I think. But require moving rear view mirror
   * Civic N-1, at least cockpit was good enough
   * C-Max, Focus
+  * Tesla dual motor, just for fun
 
 #### Bad
   * Scion xA (couldn't adjust steering wheel), Nissan Versa (can't lower seat enough), Mazda 3 (too low roof)
