@@ -24,7 +24,6 @@ Gas:
   * Keypad input?
   * Hatchback
   * Ease of getting parts and repairability, reliability. It's worth $500 a year extra for reliability from a newer car, no?
-  * If electric, heat pump for heat. Much more efficient than resistive.
 
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
