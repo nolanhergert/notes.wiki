@@ -24,6 +24,7 @@ Gas:
   * Keypad input?
   * Hatchback
   * Ease of getting parts and repairability, reliability. It's worth $500 a year extra for reliability from a newer car, no?
+  * I'm alright with a cheaper newer car whose suspension and construction style is out of the "90s". 
 
 ### Ok
   * Don't care *that* much about salvage or not. Need to have a good story though.
