@@ -14,7 +14,7 @@ Gas:
   * Windshield wiper frequency. Should have two intermittent settings, ideally adjusted for speed too. Ideally automatic
   * 4-door, not 2-door
   * Seat 4 of me in every seat (enough head room and space)
-  * Don't block my vision with rear view mirror (I sit up close)
+  * Don't block my vision with rear view mirror (I sit up close). I CAN ADJUST IT! IT HAS TWO PIVOTS!
   * Curtain airbags
 ### Niceties
   * Leather, black seats, (easy to clean) fairly firm, right?
