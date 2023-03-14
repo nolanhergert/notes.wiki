@@ -16,6 +16,7 @@ Gas:
   * Seat 4 of me in every seat (enough head room and space)
   * Don't block my vision with rear view mirror (I sit up close). I CAN ADJUST IT! IT HAS TWO PIVOTS!
   * Curtain airbags
+  * Not annoying regen braking. Can lower to similar to gas car.
 ### Niceties
   * Leather, black seats, (easy to clean) fairly firm, right?
   * Automatic lane keeping, either built-in or with Comma. _How much extra would I be willing to pay for this though? (need to buy a recently made vehicle)_
