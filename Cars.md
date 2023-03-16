@@ -3,6 +3,7 @@
 Electric: 
   * 250 miles is good enough for the beach and back, barely. Which isn't gonna happen.
   * $7500 federal rebate for new EV and $2500 for Oregon rebate?. Makes bolt super cheap ($20K!), especially compared to used EVs ($30K?!)
+    * Chevy will cover cost of fast charger install at home, interesting.
 Hybrid:
 Gas:
 
