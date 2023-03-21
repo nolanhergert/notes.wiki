@@ -12,7 +12,7 @@ Gas:
 ### Requirements
   * Mechanic's inspection for accurate pricing
   * A/C for passenger conversations
-  * Windshield wiper frequency. Should have two intermittent settings, ideally adjusted for speed too. Ideally automatic
+  * Windshield wiper frequency. Should have two intermittent settings, ideally adjusted for speed too. Ideally automatic. Might be able to work around using CAN sniffer too.
   * 4-door, not 2-door
   * Seat 4 of me in every seat (enough head room and space)
   * Don't block my vision with rear view mirror (I sit up close). I CAN ADJUST IT! IT HAS TWO PIVOTS!
