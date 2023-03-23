@@ -1,3 +1,8 @@
+## Archiving Google
+Photos, pretty straightforward.
+
+Gmail, saved on drive. Download via takeout using zip. Open on Windows with mboxview. Works great!
+
 ## Stratasys Dimension 1200es
 ### Resetting Stratasys eeprom chips
 Need to figure out the dumb setting we want to do still. Don't care about color, amount filled (it has a run-out sensor), ???. But might have a button and light for configuring material (ABS and ... flex?).
