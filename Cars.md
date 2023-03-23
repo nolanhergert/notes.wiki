@@ -1,3 +1,7 @@
+## Negotiating
+### New
+Get Costco price. Email internet/fleet sales for various dealerships and see if they will beat it. Get a written quote.
+
 ## New Car
 ### Style
 Electric: 
