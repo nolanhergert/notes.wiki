@@ -11,6 +11,9 @@
   * Fidelity Brokerage: https://digital.fidelity.com/ftgw/digital/scheduled-transfers/
 
 
+## Housing
+https://news.ycombinator.com/item?id=35043478, https://goodreason.substack.com/p/maybe-treating-housing-as-an-investment
+
 ## Monetary Sequence of Events
 | Date | Description |
 | --- | --- |
