@@ -1,5 +1,5 @@
 ## Tesla
-Failing flash, try to put it on energy saver at all times so it doesn't log. Can't do it on recent Model 3 firmwares though.
+Failing flash, try to put it on energy saver at all times so it doesn't log. Can't do it on recent Model 3 firmwares though. https://www.tesla.com/ownersmanual/2012_2020_models/en_cn/GUID-4AC32116-979A-4146-A935-F41F8551AFE6.html
 
 ## Negotiating
 ### New
