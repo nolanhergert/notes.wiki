@@ -1,3 +1,6 @@
+## Tesla
+Failing flash, try to put it on energy saver at all times so it doesn't log. Can't do it on recent Model 3 firmwares though.
+
 ## Negotiating
 ### New
 Get Costco price. Email internet/fleet sales for various dealerships and see if they will beat it. Get a written quote.
