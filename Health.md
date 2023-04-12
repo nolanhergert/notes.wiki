@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| Blood work | Apr 12 | $99.41 |
 | Dentist | Dec 21 | $10.77 |
 | XRay/CT scan | Sep 14 | $59.22 |
 | Eye Dr | Billed Oct 5 | $201.96 Longer appt apparently, so an extra $100 | 
