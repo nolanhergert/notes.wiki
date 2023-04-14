@@ -15,6 +15,8 @@ QCD Benefits
 ## General Notes
   * Start with most niche deductions first, to ensure your tax software supports it. Cash App Taxes didn't support nearly any of the Oregon ASC deductions/credits/etc. https://www.oregon.gov/dor/forms/FormsPubs/schedule-or-asc_101-063_2021.pdf
   * Enter in final taxes into estimated tax spreadsheet for next year. Probably want to avoid anomalous year of 2021 OR giving.
+  * DEDUCT ESTIMATED TAX PAYMENT FEES.
+
 ## 2023
   * Amex biz checking
   * $150 in swagbucks in early Feb from Axos bank
