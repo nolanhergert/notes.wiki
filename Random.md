@@ -1,3 +1,8 @@
+## Filtering Power Supply Ripple
+The projects I am creating frequently require <cheap> boost converters, which can create a lot of ripple in voltage. Not sure why they don't do a great job of filtering it!
+
+Anyways, I'm trying to fix it. This "capacitance multiplier" looks to be a sort of simple and elegant circuit. EEVBlog does a good job of explaining it: https://www.youtube.com/watch?v=wopmEyZKnYo
+
 ## Archiving Google
 Photos, pretty straightforward.
 
