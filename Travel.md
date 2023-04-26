@@ -25,8 +25,10 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
 ## Japan/China?/India Trip Fall 2023
   * One-way tickets are the same price and easier to book rather than multi-city. Also allows flexible dates easier
   * Book with USBank Connect card? 4X travel points
+### Japan
+
   * Do I want to go to Fuji? It's on the way if I take shinkansen from airport? Maybe do
-  * Deer area?
+  * Deer area? (Nara, 30 minute train ride from Kyoto, sweet!)
 
 
 ## LA Trip
