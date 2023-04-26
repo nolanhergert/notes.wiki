@@ -22,6 +22,11 @@ Uncle Marty recommends. Alaska, deadhorse, Mile Post walmart. Everything is bigg
 ## US
 Several people I've talked to say they were most impressed with Utah's outdoor sites the most. Moab Utah (town to stay in), arches and Bryce canyon.
 
+## Japan/China?/India Trip Fall 2023
+  * One-way tickets are the same price and easier to book rather than multi-city. Also allows flexible dates easier
+  * Book with USBank Connect card? 4X travel points
+  * Do I want to go to Fuji? It's on the way if I take shinkansen from airport? Maybe do
+  * Deer area?
 
 
 ## LA Trip
