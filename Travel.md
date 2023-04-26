@@ -30,7 +30,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Do I want to go to Fuji? It's on the way if I take shinkansen from airport? Maybe go while season is still going! Also go to Fuji instead of Fuji-Yoshida for a different perspective? I don't need to do roller coasters I think...
   * Deer area? (Nara, 30 minute train ride from Kyoto, sweet!)
   * Bike rental near Kyoto Univ. 3500y / month! https://emusica-dmcy.com/en/
-  * Long term share house! Nice! Entrepreneurs sorta. Sorta far from touristy stuff, but close to interesting people though and it sounds like they do group activities, nice! https://apartments.gaijinpot.com/en/rent/view/348304
+  * Long term share house! Nice! Entrepreneurs sorta. Sorta far from touristy stuff, but close to interesting people though and it sounds like they do group activities, nice! https://apartments.gaijinpot.com/en/rent/view/348304. Fespa Kyoto
 
 
 ## LA Trip
