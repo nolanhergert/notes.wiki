@@ -6,7 +6,11 @@ Anyways, I'm trying to fix it. This "capacitance multiplier" looks to be a sort 
 ## Archiving Google
 Photos, pretty straightforward.
 
-Gmail, saved on drive. Download via takeout using zip. Open containing folder on Windows with mboxview, then you can click on the mbox file. Works great!
+Gmail, saved on drive. Download via takeout using zip. 
+### Mboxview
+Quirky but works.
+  * Open containing folder on Windowsthen you can click on the mbox file.
+  * Search using CTRL + F, then be sure to do checkbox of "Find all occurrences". Defaults to jumping to first one and showing normal messages after that.
 
 ## Stratasys Dimension 1200es
 ### Resetting Stratasys eeprom chips
