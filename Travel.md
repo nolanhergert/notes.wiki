@@ -170,5 +170,5 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
   * Towel, check if hostel / hotel provides one
   * Bag for dirty laundry?
-  * Airalo as low cost competitor to Google Fi? Although probably don't need a number, might be able to get away with local sim, although annoying. $1-3 extra, ready to go instantly
+  * Low cost competitor to Google Fi? Airalo is convenient, $10 cheaper per month with way too much data, but requires e-sim which I don't have right now. Local sim is about the same for Japan. Extra $30 is worth a new $150-200 phone? Probably not.
   * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
