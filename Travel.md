@@ -27,7 +27,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Book with USBank Connect card? 4X travel points
 ### Japan
 
-  * Do I want to go to Fuji? It's on the way if I take shinkansen from airport? Maybe do
+  * Do I want to go to Fuji? It's on the way if I take shinkansen from airport? Maybe go while season is still going! Also go to Fuji instead of Fuji-Yoshida for a different perspective? I don't need to do roller coasters I think...
   * Deer area? (Nara, 30 minute train ride from Kyoto, sweet!)
 
 
