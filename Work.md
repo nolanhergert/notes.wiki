@@ -11,7 +11,7 @@ Am I going to enjoy the startup-y innovation kind of life? It probably won't pay
   * I probably would get satisfaction from more directly impacting the lives of people through an invention and lots of hard work and learning.
   * It's not for the money!
 
-Go to product inventing conference? $150 is *cheap*.
+Go to product inventing conference? $150 is *cheap*. Crowd Supply.
 
 ## Areas
 ### No
