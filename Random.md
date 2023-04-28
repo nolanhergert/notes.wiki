@@ -1,3 +1,9 @@
+## Walking desk
+Safety strap / easy way to turn off? Don't really need it...
+
+Lightweight. 60 pounds is probably ok, sure beats 150.
+
+
 ## Filtering Power Supply Ripple
 The projects I am creating frequently require <cheap> boost converters, which can create a lot of ripple in voltage. Not sure why they don't do a great job of filtering it!
 
