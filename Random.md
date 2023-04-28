@@ -4,6 +4,7 @@ Safety strap / easy way to turn off? Don't really need it...
 Lightweight. 60 pounds is probably ok, sure beats 150.
 
 _4. Blood flow (as mentioned by some previous answers): when standing, the heart is not strong enough to pump blood from the ankles / feet / calves back up, so there is a pool of stale blood that accumulates. Without that fresh blood to deliver oxygen, nutrients, and remove toxins, your muscles will feel uncomfortable. Also from #1, you are forcing your muscles to do a lot of work, while simultaneously not giving them what they need. Overworked + underfed = unhappy muscles. When you walk, the increased activity of your muscles keep the blood flowing up to your heart and back, giving the muscles in your extremeties fresh blood, and keeping them happier._
+_Gavin Bradley, the director of Active Working, a group whose focus is to reduce the amount of time people spend sedentary, says that “Metabolism slows down 90 percent after 30 minutes of sitting. The enzymes that move the bad fat from your arteries to your muscles, where it can get burned off, slow down. The muscles in your lower body are turned off. And after two hours, good cholesterol drops 20 percent.”_
   * This seems directionally right to me (similar experiences for sitting for a long time). Want to verify though.
 
 Long-term bad effects of walking *all the time*. Might be better to use a lower stress machine, like a elliptical.
