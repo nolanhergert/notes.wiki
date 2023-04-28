@@ -3,6 +3,8 @@ Safety strap / easy way to turn off? Don't really need it...
 
 Lightweight. 60 pounds is probably ok, sure beats 150.
 
+_4. Blood flow (as mentioned by some previous answers): when standing, the heart is not strong enough to pump blood from the ankles / feet / calves back up, so there is a pool of stale blood that accumulates. Without that fresh blood to deliver oxygen, nutrients, and remove toxins, your muscles will feel uncomfortable. Also from #1, you are forcing your muscles to do a lot of work, while simultaneously not giving them what they need. Overworked + underfed = unhappy muscles. When you walk, the increased activity of your muscles keep the blood flowing up to your heart and back, giving the muscles in your extremeties fresh blood, and keeping them happier._
+  * This seems directionally right to me (similar experiences for sitting for a long time). Want to verify though.
 
 ## Filtering Power Supply Ripple
 The projects I am creating frequently require <cheap> boost converters, which can create a lot of ripple in voltage. Not sure why they don't do a great job of filtering it!
