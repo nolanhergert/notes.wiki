@@ -37,7 +37,9 @@ From: https://news.ycombinator.com/item?id=29320078
 ## OOO
 ### 2023
 Worked sufficiently for WW2. No time off needed
-7 weeks of robotics so far, leaving at 3:15 or so 4 days per week. So 7 days so far as of Feb 28.
+7 weeks of robotics so far, leaving at 3:15 or so 4 days per week. So 7 days so far as of Feb 28. 
+
+18 days total as of May 3. That's 3.5 weeks, probably up to 4 weeks by the end of school year?! No vacation? However, was I ever blocking my work by leaving early? Yes and no.
 
 
 ### 2022
