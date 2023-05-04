@@ -169,6 +169,7 @@ I can't explain why it's fun for me. They aren't **that** useful.
   * Oculus, **gaming** 3d VR thing. Cool engineering, but don't care about the application.
   * Trying to get links working on a doxygen pdf output that no one will read
   * For a one-line change: _"Also, once CCB is approved on Wed, please also submit your dev ticket w the proposed change for gatekeeper approval as usual and we will need to submit for IFWI TF approval by ww53.2 at the latest"_
+  * OS and firmware stuff. It's *useful* and I'm glad people enjoy doing it, but for me it's a means to an end. https://www.cs.cmu.edu/~410/doc/minimal_boot.pdf
 
 Retirement is for later...
 
