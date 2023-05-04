@@ -33,6 +33,15 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Long term share house! Nice! Entrepreneurs sorta. Sorta far from touristy stuff, but close to interesting people though and it sounds like they do group activities, nice! https://apartments.gaijinpot.com/en/rent/view/348304. Fespa Kyoto
 
 
+## Shenzhen and Guangzhou
+  * Microspheres for diffusion
+  * Electronics market
+  * Manufacturing line somewhere?
+  * Read Hacker Trip To China: https://httc.miraheze.org/wiki/HTTC2021 (plus older one for notes). Can't swing the vacation days at this time, but maybe another time.
+### JLCPCB
+  * How do they trim all the individual boards down to a good looking edge? That's a lot of work!
+
+
 ## LA Trip
 ### Itinerary
 | Foo | Bar |
@@ -84,13 +93,6 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
 ## Gorge Trails
   * Christopher G. liked Munra Point
 
-## Shenzhen and Guangzhou
-  * Microspheres for diffusion
-  * Electronics market
-  * Manufacturing line somewhere?
-  * Read Hacker Trip To China: https://httc.miraheze.org/wiki/HTTC2021 (plus older one for notes). Can't swing the vacation days at this time, but maybe another time.
-### JLCPCB
-  * How do they trim all the individual boards down to a good looking edge? That's a lot of work!
 
 ## Destinations
   * Old list: https://nolanhergert.github.io/notes_old/home/travel.html
