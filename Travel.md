@@ -38,6 +38,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Electronics market
   * Manufacturing line somewhere?
   * Read Hacker Trip To China: https://httc.miraheze.org/wiki/HTTC2021 (plus older one for notes). Can't swing the vacation days at this time, but maybe another time.
+    * Data/navigation/language in China: https://www.noisebridge.net/wiki/HTTC_Internet_Tips
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work!
 
