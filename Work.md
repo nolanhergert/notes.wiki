@@ -41,6 +41,8 @@ Worked sufficiently for WW2. No time off needed
 
 18 days total as of May 3. That's 3.5 weeks, probably up to 4 weeks by the end of school year?! No vacation? However, was I ever blocking my work by leaving early? Yes and no.
 
+Two wellness days total, not used.
+
 
 ### 2022
 4 weeks total vacation (wellness days plus 3.5 weeks). 20 days. So...right about the limit for this year, about what I was expecting.
