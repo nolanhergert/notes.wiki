@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| Oncology call appt | May 6 | $237.39 |
 | Doxycycline | May 4 | $27.51 |
 | CT Scan | Apr 12 | $598.65 |
 | Blood work | Apr 12 | $99.41 |
