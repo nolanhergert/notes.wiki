@@ -1,3 +1,8 @@
+## Microcontrollers
+Cheap new good one is apparently CH32V003?
+
+I like this $2 ESP32-S2 mini board: https://www.aliexpress.us/item/3256804794766205.html?pdp_npi=2%40dis%21USD%21%242.00%21%241.36%21%21%21%21%21%402103247416835704925805292e9535%2112000031229246419%21btf&_t=pvid%3A44c28dd4-8f47-4a3b-a6ee-d8c0e62e4883&afTraceInfo=1005004981080957__pc__pcBridgePPC__xxxxxx__1683570492&spm=a2g0o.ppclist.product.mainProduct&gatewayAdapt=glo2usa
+
 ## Walking desk
 Safety strap / easy way to turn off? Don't really need it...
 
