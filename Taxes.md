@@ -20,6 +20,7 @@ QCD Benefits
 ## 2023
   * Amex biz checking
   * $150 in swagbucks in early Feb from Axos bank
+  * 1099s from Streetbeat?, Public?, TD Ameritrade, 
 ## 2022
 Metro and max tax.
 _hey Dzung - in my W2, I see in box # 19 (local income tax) has a $ number and box# 20 (locality name) says 'METRO' (i'm in WA county, so only the SHS applies_
