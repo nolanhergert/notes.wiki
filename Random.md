@@ -3,6 +3,8 @@ Great conversation with Helen while at Dorkbot PDX meetup at Crowd Supply.
 
 Inventions have many different appropriate scales. CS rejects 90% of their project submissions! They focus on hardware, which requires a really different mindset than software! It's real atoms, etc.
 
+You sorta-cold emailed 15 people and none of them got back to you? That's normal! :)
+
 
 ## Microcontrollers
 Cheap new good one is apparently CH32V003?
