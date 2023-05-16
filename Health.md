@@ -70,11 +70,21 @@ https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog/2020/yun-ca
 
 
 ## Rosacea
+### Meeting with Dr.    May 2023
+
+It is just your body. Your skin is oily (not related to diet) so it plugs more. 100mg dose once a day is not antimicrobial, 
+
+Has nothing to do with diet or cleanliness. Maybe additionally irritated by pressure from sleeping on that side of face.
+
+Triple cream is good indefinitely. Take doxycycline every day until triple cream comes in, then start lowering it to maybe once every few days. 
+
+### Previous
+
 Previous prescription was doxycycline monohydrate and some of metro cream.
 
 Going with doxycycline again at a super low dose (20mg). It is way below antibiotic levels, but it breaks up lipase, supposedly. Although that's not really what I read.
 
-"The tetracyclines have the ability to down-regulate production of proinflammatory cytokines such as interleukin-1 and tumor necrosis factor alpha. They also inhibit proteolytic enzymes produced by inflammatory cells that degrade collagen, thereby decreasing inflammation that is seen during the inflammatory response in rosacea.26 Tetracyclines are most effective against PPR; however, relapse rates are high if they are used as monotherapy without a topical agent."
+"The tetracyclines have the ability to down-regulate production of proinflammatory cytokines such as interleukin-1 and tumor necrosis factor alpha. They also inhibit proteolytic enzymes produced by inflammatory cells that degrade collagen, thereby decreasing inflammation that is seen during the inflammatory response in rosacea. 26 Tetracyclines are most effective against PPR; however, relapse rates are high if they are used as monotherapy without a topical agent."
 
 
 ## Cancer
