@@ -15,12 +15,16 @@ QCD Benefits
 ## General Notes
   * Start with most niche deductions first, to ensure your tax software supports it. Cash App Taxes didn't support nearly any of the Oregon ASC deductions/credits/etc. https://www.oregon.gov/dor/forms/FormsPubs/schedule-or-asc_101-063_2021.pdf
   * Enter in final taxes into estimated tax spreadsheet for next year. Probably want to avoid anomalous year of 2021 OR giving.
-  * DEDUCT ESTIMATED TAX PAYMENT FEES.
 
+  * DEDUCT ESTIMATED TAX PAYMENT FEES.
 ## 2023
+Oregon and Federal car rebate thing.
+
+  * DEDUCT ESTIMATED TAX PAYMENT FEES.
   * Amex biz checking
   * $150 in swagbucks in early Feb from Axos bank
-  * 1099s from Streetbeat?, Public?, TD Ameritrade, 
+  * 1099s from Streetbeat?, Public?, TD Ameritrade, Fidelity Bloom Save. Roth IRA from Chase, ... unsure if I need to do anything.
+  
 ## 2022
 Metro and max tax.
 _hey Dzung - in my W2, I see in box # 19 (local income tax) has a $ number and box# 20 (locality name) says 'METRO' (i'm in WA county, so only the SHS applies_
