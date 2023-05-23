@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| Dermatology w/ Dr. Eric Hester | May 23 | $168.91 |
 | Oncology call appt | May 6 | $237.39 |
 | Doxycycline | May 4 | $27.51 |
 | CT Scan | Apr 12 | $598.65 |
