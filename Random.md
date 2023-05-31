@@ -1,3 +1,6 @@
+## Power Supply
+Uses modbus, which while there isn't an exact manual, maybe I can create one based on this: https://github.com/joeyda3rd/modbus-power-supply#further-reading
+
 ## Crowd Supply
 Great conversation with Helen while at Dorkbot PDX meetup at Crowd Supply.
 
