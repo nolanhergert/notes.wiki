@@ -1,4 +1,8 @@
-## Power Supply
+## Useful JLCPCB circuits
+### Switching boost low turn on power supply
+ME2188 and TPS61040DBVR
+
+## Power Supply Control using Modbus
 Uses modbus, which while there isn't an exact manual, maybe I can create one based on this: https://github.com/joeyda3rd/modbus-power-supply#further-reading or this: https://github.com/kanflo/opendps
 
 ## Crowd Supply
