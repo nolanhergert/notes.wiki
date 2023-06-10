@@ -1,6 +1,9 @@
 ## Useful JLCPCB circuits
 ### Switching boost low turn on power supply
 ME2188 and TPS61040DBVR
+ 
+### IMU
+QMI8658C? $1.50 vs. $.5. Not sure if I need to spring for expensive one. But it's a whole lot easier to add it now for an extra $5 than to add it later! Yep, convinced.
 
 ## Power Supply Control using Modbus
 Uses modbus, which while there isn't an exact manual, maybe I can create one based on this: https://github.com/joeyda3rd/modbus-power-supply#further-reading or this: https://github.com/kanflo/opendps
