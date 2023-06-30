@@ -5,7 +5,13 @@ ME2188 and TPS61040DBVR
 ### Accelerometer/IMU
 LSM6DSTR-C. $.70, plus Adafruit Arduino support. Awesome!
 
-## Power Supply Control using Modbus
+## $20 Buck Power Supply
+
+### Menu
+Hold down SW to get to this menu:
+![image](https://github.com/nolanhergert/notes/assets/377502/1c485f2f-a9e9-4825-b70c-6aa7f77bbb47)
+
+### Control using Modbus
 Uses modbus, which while there isn't an exact manual, maybe I can create one based on this: https://github.com/joeyda3rd/modbus-power-supply#further-reading or this: https://github.com/kanflo/opendps
 
 ## Crowd Supply
