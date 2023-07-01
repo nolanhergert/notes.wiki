@@ -41,6 +41,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
     * Data/navigation/language in China: https://www.noisebridge.net/wiki/HTTC_Internet_Tips
     * Bunnie Huang's guide
   * Need to bring verification tool if you want to buy components. (randomly test them)
+  * M0.2 gears and steppers? How cheap can you get the whole package for micro steppers?
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
 
