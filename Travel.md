@@ -31,7 +31,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Deer area? (Nara, 30 minute train ride from Kyoto, sweet!)
   * Bike rental near Kyoto Univ. 3500y / month! https://emusica-dmcy.com/en/
   * Long term share house! Nice! Entrepreneurs sorta. Sorta far from touristy stuff, but close to interesting people though and it sounds like they do group activities, nice! https://apartments.gaijinpot.com/en/rent/view/348304. Fespa Kyoto
-
+  * Nama/Royce chocolate
 
 ## Shenzhen and Guangzhou
   * Microspheres for diffusion
@@ -41,7 +41,9 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
     * Data/navigation/language in China: https://www.noisebridge.net/wiki/HTTC_Internet_Tips
     * Bunnie Huang's guide
   * Need to bring verification tool if you want to buy components. (randomly test them)
-  * M0.2 gears and steppers? How cheap can you get the whole package for micro steppers?
+  * M0.2 gears and steppers? How cheap can you get the whole package with micro steppers? Look into other gear types like worm? https://khkgears.net/new/gear_knowledge/introduction_to_gears/types_of_gears.html. Maybe just buy a bulk variety pack for a small diameter axle.
+    * While you're there, buy some axles too.
+  * It seems more practical over there. Inventing manufacturing machines as opposed to picking favorite color. Like SNL sketch
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
 
