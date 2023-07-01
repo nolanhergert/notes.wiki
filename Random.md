@@ -1,6 +1,8 @@
 ## Useful JLCPCB circuits
 ### Switching boost low turn on power supply
 ME2188 and TPS61040DBVR
+
+Buck boost: TPS63* series?
  
 ### Accelerometer/IMU
 LSM6DSTR-C. $.70, plus Adafruit Arduino support. Awesome!
