@@ -7,6 +7,8 @@ Buck boost: TPS63* series?
 ### Accelerometer/IMU
 LSM6DSTR-C. $.70, plus Adafruit Arduino support. Awesome!
 
+## The Right It / Pretotyping
+Great cheat sheet: https://www.albertosavoia.com/uploads/1/4/0/9/14099067/pretotyping_quick_reference_for_stanford_ms_e_277.pdf. Only one portion of the book, but a significant portion.
 ## $20 Buck Power Supply
 
 ### Menu
