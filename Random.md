@@ -1,3 +1,20 @@
+## Embedded Cameras
+Multiplexing cameras requires OV5640, as OV2640 doesn't break out FREX pin
+
+Connector is .5mm 24pin FPC. Can do connection on top or bottom of connector, cool! 
+TODO: Confirm that one connector is on top and another on backside of PCB, as camera modules look all the same direction
+  * Not happening on this board...as it requires flipping all the signal wires. On the real board, buy swapped camera modules and swap sides? not sure.
+  * Can 
+
+Power mostly copied from ESP32-CAM board.
+  * 2.8V: MD5128_C919702
+  * 1.2V: MD5112
+![image](https://github.com/nolanhergert/notes/assets/377502/48792e75-ce79-4121-a610-3a1fcca34b8d)
+
+## ESP32
+There's a fully integrated chip form! Only ESP32 (and not S3), but don't require external flash, PSRAM, crystal, etc. No USB though. $5. ESP32-PICO series, newest is V3-02
+
+
 ## Antenna design
 There are great videos now, Phil's Lab, etc.
 Notes from Ben Hencke and myself:
