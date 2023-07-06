@@ -12,7 +12,7 @@ Notes from Ben Hencke and myself:
 ## FPGA
 I got a fomu, cool! 
 
-https://github.com/B-Lang-org/bsc
+I remember watching a video on bluespec compiler. Is it really good? https://github.com/B-Lang-org/bsc
 
 ## Useful JLCPCB circuits
 ### Switching boost low turn on power supply
