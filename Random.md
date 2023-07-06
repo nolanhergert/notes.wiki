@@ -27,7 +27,9 @@ Notes from Ben Hencke and myself:
   * Another good seeming video: https://www.youtube.com/watch?v=HAaWwZ73ygM
 
 ## FPGA
-I got a fomu, cool! 
+I got a fomu from Tim Ansell, cool! He had some nice notes on using bit corruption to detect capacitive touch digitally:
+  * bit.ly/goog-analog
+  * Other talks: bit.ly/open-pipe-talk, bit.ly/goog-fpga-22q3
 
 I remember watching a video on bluespec compiler. Is it really good? https://github.com/B-Lang-org/bsc
 
