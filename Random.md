@@ -7,6 +7,12 @@ Notes from Ben Hencke and myself:
   * https://lcantennas.com/a-complete-guide-for-pcb-2-4g-antenna-design/
   * Interesting a monopole antenna is design to not radiate up/down. While that works best form factor wise for roller coaster project, might not be best in practice.
   * Tune antenna and CLC thing with VNA. There are good cheap $150 ones. MiniVNA I think (up to 5Ghz). But cheaper $50 2.4Ghz might be ok for ESP32. https://www.youtube.com/watch?v=6hdV0Ze3Fmg
+  * Another good seeming video: https://www.youtube.com/watch?v=HAaWwZ73ygM
+
+## FPGA
+I got a fomu, cool! 
+
+https://github.com/B-Lang-org/bsc
 
 ## Useful JLCPCB circuits
 ### Switching boost low turn on power supply
