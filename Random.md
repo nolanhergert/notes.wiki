@@ -1,3 +1,13 @@
+## Antenna design
+There are great videos now, Phil's Lab, etc.
+Notes from Ben Hencke and myself:
+  * 50 ohm trace out to where your antenna is
+  * How not to ruin your antenna: https://hackmd.io/oaFVCqXNSZO_LdZHaAnW_g?view
+  * Dropout's guide to antenna tuning: https://colinkarpfinger.com/blog/2010/the-dropouts-guide-to-antenna-design/
+  * https://lcantennas.com/a-complete-guide-for-pcb-2-4g-antenna-design/
+  * Interesting a monopole antenna is design to not radiate up/down. While that works best form factor wise for roller coaster project, might not be best in practice.
+  * Tune antenna and CLC thing with VNA. There are good cheap $150 ones. MiniVNA I think (up to 5Ghz). But cheaper $50 2.4Ghz might be ok for ESP32. https://www.youtube.com/watch?v=6hdV0Ze3Fmg
+
 ## Useful JLCPCB circuits
 ### Switching boost low turn on power supply
 ME2188 and TPS61040DBVR
