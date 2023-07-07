@@ -38,6 +38,8 @@ I remember watching a video on bluespec compiler. Is it really good? https://git
 ME2188 and TPS61040DBVR
 
 Buck boost: TPS63* series?
+
+Current limiting on above regulators: https://www.ti.com/lit/an/slva419d/slva419d.pdf (Different Methods to Drive LEDs Using TPS63xxx BuckBoost Converters)
  
 ### Accelerometer/IMU
 LSM6DSTR-C. $.70, plus Adafruit Arduino support. Awesome!
