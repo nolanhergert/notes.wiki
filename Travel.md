@@ -33,6 +33,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Bike rental near Kyoto Univ. 3500y / month! https://emusica-dmcy.com/en/
   * Long term share house! Nice! Entrepreneurs sorta. Sorta far from touristy stuff, but close to interesting people though and it sounds like they do group activities, nice! https://apartments.gaijinpot.com/en/rent/view/348304. Fespa Kyoto
   * Nama/Royce chocolate
+  * Baseball game?
 
 ## Shenzhen and Guangzhou
   * Microspheres for diffusion
