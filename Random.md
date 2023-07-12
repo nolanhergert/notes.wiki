@@ -40,6 +40,13 @@ ME2188 and TPS61040DBVR
 Buck boost: TPS63* series?
 
 Current limiting on above regulators: https://www.ti.com/lit/an/slva419d/slva419d.pdf (Different Methods to Drive LEDs Using TPS63xxx BuckBoost Converters)
+
+### Supercapacitor balancing
+Need a 2.5V reference and shunt resistors on high side of n-fet. Still working out I2R/I2T calculation.
+![image](https://github.com/nolanhergert/notes/assets/377502/50a34abc-4aa3-4878-a47a-2ecc79cd82d4)
+
+I think in the end it's way easier to just use lithium ion capacitors / lithium ion "battery" capacitor if you can sacrifice the slight hit to current, especially now that they are very cost-competitive with supercaps.
+
  
 ### Accelerometer/IMU
 LSM6DSTR-C. $.70, plus Adafruit Arduino support. Awesome!
