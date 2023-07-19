@@ -21,6 +21,14 @@ https://inteon.co/, Justin Gottschlich and Machine Programming and Intel. Three 
 Where do *you* (my boss) see me? What are the areas that I lack, I need opportunities to grow in these areas.
   * Don't reveal what you think you are performing at.
   * Ask manager for his opinion of where I am performing at.
+  * What do you want me to do? What does it take? This <new> role will give the opportunity to take things far.
+
+### Principal Engineer
+Pillars of PE process
+1. Talks and expert
+2. Making a critical change that improves Intel's bottom line. Strategic value
+3. Mentoring others
+4. Recommendations
 
 ## Startups
 Be careful that you are not diluted out of your shares at the next funding rounds. 
