@@ -1,5 +1,5 @@
 ## Embedded Cameras
-Multiplexing cameras requires OV5640, as OV2640 doesn't break out FREX pin
+Multiplexing cameras requires OV5640, as OV2640 doesn't break out FREX pin. However if you're able to mount iPatch to eyes than you only need outward facing camera (hopefully) and can do cheapter OV7670 (less resolution, less features, etc)
 
 Connector is .5mm 24pin FPC. Can do connection on top or bottom of connector, cool! 
 TODO: Confirm that one connector is on top and another on backside of PCB, as camera modules look all the same direction
