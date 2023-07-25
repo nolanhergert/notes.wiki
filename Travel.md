@@ -45,7 +45,8 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Need to bring verification tool if you want to buy components. (randomly test them)
   * M0.2 gears and steppers? How cheap can you get the whole package with micro steppers? Look into other gear types like worm? https://khkgears.net/new/gear_knowledge/introduction_to_gears/types_of_gears.html. Maybe just buy a bulk variety pack for a small diameter axle.
     * While you're there, buy some axles too.
-  * It seems more practical over there. Inventing manufacturing machines as opposed to picking favorite color. Like SNL sketch
+  * It seems more practical over there. Inventing manufacturing machines as opposed to picking favorite color. Like SNL "iPhone" sketch
+  * What are factory's incentives? Probably get exclusive manufacturing rights. What about others ripping *them* off and selling for less?
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
 
