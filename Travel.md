@@ -49,6 +49,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * What are factory's incentives? Probably get exclusive manufacturing rights. What about others ripping *them* off and selling for less?
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
+  * How do factories ship? Can they do ePacket?
 
 
 ## LA Trip
