@@ -36,6 +36,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Baseball game?
 
 ## Shenzhen and Guangzhou
+  * Might want to spend two weeks so you can quickly iterate on ideas.
   * Microspheres for diffusion
   * Electronics market
   * Manufacturing line somewhere?
@@ -51,6 +52,9 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
   * How do factories ship? Can they do ePacket?
 
+## India
+  * Visit Jayaraj?
+  * Visit Agrawals
 
 ## LA Trip
 ### Itinerary
