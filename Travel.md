@@ -26,7 +26,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * One-way tickets are the same price and easier to book rather than multi-city. Also allows flexible dates easier
   * Book with USBank Connect card? 4X travel points
 ### Japan
-
+  * Get cash from post offices (no fee)
   * Do I want to go to Fuji? It's on the way if I take shinkansen from airport? Maybe go while season is still going! Also go to Fuji instead of Fuji-Yoshida for a different perspective? I don't need to do roller coasters I think...
     * Buses open until sept 10 (Sunday). Leave Fujinomiya Station at 8:15AM (next one is 12:55PM, not enough time), and last bus down from Fuji Subaru station is 6:40PM. Leave every hour. Bus schedule https://www.japan-guide.com/bus/fuji_season.html
   * Deer area? (Nara, 30 minute train ride from Kyoto, sweet!)
@@ -34,6 +34,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Long term share house! Nice! Entrepreneurs sorta. Sorta far from touristy stuff, but close to interesting people though and it sounds like they do group activities, nice! https://apartments.gaijinpot.com/en/rent/view/348304. Fespa Kyoto
   * Nama/Royce chocolate
   * Baseball game?
+
 
 ## Shenzhen and Guangzhou
   * Might want to spend two weeks so you can quickly iterate on ideas.
