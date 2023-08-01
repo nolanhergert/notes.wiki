@@ -47,6 +47,8 @@ Need a 2.5V reference and shunt resistors on high side of n-fet. Still working o
 
 I think in the end it's way easier to just use lithium ion capacitors / lithium ion "battery" capacitor if you can sacrifice the slight hit to current, especially now that they are very cost-competitive with supercaps.
 
+### Buck boost
+TPS63020, 3A!
  
 ### Accelerometer/IMU
 LSM6DSTR-C. $.70, plus Adafruit Arduino support. Awesome!
