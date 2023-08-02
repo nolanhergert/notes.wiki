@@ -310,8 +310,7 @@ Might need to change Wu to Wi. Different one year to the next.
 ### Windows 11
 ElevenClock works good.
 
-`%a %#m/%#d
-WW%W.%w
+`WW%W.%w %#m/%#d
 %#I:%M %p`
 
 ## 2022 First FRC Season
