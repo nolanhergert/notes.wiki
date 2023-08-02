@@ -55,7 +55,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
 
 ## India
   * Visit Jayaraj?
-  * Visit Agrawals
+  * Visit Agrawals. The next door neighbors, the Han family, says hi!
 
 ## LA Trip
 ### Itinerary
