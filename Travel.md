@@ -57,6 +57,9 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
   * How do factories ship? Can they do ePacket?
+  * What are some things that you aren't allowed to film? The secret sauce I guess? I don't even know what that would be...
+  * Are you subsidized at all? How do you break even on pricing?!
+  * What would you say you are proud of? 
 
 ## India
   * Visit Jayaraj?
