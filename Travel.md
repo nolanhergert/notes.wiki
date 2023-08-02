@@ -25,6 +25,11 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
 ## Japan/China?/India Trip Fall 2023
   * One-way tickets are the same price and easier to book rather than multi-city. Also allows flexible dates easier
   * Book with USBank Connect card? 4X travel points
+
+### Checklist
+  * Register for trade show in Shenzhen
+  * Solder grabber things for oscilloscope probe
+  * Bring along electronics tools, including soldering iron and hot air gun, programmer, extra bits and bobs, small section of track
 ### Japan
   * Get cash from post offices (no fee)
   * Do I want to go to Fuji? It's on the way if I take shinkansen from airport? Maybe go while season is still going! Also go to Fuji instead of Fuji-Yoshida for a different perspective? I don't need to do roller coasters I think...
