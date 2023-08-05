@@ -1,3 +1,8 @@
+## Fast printing
+Bigger nozzle width, CHT knockoff hotend, longer volcano hotend with M6 nuts for extra thermal mass, larger layer height, insulation around it (silicone sock?) to protect from cooling fan, etc. Look at sorta recent CNC kitchen videos.
+
+However, not really limited for my designs right now. We'll see about the future though.
+
 ## Makerbot with Prusaslicer
 Need to set up a profile. https://www.youtube.com/watch?v=Wz2Soog4HkQ
 
