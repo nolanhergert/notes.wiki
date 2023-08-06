@@ -1,3 +1,9 @@
+## Packing and Shipping
+Got a package from cnlohr, gives confidence in package.
+  * Tape over seal. Annoying to open priority mail box though
+  * Fragile connections are taped to cardboard backing plate
+  * Static resistant packing material
+
 ## Embedded Cameras
 Multiplexing cameras requires OV5640, as OV2640 doesn't break out FREX pin. However if you're able to mount iPatch to eyes than you only need outward facing camera (hopefully) and can do cheapter OV7670 (less resolution, less features, etc)
 
