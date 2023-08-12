@@ -27,7 +27,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Book with USBank Connect card? 4X travel points
 
 ### Checklist
-  * Register for trade show in Shenzhen
+  * Register for trade show in Shenzhen. https://www.globalsources.com/trade-fair/hongkongshow
   * Solder grabber things for oscilloscope probe
   * Bring along electronics tools, including soldering iron and hot air gun, programmer, extra bits and bobs, small section of track
 ### Japan
