@@ -123,6 +123,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Old list: https://nolanhergert.github.io/notes_old/home/travel.html
   * Headwaters of the Metolius (next to Black Butte on way to bend)
   * The Enchantments? (outside of Seattle) https://www.earthtrekkers.com/how-to-hike-the-enchantments-in-one-day/
+  * Wallowa mountains
   * Oregon Coast: God's Thumb (muddy but nice view)
   * Container ship?
   * Somewhere really cold?
