@@ -1,3 +1,8 @@
+## Designing Parts
+Just had a part with 1.3mm thick walls break on me when I stepped on it. I *could* make it thicker still, but it probably still won't hold up to the step test. Maybe it's better to just make thin parts that are cheap and will break if put in rare situation (and save the parent's foot too!)?
+
+Only problem is it doesn't *look* that strong. But I think that's ok. Uses a lot less material too.
+
 ## Fast printing
 Bigger nozzle width, CHT knockoff hotend, longer volcano hotend with M6 nuts for extra thermal mass, larger layer height, insulation around it (silicone sock?) to protect from cooling fan, etc. Look at sorta recent CNC kitchen videos.
 
