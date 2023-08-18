@@ -201,3 +201,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Bag for dirty laundry?
   * Low cost competitor to Google Fi? Airalo is convenient, $10 cheaper per month with way too much data, but requires e-sim which I don't have right now. Local sim is about the same for Japan. Extra $30 is worth a new $150-200 phone? Probably not.
   * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
+  * AAA batteries for Bose headset, or just buy more as you go
