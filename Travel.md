@@ -134,8 +134,9 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Update STEP, NOW: https://travelregistration.state.gov/STEP/Index.aspx
   * International Driver's Permit (if necessary), passport, driver's license (REAL ID necessary by May 2023) in safe place, plus picture backups of all of them. Is that it?
   * Put key lock on phone, encryption not really necessary. Can get 3G GSM on Nexus 5 North American version. See what cheap phones there are in Poland, but it'd be good insurance to have a data / phone plan for emergency uber ride.
+  * Grab/Uber preinstalled with CC information just in case
   * Put lastpass on phone?
-  * Laptop plus charger
+  * Laptop plus charger plus <bluetooth> mouse
   * Still not sure though. Seems annoying to take care of and make sure it's safe.
   * Accordingly, set up other computer with website.
   * Set up lastpass, make sure all needed logins work with OTP and remember chromebook. Maybe give M&D phone sim? Interesting.
