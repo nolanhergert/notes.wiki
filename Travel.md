@@ -149,7 +149,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
     * Sorta load up travel Charles Schwab debit card, as they refund foreign bank's atm fees and have no foreign transaction fees.
     * Sorta load capital one debit card as it uses the alternative mastercard network. But doesn't refund bank atm fees. https://www.creditkarma.com/credit-cards/i/no-fee-debit-cards-for-international-travel
     * Can transfer in more money once you find a setup that works
-  * Use Wells Fargo Autograph card, 3% on everything travel and covers rental car, no foreign transaction fee. Use sofi card as backup?
+  * Use Wells Fargo Autograph card, 3% on everything travel and covers rental car, no foreign transaction fee. Use sofi card as backup, 2% on everything else?
   * Vaccine card, passport, minimal credit cards, Oregon ID, photos of everything. Emergency 4-5 days of money in case you need to transfer money from U.S. and the debit card doesn't work. 1% transaction fee. Store in middle of backpack. Ask at hostel to borrow a lock or keep in safe.
   * Lock for hostel or ask if you can borrow one. 
   * String / floss with hole in shorts or something similar? https://travel.stackexchange.com/questions/88235/are-there-types-of-fasteners-that-are-more-pick-pocket-resistant
