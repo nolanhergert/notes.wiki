@@ -204,3 +204,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
   * AAA batteries for Bose headset, or just buy more as you go
   * USB C to headset adapter + backup?
+  * USB SD card adapter
