@@ -56,6 +56,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * It seems more practical over there. Inventing manufacturing machines as opposed to picking favorite color. Like SNL "iPhone" sketch
   * What are factory's incentives? Probably get exclusive manufacturing rights. What about others ripping *them* off and selling for less?
   * Someone told me once that the folks he talked with <in Shenzhen> were really good at making something as cheaply as possible while still being good enough. Optimizing the design. Is that a more universal trait of folks in Shenzhen? Designers? I mean...I do it too!
+  * Macro lens for smartphone? Test them
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
   * How do factories ship? Can they do ePacket?
