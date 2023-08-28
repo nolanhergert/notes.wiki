@@ -57,6 +57,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * What are factory's incentives? Probably get exclusive manufacturing rights. What about others ripping *them* off and selling for less?
   * Someone told me once that the folks he talked with <in Shenzhen> were really good at making something as cheaply as possible while still being good enough. Optimizing the design. Is that a more universal trait of folks in Shenzhen? Designers? I mean...I do it too!
   * Macro lens for smartphone? Test them
+  * 360 smartphone kickstand and finger grip? <$1 on temu. 
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
   * How do factories ship? Can they do ePacket?
@@ -206,3 +207,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * AAA batteries for Bose headset, or just buy more as you go
   * USB C to headset adapter + backup?
   * USB SD card adapter
+  * Make sure athletic and gaff tape are full. Some small zip ties, just in case?
