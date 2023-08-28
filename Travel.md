@@ -64,6 +64,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * What are some things that you aren't allowed to film? The secret sauce I guess? I don't even know what that would be...
   * Are you subsidized at all? How do you break even on pricing?!
   * What would you say you are proud of?
+  * Check aliexpress cart. Volcano nozzle + CHT copper insert?
 
 ## India
   * Visit Jayaraj?
