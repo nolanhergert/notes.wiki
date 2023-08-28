@@ -67,6 +67,8 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Check aliexpress cart. Volcano nozzle + CHT copper insert?
   * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification? Aren't they worried about others ripping them off? Race to the bottom, etc.
     * Here is one: https://www.alibaba.com/product-detail/New-Arrival-7-Different-Adjustable-Shades_1600449370972.html
+  * How much effort will get put into redoing all the tooling and test bed and validation, etc? Clearly the quality is good enough for most Amazon random products for decent reviews. Do any manufacturers riff on a design?
+
 
 ## India
   * Visit Jayaraj?
