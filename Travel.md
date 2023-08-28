@@ -65,7 +65,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Are you subsidized at all? How do you break even on pricing?!
   * What would you say you are proud of?
   * Check aliexpress cart. Volcano nozzle + CHT copper insert?
-  * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification?
+  * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification? Aren't they worried about others ripping them off? Race to the bottom, etc.
     * Here is one: https://www.alibaba.com/product-detail/New-Arrival-7-Different-Adjustable-Shades_1600449370972.html
 
 ## India
