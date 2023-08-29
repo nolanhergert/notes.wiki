@@ -143,9 +143,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Grab/Uber preinstalled with CC information just in case
   * Put lastpass on phone?
   * Laptop plus charger plus <bluetooth> mouse
-  * Still not sure though. Seems annoying to take care of and make sure it's safe.
-  * Accordingly, set up other computer with website.
-  * Set up lastpass, make sure all needed logins work with OTP and remember chromebook. Maybe give M&D phone sim? Interesting.
+  * Make sure messages.google.com continues to work on phone staying at home plugged in while the screen is off for a good period of time
   * Set up beneficiaries for … who?
   * Make physical copies of passport and important papers (visas), and have a picture for good measure. Save on phone/Dropbox.
   * Earbuds w/ microphone for calls. Make sure that it sounds good, especially compared to laptop microphone. Bring a backup.
