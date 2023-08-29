@@ -168,7 +168,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Robust pair of decathlon sandals (my personal preference). 5. NH100, Arpenaz 50.
   * Sunscreen
   * 3 pairs of (polyester/etc?) underwear, 2 pairs of socks
-  * Utensils: Metal (airport security w/ carryon), Spork (too annoying for me to use), Chipotle plasticware! Free, good looking, and robust.
+  * Utensils: Chipotle plasticware! Free, good looking, and robust. Not: Metal (airport security), Spork (too annoying for me to use), 
   * Remove lighter from camping bag. Sweet, TSA is ok with them.
   * Target sealable plastic container with spork/knife, just in case nothing is at dorms. But, you can just buy/borrow it when you're there too.
   * Otherwise shopping bags for carrying food is just fine. No fine cuisine here…
