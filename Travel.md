@@ -58,16 +58,17 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Someone told me once that the folks he talked with <in Shenzhen> were really good at making something as cheaply as possible while still being good enough. Optimizing the design. Is that a more universal trait of folks in Shenzhen? Designers? I mean...I do it too!
   * Macro lens for smartphone? Test them
   * 360 smartphone kickstand and finger grip? Grip pad? <$1 on temu or cheap at Daiso. 
+  * Check aliexpress cart. Volcano nozzle + CHT copper insert?
+  * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification? Aren't they worried about others ripping them off? Race to the bottom, etc.
+    * Here is one: https://www.alibaba.com/product-detail/New-Arrival-7-Different-Adjustable-Shades_1600449370972.html
+  * How much effort will get put into redoing all the tooling and test bed and validation, etc? Clearly the quality is good enough for most Amazon random products for decent reviews. Do any manufacturers riff on a design?
+  * How much does it *really* cost Ronbo or others to do a sample? $200 likely not...
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
   * How do factories ship? Can they do ePacket?
   * What are some things that you aren't allowed to film? The secret sauce I guess? I don't even know what that would be...
   * Are you subsidized at all? How do you break even on pricing?!
   * What would you say you are proud of?
-  * Check aliexpress cart. Volcano nozzle + CHT copper insert?
-  * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification? Aren't they worried about others ripping them off? Race to the bottom, etc.
-    * Here is one: https://www.alibaba.com/product-detail/New-Arrival-7-Different-Adjustable-Shades_1600449370972.html
-  * How much effort will get put into redoing all the tooling and test bed and validation, etc? Clearly the quality is good enough for most Amazon random products for decent reviews. Do any manufacturers riff on a design?
 
 
 ## India
