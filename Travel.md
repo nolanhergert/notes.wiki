@@ -213,3 +213,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * USB C to headset adapter + backup?
   * USB SD card adapter
   * Make sure athletic and gaff tape are full. Some small zip ties, just in case?
+  * Glass pyrex bowl and plastic utensils
