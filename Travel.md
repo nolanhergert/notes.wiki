@@ -205,7 +205,9 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
   * Towel, check if hostel / hotel provides one
   * Bag for dirty laundry?
-  * Low cost competitor to Google Fi? Airalo is convenient, $10 cheaper per month with way too much data, but requires e-sim which I don't have right now. Local sim is about the same for Japan. Extra $30 is worth a new $150-200 phone? Probably not.
+  * Low cost competitor to Google Fi?
+    * Airalo is $9 for 30 days of 3GB. Good deal for short <3 month trips
+    * Surfroam is $25 for one year of access for ~1.25GB and $.02 per MB. So good for very intermittent.
   * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
   * AAA batteries for Bose headset, or just buy more as you go
   * USB C to headset adapter + backup?
