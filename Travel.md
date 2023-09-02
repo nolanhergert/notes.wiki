@@ -182,14 +182,10 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Insulating gloves.
   * More toilet paper than normal in case bidet isn't available.
   * Remove pocketknife from orange bag. Keep lighter though.
-  * Pick Moto G6 phone instead of E5? Didn't work at beach.
   * On normal phone:
     * Forward SMS messages
     * Cancel Parental Control on router for that device
     * Turn off alarms
-  * On travel phone:
-    * Make sure it's using knowbot0, or set a password
-    * Forward important emails from nolan.hergert to knowbot0
   * Appropriate winter/summer clothes if necessary, ideally worn on plane.
   * Carry-on weight and quantity is underneath flight limit. 1 bag, 8kg/18lb is worst case I think.
   * Contacts / glasses
