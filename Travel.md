@@ -199,6 +199,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Check hiking checklist (hiking bag mostly)
   * Priority Pass, travel card (Clipper card for SF)
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
+  * Q-tips, ibuprofen, iron tablets
   * Quick dry towel? check if hostel / hotel provides one
   * Elastic wash line for drying?
   * Bag for dirty laundry?
