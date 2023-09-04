@@ -62,7 +62,7 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
   * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification? Aren't they worried about others ripping them off? Race to the bottom, etc.
     * Here is one: https://www.alibaba.com/product-detail/New-Arrival-7-Different-Adjustable-Shades_1600449370972.html
   * How much effort will get put into redoing all the tooling and test bed and validation, etc? Clearly the quality is good enough for most Amazon random products for decent reviews. Do any manufacturers riff on a design?
-  * How much does it *really* cost Ronbo or others to do a sample? $200 likely not...
+  * How much does it *really* cost Ronbo or others to do a sample? $200 likely not...Is it amortized? Don't they want committed 3000 order first? Do they do the setup in a test lab so it's cheaper?
   * How does AliExpress work on the manufacturer side? They are all distributors, right? Do they take care of ePacket shipping easier? How are they combined in LAX?! 
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
