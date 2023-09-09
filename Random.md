@@ -1,3 +1,8 @@
+## Sunscreen
+“The best thing to do is avoid getting sunburned in the first place,” says Dr. Tsai. “Use sun-protective clothing; apply a thick layer of broad-spectrum sunscreen with at least SPF 30 every two hours; and stay in the shade.”
+
+Got pretty lobster-y from hiking Mt. Fuji this time around. I need to balance staying cool though too. Maybe a white breathable tunic or something.
+
 ## Packing and Shipping
 Got a package from cnlohr, gives confidence in package.
   * Tape over seal. Annoying to open priority mail box though
