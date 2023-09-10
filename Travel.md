@@ -42,6 +42,9 @@ Several people I've talked to say they were most impressed with Utah's outdoor s
 
 
 ## Shenzhen and Guangzhou
+### Hong Kong
+Contact the IP lawyer Albert in Whatsapp (check email) if needed
+
   * https://www.globalsources.com/trade-fair/hongkongshow
   * Might want to spend two weeks so you can quickly iterate on ideas.
   * Microspheres for diffusion
