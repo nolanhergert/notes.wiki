@@ -67,7 +67,8 @@ Contact the IP lawyer Albert in Whatsapp (check email) if needed
     * Here is one: https://www.alibaba.com/product-detail/New-Arrival-7-Different-Adjustable-Shades_1600449370972.html
   * How much effort will get put into redoing all the tooling and test bed and validation, etc? Clearly the quality is good enough for most Amazon random products for decent reviews. Do any manufacturers riff on a design?
   * How much does it *really* cost Ronbo or others to do a sample? $200 likely not...Is it amortized? Don't they want committed 3000 order first? Do they do the setup in a test lab so it's cheaper?
-  * How does AliExpress work on the manufacturer side? They are all distributors, right? Do they take care of ePacket shipping easier? How are they combined in LAX?! 
+  * How does AliExpress work on the manufacturer side? They are all distributors, right? Do they take care of ePacket shipping easier? How are they combined in LAX?!
+  * Lightweight hat, long sleeve shirt for India? Why do they wear pants in india? Not wanting to buy sunscreen?
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
   * How do factories ship? Can they do ePacket?
