@@ -3,7 +3,7 @@ Doing justice to the bad designs I've seen over the years. Time to throw them aw
 ### Velcro
 ![](uploads/bad_design/velcro.jpg)
 
-While probably not a Velcro design, the hooks on the right are way too wide, causing the loops on the left to not catch very well, if at all.
+While probably not a Velcro design, the hooks on the right are way too wide, causing the loops on the left to not catch very well, and eventually not at all!
 
 ### Spatula
 ![](uploads/bad_design/spatula.jpg)
