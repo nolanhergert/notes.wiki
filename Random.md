@@ -1,3 +1,16 @@
+## Discussions with Hiro
+Native japanese person living in Kyoto
+
+Back when there were only 10-12 TV channels in Japan, they were all public. However, the system by which to collect funding was done based on whether you had a physical antenna installed and presumably were using the TV. NHK broadcasting would outsource fee collection to various regional companies that would have people that would go around and see if that house had an antenna and would collect either a monthly or yearly or lifetime fee (not sure which) to use the publicly accessible channels. Why not just use a flat tax for every household? Probably because corruption of the contracts between companies <-> government kept things going that way. And they probably wanted to be fair to people and based on usage.
+
+Why were people so pro-Japan in WWII era? Japanese people were much more chill in Edo era, and they probably succumbed to the propaganda that they might get colonized.
+
+Corners in neighborhood streets aren't *that* safe, but my point is that it slows down cars. Sadly enough, the number of kids that die due to ball going out into the street is a good deal lower than the number of kids / adults that die from suicide.
+
+Why high suicide rates? The dual societal mandate of measuring up to both Confucianism and Western standards and not meeting them was/is seen as unacceptable. 
+
+Same for sexual stuff, where there in the Edo time period Japanese people were fine being naked, bathing in the streets, etc. When the "black ship" came in, they had the benefit of seeing India and China "colonized" / getting taken over for a number of reasons ("they're savages", we want their resources, etc), so the Japanese people united together away from feudal lord system to both defend themselves and appeal to Western sensitivities (think full covering for women timeframe) so as not to be seen as savages. However a lot of those things (just simple touch included) were still needed societally, so they got pushed to the background. Massage parlours, simple "imitated nurse" room things, as well as lots of pornography made and enjoyed in private.
+
 ## Sunscreen
 “The best thing to do is avoid getting sunburned in the first place,” says Dr. Tsai. “Use sun-protective clothing; apply a thick layer of broad-spectrum sunscreen with at least SPF 30 every two hours; and stay in the shade.”
 
