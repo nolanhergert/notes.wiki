@@ -1,4 +1,10 @@
-## Fespa Kyoto night view
+## Fespa Kyoto view
+### Daytime
+Kids passing by in the morning, with hourly chime
+### Sunset
+6pm chime and trains passing
+
+### Nighttime
 https://www.dropbox.com/scl/fi/c6qcsecwyvoa2672ro8bu/tennyson_waneella_sunset_japan.mp4?rlkey=l6ghd8eoztyo72da3sgo1n2ti&dl=0
 
 Pretty nice view. Occasionally a cloud will light up with lightning too, like a shooting star.
