@@ -9,6 +9,10 @@ https://www.dropbox.com/scl/fi/c6qcsecwyvoa2672ro8bu/tennyson_waneella_sunset_ja
 
 Pretty nice view. Occasionally a cloud will light up with lightning too, like a shooting star.
 
+
+### Another city view
+https://twitter.com/waneella_/status/1580208796869464065/photo/2
+
 ## Discussions with Hiro
 Native japanese person living in Kyoto
 
