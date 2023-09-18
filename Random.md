@@ -11,7 +11,7 @@ Pretty nice view. Occasionally a cloud will light up with lightning too, like a 
 
 
 ### Another city view
-https://twitter.com/waneella_/status/1580208796869464065/photo/2
+https://twitter.com/waneella_/status/1580208796869464065/photo/2, or https://www.dropbox.com/scl/fi/gpoky92nh7wmj3rpt7os2/waneella_-1580208796869464065-GIF-1.mp4?rlkey=o8llk4qdyqealm6j5kzqt4t0v&dl=0
 
 ## Discussions with Hiro
 Native japanese person living in Kyoto
