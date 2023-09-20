@@ -13,7 +13,9 @@ Pretty nice view. Occasionally a cloud will light up with lightning too, like a 
 ### Another city view
 https://twitter.com/waneella_/status/1580208796869464065/photo/2, or https://www.dropbox.com/scl/fi/gpoky92nh7wmj3rpt7os2/waneella_-1580208796869464065-GIF-1.mp4?rlkey=o8llk4qdyqealm6j5kzqt4t0v&dl=0
 
-## Discussions with Hiro
+## Japan Trip
+The 45-year-old electronics store shopkeeper on the outskirts of Kyoto suburbs still knew the English word for closed crazy
+### Discussions with Hiro
 Native japanese person living in Kyoto
 
 He made a very interesting observation as to a common narrative in Hollywood, even still today. White American person goes to faraway place, suspects everyone as bad but finds the true bad guys and kills them. Then sort of assimilates into the culture but ultimately becomes much better than the culture. And that's all you need to know about that culture. America wins. I could see that for James Bond, The Last Samurai, Batman, Bourne to some extent, other superhero movies. But thankfully that leaves space for latent demand for other narratives to do really well, such as Jackie Chan, Everything Everywhere All At Once, Crouching Tiger Hidden Dragon, and South Park Guys (Team America World Police)
