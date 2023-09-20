@@ -61,6 +61,7 @@ Contact the IP lawyer Albert in Whatsapp (check email) if needed
   * Someone told me once that the folks he talked with <in Shenzhen> were really good at making something as cheaply as possible while still being good enough. Optimizing the design. Is that a more universal trait of folks in Shenzhen? Designers? I mean...I do it too!
   * Try out some switches? Especially SKPMAME010
   * Macro lens for smartphone? Test them
+  * Grip pad, but rougher. Might be better than sandpaper for project, but probably not
   * 360 smartphone kickstand and finger grip? Grip pad? <$1 on temu or cheap at Daiso. 
   * Check aliexpress cart. Volcano nozzle + CHT copper insert?
   * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification? Aren't they worried about others ripping them off? Race to the bottom, etc.
