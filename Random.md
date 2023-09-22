@@ -1,3 +1,11 @@
+## Opinion-based questions on stack exchange
+I have gotten my questions closed for various reasons. This one https://electronics.stackexchange.com/questions/682410/why-would-old-chime-generators-go-out-of-tune was closed for being opinion-based. I mean, sure it's speculation, but there are very technical reasons why it would be the case! https://electronics.meta.stackexchange.com/questions/7066/why-is-this-opinion-based
+
+Additionally, wanting me to make a more specific question (in order to meet the ideal of only having one answer) is begging the question. If I knew the exact question to ask, I would have my answer already! 
+
+Anyways, this answer in the EE meta forum on how "subjective questions are good" gets at the heart of things. It's funny that the other answer is almost the opposite. https://electronics.meta.stackexchange.com/a/5949/71181
+
+I'm not going to bother trying and contesting it, I have better things to do.
 ## Fespa Kyoto view
 ### Daytime
 Kids passing by in the morning, with hourly chime
