@@ -26,6 +26,7 @@ The 45-year-old electronics store shopkeeper on the outskirts of Kyoto suburbs s
 
 A father a little older than me whose days starts at 8am and he ends work around 7:30pm. Works out several times a week, and listens to *english* training recordings on his bike ride home. And I can't find brain/time to learn a little bit of Japanese?
   * Now "manning up" isn't a *great* reason to do something, but maybe that is what will work for me... at some point.
+  * And they are learning and remembering my name, despite me being here only a month >.<
 ### Discussions with Hiro
 Native japanese person living in Kyoto
 
