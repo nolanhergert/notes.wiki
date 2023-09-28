@@ -35,6 +35,8 @@ I was explaining my surprise at the diversity of house/building designs, manhole
   * In so many areas (traditional kimono design, salaryman outfit today) things are so rigid and defined. You must fit in! However, many people would have custom essentially outside pocket designs (they were each handmade), or inside the kimono (the back of it). There's creativity that wants to get out! That helps also explain why there are *so many* clocks, calculators, manga characters, etc. People are *seeking out* stores that have more variety, more options for each person, and they are willing to pay for it. 
   * I found my answer! 
 
+`It actually began in the 1980s, when a Japanese bureaucrat figured that if manhole covers were more captivating, perhaps taxpayers would be more likely to support costly sewer projects.`
+
 `These customized covers cost up to ,000 versus about 00 for the boring version. But it seems like money well spent. After all, it's cleaned up the image of the sewer.`
 
 `"Japanese manholes reflect the Japanese mentality," said Yamada. "Even if it costs more, we want to make something beautiful."`
