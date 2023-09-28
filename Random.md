@@ -40,6 +40,9 @@ I was explaining my surprise at the diversity of house/building designs, manhole
 `"Japanese manholes reflect the Japanese mentality," said Yamada. "Even if it costs more, we want to make something beautiful."`
   * From nice video and article by CBS News: https://www.cbsnews.com/news/street-art-japanese-manhole-covers/
 
+Great images of a variety of manhole covers:
+https://youarts.quora.com/Discover-Japan-Manhole-Covers
+
 He made a very interesting observation as to a common narrative in Hollywood, even still today. White American person goes to faraway place, suspects everyone as bad but finds the true bad guys and kills them. Then sort of assimilates into the culture but ultimately becomes much better than the culture. And that's all you need to know about that culture. America wins. I could see that for James Bond, The Last Samurai, Batman, Bourne to some extent, other superhero movies. But thankfully that leaves space for latent demand for other narratives to do really well, such as Jackie Chan, Everything Everywhere All At Once, Crouching Tiger Hidden Dragon, and South Park Guys (Team America World Police)
 
 Back when there were only 10-12 TV channels in Japan, they were all public. However, the system by which to collect funding was done based on whether you had a physical antenna installed and presumably were using the TV. NHK broadcasting would outsource fee collection to various regional companies that would have people that would go around and see if that house had an antenna and would collect either a monthly or yearly or lifetime fee (not sure which) to use the publicly accessible channels. Why not just use a flat tax for every household? Probably because corruption of the contracts between companies <-> government kept things going that way. And they probably wanted to be fair to people and based on usage.
