@@ -30,6 +30,16 @@ A father a little older than me whose days starts at 8am and he ends work around
 ### Discussions with Hiro
 Native japanese person living in Kyoto
 
+I was explaining my surprise at the diversity of house/building designs, manhole covers, etc, in one town in suburban Japan. And as is often the case, it allowed me to ask the question of myself, why are American buildings and products so typically boring? They are still charged money to design the sorta custom house, the make the molds, etc, but **but the Japanese person will pay it** whereas the typical American won't. Why?
+  * More middle-class people in Japan, a bit more frugal than the U.S., so they can afford to
+  * In so many areas (traditional kimono design, salaryman outfit today) things are so rigid and defined. You must fit in! However, many people would have custom essentially outside pocket designs (they were each handmade), or inside the kimono (the back of it). There's creativity that wants to get out! That helps also explain why there are *so many* clocks, calculators, manga characters, etc. People are *seeking out* stores that have more variety, more options for each person, and they are willing to pay for it. 
+  * I found my answer! 
+
+`These customized covers cost up to ,000 versus about 00 for the boring version. But it seems like money well spent. After all, it's cleaned up the image of the sewer.`
+
+`"Japanese manholes reflect the Japanese mentality," said Yamada. "Even if it costs more, we want to make something beautiful."`
+  * From nice video and article by CBS News: https://www.cbsnews.com/news/street-art-japanese-manhole-covers/
+
 He made a very interesting observation as to a common narrative in Hollywood, even still today. White American person goes to faraway place, suspects everyone as bad but finds the true bad guys and kills them. Then sort of assimilates into the culture but ultimately becomes much better than the culture. And that's all you need to know about that culture. America wins. I could see that for James Bond, The Last Samurai, Batman, Bourne to some extent, other superhero movies. But thankfully that leaves space for latent demand for other narratives to do really well, such as Jackie Chan, Everything Everywhere All At Once, Crouching Tiger Hidden Dragon, and South Park Guys (Team America World Police)
 
 Back when there were only 10-12 TV channels in Japan, they were all public. However, the system by which to collect funding was done based on whether you had a physical antenna installed and presumably were using the TV. NHK broadcasting would outsource fee collection to various regional companies that would have people that would go around and see if that house had an antenna and would collect either a monthly or yearly or lifetime fee (not sure which) to use the publicly accessible channels. Why not just use a flat tax for every household? Probably because corruption of the contracts between companies <-> government kept things going that way. And they probably wanted to be fair to people and based on usage.
