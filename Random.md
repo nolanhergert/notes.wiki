@@ -37,7 +37,7 @@ I was explaining my surprise at the diversity of house/building designs, manhole
 
 `It actually began in the 1980s, when a Japanese bureaucrat figured that if manhole covers were more captivating, perhaps taxpayers would be more likely to support costly sewer projects.`
 
-`These customized covers cost up to ,000 versus about 00 for the boring version. But it seems like money well spent. After all, it's cleaned up the image of the sewer.`
+`These customized covers cost up to 3,000 versus about 500 for the boring version. But it seems like money well spent. After all, it's cleaned up the image of the sewer.`
 
 `"Japanese manholes reflect the Japanese mentality," said Yamada. "Even if it costs more, we want to make something beautiful."`
   * From nice video and article by CBS News: https://www.cbsnews.com/news/street-art-japanese-manhole-covers/
