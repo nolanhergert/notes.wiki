@@ -61,6 +61,7 @@ Contact the IP lawyer Albert in Whatsapp (check email) if needed
   * Someone told me once that the folks he talked with <in Shenzhen> were really good at making something as cheaply as possible while still being good enough. Optimizing the design. Is that a more universal trait of folks in Shenzhen? Designers? I mean...I do it too!
   * Try out some switches? Especially SKPMAME010
   * Macro lens for smartphone? Test them
+  * More key retractors
   * Grip pad, but rougher. Might be better than sandpaper for project, but probably not 
   * Check aliexpress cart. Volcano nozzle + CHT copper insert?
   * Suppliers for LCD adjustable sunglasses? What does supplier want? They source subcomponents from other people? What about testing/certification? Aren't they worried about others ripping them off? Race to the bottom, etc.
@@ -70,7 +71,7 @@ Contact the IP lawyer Albert in Whatsapp (check email) if needed
   * How does AliExpress work on the manufacturer side? They are all distributors, right? Do they take care of ePacket shipping easier? How are they combined in LAX?!
   * Lightweight hat, long sleeve shirt for India? Why do they wear pants in india? Not wanting to buy sunscreen?
   * QC15 replacement cable and head cover thing? Try it out...
-  * Replacement temple grips, specifically for puma computer glasses
+  * Replacement temple grips? , specifically for puma computer glasses
 ### JLCPCB
   * How do they trim all the individual boards down to a good looking edge? That's a lot of work! Vacuum table.
   * How do factories ship? Can they do ePacket?
