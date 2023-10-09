@@ -61,6 +61,7 @@ Contact the IP lawyer Albert in Whatsapp (check email) if needed
   * Someone told me once that the folks he talked with <in Shenzhen> were really good at making something as cheaply as possible while still being good enough. Optimizing the design. Is that a more universal trait of folks in Shenzhen? Designers? I mean...I do it too!
   * Try out some switches? Especially SKPMAME010
   * Macro lens for smartphone? Test them
+  * Try out $10 smartwatch with phone, gps, and "blood glucose monitoring"? Android
   * More key retractors
   * Grip pad, but rougher. Might be better than sandpaper for project, but probably not 
   * Check aliexpress cart. Volcano nozzle + CHT copper insert?
