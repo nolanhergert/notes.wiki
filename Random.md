@@ -30,6 +30,22 @@ A father a little older than me whose days starts at 8am and he ends work around
 ### Discussions with Hiro
 Native japanese person living in Kyoto
 
+#### Oct 9
+
+It started with asking if the SNL sketch of a Japanese Game Show (https://www.youtube.com/watch?v=JLVmybhXqtU) was offensive to Hiro. We started watching a few minutes, and then stopped and discussed.
+
+Currently it's cool in Japan to be white-skinned and speak English well. Everyone has to learn English in school, starting in elementary school. If you don't learn it, something is assumed wrong with you mentally. There are some ads in the trains with white westerners on them (beauty ads mostly). So a white westerner can be somewhat accepted as a tourist despite <pretty offensively> not bothering to learn anything about Japan or Japanese before coming. Wouldn't an American person have a somewhat negative view of someone coming to the US and not knowing any English? "They're dumb", "I'm not going to bother helping you!".
+
+The people in power get to poke fun of "lesser" nations without many consequences. And white westerners have lots of privilege that they don't even realize.
+
+If an American actor gets asked to be part of a Japanese movie but their role is not quite right (fits japanese images of westerners), it's considered offensive and an outrage in the US. However, when Ken Watanabe or __________ tries to influence studios to allow him to better represent a Japanese person, it's a losing battle apparently, *and that's the end of it*.
+
+Coco movie supposedly does a good job of trying to be authentic when it comes to Dia De Los Muertos, but an American likely won't realize some of the subtle details unless fully explained. Also, that it made the US news tells you something about how bad of a job American studios typically do in representing other cultures for a US audience.
+
+He showed me a video about bowing traditions in Japan (https://www.youtube.com/watch?v=XDLnyW7qWu0). It's funny for native Japanese as it starts with the familiar and heads off the deep end. I think Westerners would recognize this too. However, there are hidden jokes in there. The music at the beginning is music reserved for the emperor (gagaku)! Not "normal" Japanese music. And only a Japanese person that has traveled a little bit will know that it's the type of music that Westerners would expect to set the stage for something Japanese (similar to "oriental lick" or chop suey font for Chinese / SE Asia), and that disconnect is funny. So I'm sure there are lots of things in there that a westerner wouldn't realize.
+
+#### Oct 2
+
 I was explaining my surprise at the diversity of house/building designs, manhole covers, etc, in one town in suburban Japan. And as is often the case, it allowed me to ask the question of myself, why are American buildings and products so typically boring? They are still charged money to design the sorta custom house, the make the molds, etc, but **but the Japanese person will pay it** whereas the typical American won't. Why?
   * More middle-class people in Japan, a bit more frugal than the U.S., so they can afford to
   * In so many areas (traditional kimono design, salaryman outfit today) things are so rigid and defined. You must fit in! However, many people would have custom essentially outside pocket designs (they were each handmade), or inside the kimono (the back of it). There's creativity that wants to get out! That helps also explain why there are *so many* clocks, calculators, manga characters, etc. People are *seeking out* stores that have more variety, more options for each person, and they are willing to pay for it. 
@@ -44,6 +60,8 @@ I was explaining my surprise at the diversity of house/building designs, manhole
 
 Great images of a variety of manhole covers:
 https://youarts.quora.com/Discover-Japan-Manhole-Covers
+
+#### Mid-September
 
 He made a very interesting observation as to a common narrative in Hollywood, even still today. White American person goes to faraway place, suspects everyone as bad but finds the true bad guys and kills them. Then sort of assimilates into the culture but ultimately becomes much better than the culture. And that's all you need to know about that culture. America wins. I could see that for James Bond, The Last Samurai, Batman, Bourne to some extent, other superhero movies. But thankfully that leaves space for latent demand for other narratives to do really well, such as Jackie Chan, Everything Everywhere All At Once, Crouching Tiger Hidden Dragon, and South Park Guys (Team America World Police)
 
