@@ -1,3 +1,14 @@
+## Hong Kong / Shenzhen Trip
+### Discussion with Yale
+You contacted him on wechat too, but spoke in person
+
+Sounds like China govt will help you automate your factory, esp if you will become number 1 in world. Not sure how widespread this is
+
+The supplier wants to see that you can do the marketing and sales side too before they will respond. Make a brochure and a pitch video that is viewable in China?
+--Alternatively try too reduce their nre
+
+If you aren't getting questions answered right, you can ask to speak with engineer.
+
 ## Opinion-based questions on stack exchange
 I have gotten my questions closed for various reasons. This one https://electronics.stackexchange.com/questions/682410/why-would-old-chime-generators-go-out-of-tune was closed for being opinion-based. I mean, sure it's speculation, but there are very technical reasons why it would be the case! https://electronics.meta.stackexchange.com/questions/7066/why-is-this-opinion-based
 
