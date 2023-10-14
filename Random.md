@@ -1,4 +1,22 @@
 ## Hong Kong / Shenzhen Trip
+### Global Sources Trade Fair
+Lots of nice people, feels like 60% young women. Probably the company is preferring them as salespeople. Prepare to be semi-aggressively pitched while you're walking by if you want "backup camera" or "battery bank". It's weird!
+
+If someone doesn't know english that well, people from other booths come over to help translate my questions.
+
+Had great chats, people are open to probing questions.
+
+One guy is mostly forced to inherit his father's membrane design company and there's lots of competition, especially after 25% duties on US imports. Very frustrating.
+
+Spent 45 minutes just at silicone place, feeling and looking at designs. Brought home a subset of useful samples.
+
+Another place (NingBo Deamak Intelligent Technology Co. Ltd., contacts are Rain Zhu and Anna) makes their own designs for lights and handles all of the upfront costs themselves and make it up in MOQ with the customer (>30K units). Crazy risky. How do they prove MOQ, 1/2 cost up front?
+  * They patent their designs and actively take copiers to lawsuits. They would lose their NRE if not!
+  * 
+
+I think the engineers would appreciate direct feedback in person. Hopefully I can visit in person!
+
+So many (20-30x) booths for the same "boring" stuff sometimes, right next to each other (at least 20-30x. Car head units, electric bikes/scooters
 ### Discussion with Yale
 You contacted him on wechat too, but spoke in person
 
