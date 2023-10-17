@@ -297,6 +297,8 @@ Dim non-dimmable LED lights with a safety capacitor...somehow. https://www.youtu
 ## Invention and business
 ![image](https://user-images.githubusercontent.com/377502/198941029-96e124d0-106a-4821-ba56-bbc0b115c416.png)
 
+  * From Tony Fadell's book "Build"
+
 
 The inventor sees just the invention, but in practice the customer has to go through the whole onboarding process. And will stumble along the way!
 
