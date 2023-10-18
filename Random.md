@@ -1,3 +1,8 @@
+## Flip up sunglasses
+Photochromic, polarized, blue on outside, clip on flip up sunglasses with a frame for $2.79 delivered for free. That ain't right. But it's surprising how cheap it is. It probably does cost the factory about that amount. Temu is just throwing money at shipping.
+
+https://www.temu.com/polarized-clip-on-sunglasses-photochromic-square-flip-up-anti-glare-driving-glasses-for-women-men-g-601099520920914.html
+
 ## Hong Kong / Shenzhen Trip
 ### Global Sources Trade Fair
 Lots of nice people, feels like 60% young women. Probably the company is preferring them as salespeople. Prepare to be semi-aggressively pitched while you're walking by if you want "backup camera" or "battery bank". It's weird!
