@@ -11,6 +11,7 @@ Mom heard about this island. Just writing this place down: https://en.spitogatos
   * San Jose, Costa Rica. There's an Intel campus there too. Sankar liked it.
   * San Juan islands.
   * Rome, Bangkok?
+  * Bali is apparently a cheap and nice place to hang out. Relaxing
 
 ### Oregon
   * Visit ~~Mcspaddens~~ Haskells in .... central oregon somewhere.
