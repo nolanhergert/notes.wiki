@@ -4,6 +4,39 @@ Photochromic, polarized, blue on outside, clip on flip up sunglasses with a fram
 https://www.temu.com/polarized-clip-on-sunglasses-photochromic-square-flip-up-anti-glare-driving-glasses-for-women-men-g-601099520920914.html
 
 ## Hong Kong / Shenzhen Trip
+
+### Aaron Conversation
+He used this site for fulfillemnt from China: https://chinadivision.com/
+
+  * It's important to visit factories to get a feel for how they do what they do. Why is MOQ this amount? How can you get the price that cheap? What design constraints are you assuming? For the toy factory making a toy that talks back, they get pennies per chip because they do the black blob and more specifically, building an ASIC that only does that thing. No flashed code. Hard coded for those sounds. Only for quantities of 100K and you can't mess it up!
+  * He remembers when fidget spinners were just coming out. They were the hot toy, everyone was copying the design, and the prices of ball bearings were going up! Enough that 
+  * Some/most factories are trying to take clones of working ideas, cost optimize them further, and sell in volume as it's half the price of whatever and looks the same. He brought new, good but unproven ideas to a toy factory and they didn't care unless it looked like DJI's latest drone or was done by a big hot company already. Eventually others copied his idea and worked around the patent, and did well with the idea. However the factory owner likely is a multimillionaire and the inventor Aaron is not. Who made the best decision with what to do with their time?
+  * Another example of another toy. Yale (another factory owner) put $25K and more into tooling, but they lacked the marketing so it came out a flop. Might have been similar idea to above.
+  * Lives in Shenzhen because he gets to hang out with innovators and hardware msekrs, get wined and dined by factories, prototype ideas quickly with JLCPCB, etc. Nobody wants to do that in Spain. Just want to relax. Although he still spends six months there, maybe because of his visa to not be a resident in Shenzhen.
+  * Frequently the factories will buy the same PCB and firmware from the original supplier of an idea and only tweak the case design. The factory team below said, "we are good at hardware, you can do PCB and firmware design right?" Squares with this.
+  * To buy on taobao, use it's image capture mode and it will automatically see the product and search for similar images
+
+  * Want to visit JLCPCB now! And specifically ask about how/when they make money or when they intentionally lose money, if they are subsidized, what their motivation is, 
+
+  * Lots of great <failure> stories..
+
+
+
+### "Coffee chat" factory
+
+Not sure it's the most innovative factory, was a bit accosted. However they say they are doing a good job of getting costs down with designing the product for automation.
+  * Invents their own takes on USB cables and battery banks, and sold their products for Disney and others. Make for $1-2, Disney sells for $20. But they are frustrated because Disney didn't come back to them for another order and their healthy income is made from repeated orders. Maybe the product didn't sell, or they went to another factory, not sure.
+  * Everyone comes to the fair looking for new ideas. There are fairly few of them in practice. Factories want to make products for people. Distributors come looking to make licenses to sell / put their brand on it and market in their country. 
+  * It's cheap to make a patent in China, they are familiar with the process and have done it before. Manufacturers tend to respect it too, as they have been sued by this factory and others and have lost.
+  * They do NDAs too. So the factory won't screw the buyer and sell their own way. Not sure if there's an agreement the other way, exclusive supplier? I think so.
+  * They don't really want to be in the business of selling either. They would prefer I design, send them the finished files, they cost optimize, and then other people sell. If there is a patent, makes it a lot easier. People come to them! If that strategy works so well, why do Apple and Dyson and others have their own stores too in addition to Amazon and Best Buy and Costco, etc? And why does Ikea not sell anywhere else?
+
+
+
+
+
+Watch Roomba / dragon innovation guy on picking a factory? If he has it
+
 ### Global Sources Trade Fair
 Lots of nice people, feels like 60% young women. Probably the company is preferring them as salespeople. Prepare to be semi-aggressively pitched while you're walking by if you want "backup camera" or "battery bank". It's weird!
 
