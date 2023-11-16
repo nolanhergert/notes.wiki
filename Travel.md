@@ -222,4 +222,5 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * USB C to headset adapter + backup?
   * USB SD card adapter
   * Make sure athletic and gaff tape are full. Some small zip ties, just in case?
-  * Plastic utensils, not sure I need a bowl where I will be staying (hostel and such)
+  * Plastic utensils, bowl just in case for hotel?
+  * Mens grooming devices (hair trimmer, nose/ear trimmer?)
