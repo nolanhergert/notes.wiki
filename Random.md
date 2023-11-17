@@ -1,3 +1,10 @@
+## Indian Food I want to try
+Uttapam (fried pancake (fermented dough?!) with tomato, onion, good stuff)
+
+Rotti / other name, like fresh tortillas.
+
+Why ghee again? Ahh, no water / milk solids, so more like oil than butter. Smells nuttier and more interesting too.
+
 ## Flip up sunglasses
 Photochromic, polarized, blue on outside, clip on flip up sunglasses with a frame for $2.79 delivered for free. That ain't right. But it's surprising how cheap it is. It probably does cost the factory about that amount. Temu is just throwing money at shipping.
 
