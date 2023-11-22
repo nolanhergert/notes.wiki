@@ -752,6 +752,7 @@ Current idea: Use a peltier cooler with a water block on both sides of it to hav
   * Potentially useful kit with clamps for both sides: JUULASEN DC12V Thermoelectric Electronic Peltier CPU Auxiliary Water Cooler Aluminum Refrigeration PC Chiller Kit
   * "The temperature is not a problem as much as pumping power. Peltier devices can be stacked to pump on each other and get one side down to cryogenic temperatures with a triple stack (each smaller than the other). Each diode (they are a semiconductor diode) can reach as much as 40-50 degrees difference in temperature if there is little actual heat being pumped. One 2 inch cell will easily make ice from the air but 2 gallons will practically never freeze even with perfect insulation in a reasonable amount of time."
 
+Cheaper/easier idea: Just do ice water and sous vide controlled water chambers.
 
 Want thermal cycling (freezing?), salt fog (salt won't evaporate normally). Thinking of just having a module in the freezer. 
 
