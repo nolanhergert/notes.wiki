@@ -750,6 +750,7 @@ Had a great conversation with someone from Axiom electronics on this.
 Current idea: Use a peltier cooler with a water block on both sides of it to have a hot and cold chamber. Then place the device in alternating cold and hot side with a robot, immersed in moving liquid. Maybe with basic conformal coating. Liquid will cool the device fastest. Use car coolant (-38C and 120C) as the medium, which allows wide temperature range without freezing.
   * Will a peltier cooler go to higher temperature gradient? No, not normally. But you can stack them? Read into more.
   * Potentially useful kit with clamps for both sides: JUULASEN DC12V Thermoelectric Electronic Peltier CPU Auxiliary Water Cooler Aluminum Refrigeration PC Chiller Kit
+  * "The temperature is not a problem as much as pumping power. Peltier devices can be stacked to pump on each other and get one side down to cryogenic temperatures with a triple stack (each smaller than the other). Each diode (they are a semiconductor diode) can reach as much as 40-50 degrees difference in temperature if there is little actual heat being pumped. One 2 inch cell will easily make ice from the air but 2 gallons will practically never freeze even with perfect insulation in a reasonable amount of time."
 
 
 Want thermal cycling (freezing?), salt fog (salt won't evaporate normally). Thinking of just having a module in the freezer. 
