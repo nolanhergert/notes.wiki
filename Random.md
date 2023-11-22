@@ -749,6 +749,7 @@ Had a great conversation with someone from Axiom electronics on this.
 
 Current idea: Use a peltier cooler with a water block on both sides of it to have a hot and cold chamber. Then place the device in alternating cold and hot side with a robot, immersed in moving liquid. Maybe with basic conformal coating. Liquid will cool the device fastest. Use car coolant (-38C and 120C) as the medium, which allows wide temperature range without freezing.
   * Will a peltier cooler go to higher temperature gradient? No, not normally. But you can stack them? Read into more.
+  * Potentially useful kit with clamps for both sides: JUULASEN DC12V Thermoelectric Electronic Peltier CPU Auxiliary Water Cooler Aluminum Refrigeration PC Chiller Kit
 
 
 Want thermal cycling (freezing?), salt fog (salt won't evaporate normally). Thinking of just having a module in the freezer. 
