@@ -1,3 +1,8 @@
+## LEDs as sensors
+Wow, so cheap SMT LEDs can be <I think good> sensors too! For light and temperature.
+
+https://github.com/paulhdietz/LEDSensor/ and his presentation here: https://github.com/paulhdietz/LEDSensors
+
 ## Indian Food I want to try
 Uttapam (fried pancake (fermented dough?!) with tomato, onion, good stuff)
 
