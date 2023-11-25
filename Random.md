@@ -1,3 +1,22 @@
+## DIY Springs
+![image](https://github.com/nolanhergert/notes/assets/377502/7be0b9ef-cd25-4aae-9ee0-b4dcea2835cb)
+  * https://hackaday.com/2022/01/28/3d-printed-jig-makes-custom-springs-a-snap/
+  * There are automated machines too, although takes more work.
+
+_Helpful to have spring steel (piano wire), since it maintains springiness. If you use normal steel wire, then you need to "reset" and quench it still._
+
+_You could use plain copper wire or better still enameled copper wire (magnet wire) if you just want the electrical component coils and this should work fine._
+
+_If you want to “make” springs then that’s not quite what’s happening here._
+
+_They’re using piano wire which is “spring steel” to prevent the piano from de-tuning too quickly._
+
+_So it’s already spring steel and you bending it past its yield point to form a new shape. This actually weakens it a bit but it’s fine to do with any gauge of metal that we hackers call a “spring”._
+
+_If you were to use a common (low carbon) steel wire you could do the same and then heat it to a dull red glow and then drop it into a metal bucket of water to temper it (make it springy). There’s a bit of a black art to this but if your not healing till it glows bright yellow then you should be OK. Overheating it makes it brittle and it snaps forming sharp points or edges._
+
+_If you don’t heat it enough then it wont get “springy”. Most of the black art is about what temperature your taking it to and how quickly you cool it. So just a dull red glow is fine and you kinda stuck with a fast cool down with a bucket of water but it’s much safer handling doing it this way rather than burning some part of your body with red hot metal._
+
 ## LEDs as sensors
 Wow, so cheap SMT LEDs can be <I think good> sensors too! For light and temperature.
 
