@@ -221,6 +221,9 @@ I got a fomu from Tim Ansell, cool! He had some nice notes on using bit corrupti
 I remember watching a video on bluespec compiler. Is it really good? https://github.com/B-Lang-org/bsc
 
 ## Useful JLCPCB circuits
+### DIY Charging
+Can detect between normal lithium ion battery and LIC based on voltage rise. Also can detect C of LIC automatically too, but can't do lithium ion mah detection since it's a chemical operation (stays at 3.6V for too long)
+
 ### Switching boost low turn on power supply
 ME2188 and TPS61040DBVR
 
