@@ -221,8 +221,15 @@ I got a fomu from Tim Ansell, cool! He had some nice notes on using bit corrupti
 I remember watching a video on bluespec compiler. Is it really good? https://github.com/B-Lang-org/bsc
 
 ## Useful JLCPCB circuits
-### DIY Charging
+### DIY
+Sometimes it makes sense! One less item on the BOM, but it's usually replaced by another item (a mosfet). Downside is you can't outsource the work (uc or peripherals have to stay on)
+
+#### Voltage Regulator
+JLCPCB basic part for n-fet is $.07 and overkill at 5A, but synchronous regulator (extended part) is also $.07. However a cheaper fet is also an extended part. Not sure which I should optimize for long-term.
+#### Charging
 Can detect between normal lithium ion battery and LIC based on voltage rise. Also can detect C of LIC automatically too, but can't do lithium ion mah detection since it's a chemical operation (stays at 3.6V for too long)
+
+https://www.microfarad.de/li-charger/
 
 ### Switching boost low turn on power supply
 ME2188 and TPS61040DBVR
