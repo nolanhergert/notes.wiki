@@ -1,3 +1,11 @@
+## Anderson Power Connector Keying FRC
+Requirements:
+  * Only allow a battery to connect to a charger
+  * Robust to frantic pulling and pushing, maybe a hammer blow or two from dropping
+
+Nice to have:
+  * Require a key installed on battery/charger in order to work with a keyed battery/charger. Some kind of thing that sits down but is cleverly flipped up as the other keyed connector comes in?
+
 ## DIY Springs
 ![image](https://github.com/nolanhergert/notes/assets/377502/7be0b9ef-cd25-4aae-9ee0-b4dcea2835cb)
   * https://hackaday.com/2022/01/28/3d-printed-jig-makes-custom-springs-a-snap/
