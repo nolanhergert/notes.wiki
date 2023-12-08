@@ -1,5 +1,6 @@
 ## Electronics Design Extra Checklist
   * One from PSU professor at Crowd Supply talk a while back
+    * Alternative one: https://github.com/grosdode/PCB-design/blob/main/PCB_Checklist/pcb_checklist.md
   * Allow >10 seconds after power on to reprogram CPU. Can implement using a bit that is maintained by RAM in deep sleep and cleared with power cycle. Or a pad on PCB that overrides sleeping.
   * Lots more stuff...
 
