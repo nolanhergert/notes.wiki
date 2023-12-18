@@ -10,8 +10,15 @@
   * Fidelity HSA (further down the page): https://workplaceservices.fidelity.com/mybenefits/healthsavings/navigation/hsa/investing/overview
   * Fidelity Brokerage: https://digital.fidelity.com/ftgw/digital/scheduled-transfers/
 
+## Zero Sum
+  * Profit is zero sum
+  * Investing can be considered zero sum
+  * Technological progress is not zero sum
+
+Might be interesting to read Kochland and his own book Good Profit
 
 ## Housing
+
 https://news.ycombinator.com/item?id=35043478, https://goodreason.substack.com/p/maybe-treating-housing-as-an-investment
 
 ## Monetary Sequence of Events
