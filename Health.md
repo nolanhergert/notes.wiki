@@ -21,6 +21,8 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| Dermatology Cream | Dec 20 | $50 |
+| Dentist | Dec 14 | $18.10 |
 | Dentist | Jun 20 | $32.10 |
 | Dermatology w/ Dr. Eric Hester | May 23 | $168.91 |
 | Oncology call appt | May 6 | $237.39 |
