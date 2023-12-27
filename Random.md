@@ -252,6 +252,8 @@ Buck boost: TPS63* series?
 
 Current limiting on above regulators: https://www.ti.com/lit/an/slva419d/slva419d.pdf (Different Methods to Drive LEDs Using TPS63xxx BuckBoost Converters)
 
+Can use microcontroller too!
+
 ### Supercapacitor balancing
 Need a 2.5V reference and shunt resistors on high side of n-fet. Still working out I2R/I2T calculation.
 ![image](https://github.com/nolanhergert/notes/assets/377502/50a34abc-4aa3-4878-a47a-2ecc79cd82d4)
