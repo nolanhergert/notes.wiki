@@ -1,8 +1,14 @@
+## Waterproofing Electronics
+Great list of methods evaluated here: https://thecavepearlproject.org/2023/03/17/waterproofing-your-electronics-project/
+  * They recommend clear heat shrink with clear epoxy underneath. Both are clear to see failures on the way.
+  * Hot glue works for about a year, when the glue tends to pull away from board and not be as waterproof. Still shock proof though.
+
 ## Electronics Design Extra Checklist
   * One from PSU professor at Crowd Supply talk a while back
     * Alternative one: https://github.com/grosdode/PCB-design/blob/main/PCB_Checklist/pcb_checklist.md
   * Allow >10 seconds after power on to reprogram CPU. Can implement using a bit that is maintained by RAM in deep sleep and cleared with power cycle. Or a pad on PCB that overrides sleeping.
   * Lots more stuff...
+  * 
 
 ## Anderson Power Connector Keying FRC
 Requirements:
