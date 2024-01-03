@@ -8,7 +8,7 @@ Great list of methods evaluated here: https://thecavepearlproject.org/2023/03/17
     * Alternative one: https://github.com/grosdode/PCB-design/blob/main/PCB_Checklist/pcb_checklist.md
   * Allow >10 seconds after power on to reprogram CPU. Can implement using a bit that is maintained by RAM in deep sleep and cleared with power cycle. Or a pad on PCB that overrides sleeping.
   * Lots more stuff...
-  * 
+  * Designing Electronics That Work. Free PDF of older version, but there's a new version coming out.
 
 ## Anderson Power Connector Keying FRC
 Requirements:
