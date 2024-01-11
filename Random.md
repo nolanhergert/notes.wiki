@@ -161,7 +161,11 @@ If an American actor gets asked to be part of a Japanese movie but their role is
 
 Coco movie supposedly does a good job of trying to be authentic when it comes to Dia De Los Muertos, but an American likely won't realize some of the subtle details unless fully explained. Also, that it made the US news tells you something about how bad of a job American studios typically do in representing other cultures for a US audience.
 
-He showed me a video about bowing traditions in Japan (https://www.youtube.com/watch?v=XDLnyW7qWu0). It's funny for native Japanese as it starts with the familiar and heads off the deep end. I think Westerners would recognize this too. However, there are hidden jokes in there. The music at the beginning is music reserved for the emperor (gagaku)! Not "normal" Japanese music. And only a Japanese person that has traveled a little bit will know that it's the type of music that Westerners would expect to set the stage for something Japanese (similar to "oriental riff" or chop suey font for Chinese / SE Asia), and that disconnect is funny. So I'm sure there are lots of things in there that a westerner wouldn't realize.
+He showed me a video about bowing traditions in Japan (https://www.youtube.com/watch?v=XDLnyW7qWu0, others by Namikibashi: https://www.youtube.com/playlist?list=PL1bPUuanfGk9e24ugeOT4BOlgl5nVrp9c). It's funny for native Japanese as it starts with the familiar and heads off the deep end. I think Westerners would recognize this too. However, there are hidden jokes in there. The music at the beginning is music reserved for the emperor (gagaku)! Not "normal" Japanese music. And only a Japanese person that has traveled a little bit will know that it's the type of music that Westerners would expect to set the stage for something Japanese (similar to "oriental riff" or chop suey font for Chinese / SE Asia), and that disconnect is funny. So I'm sure there are lots of things in there that a westerner wouldn't realize.
+
+I later asked if he could show me some videos/comics that stereotyped Americans and painted them in a bad light. He was happy to :) 
+  * The US left a large station in Okinawa, such that it took over most of the island! Plus soldiers know they have immunity once they are in the base, so they regularly commit crimes outside the base and then escape to the base. Despicable. https://youtu.be/1Wzi7blrYUQ?si=JUNbTDMXwvI7f5Mf
+  * Commander Perry begging Japan to open up. https://youtu.be/W5B2icDl28s?si=pJYNY_ckStuhNTHO
 
 
 #### Oct 2
