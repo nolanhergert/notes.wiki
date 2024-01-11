@@ -57,16 +57,16 @@ https://www.temu.com/polarized-clip-on-sunglasses-photochromic-square-flip-up-an
 
 ## Hong Kong / Shenzhen Trip
 
-### Aaron Conversation
+### Aaron (spain) Conversation
 He used this site for fulfillemnt from China: https://chinadivision.com/
 
   * It's important to visit factories to get a feel for how they do what they do. Why is MOQ this amount? How can you get the price that cheap? What design constraints are you assuming? For the toy factory making a toy that talks back, they get pennies per chip because they do the black blob and more specifically, building an ASIC that only does that thing. No flashed code. Hard coded for those sounds. Only for quantities of 100K and you can't mess it up!
   * He remembers when fidget spinners were just coming out. They were the hot toy, everyone was copying the design, and the prices of ball bearings were going up! Enough that 
   * Some/most factories are trying to take clones of working ideas, cost optimize them further, and sell in volume as it's half the price of whatever and looks the same. He brought new, good but unproven ideas to a toy factory and they didn't care unless it looked like DJI's latest drone or was done by a big hot company already. Eventually others copied his idea and worked around the patent, and did well with the idea. However the factory owner likely is a multimillionaire and the inventor Aaron is not. Who made the best decision with what to do with their time?
   * Another example of another toy. Yale (another factory owner) put $25K and more into tooling, but they lacked the marketing so it came out a flop. Might have been similar idea to above.
-  * Lives in Shenzhen because he gets to hang out with innovators and hardware msekrs, get wined and dined by factories, prototype ideas quickly with JLCPCB, etc. Nobody wants to do that in Spain. Just want to relax. Although he still spends six months there, maybe because of his visa to not be a resident in Shenzhen.
+  * Lives in Shenzhen because he gets to hang out with innovators and hardware makers, get wined and dined by factories, prototype ideas quickly with JLCPCB, etc. Nobody wants to do that in Spain. Just want to relax. Although he still spends six months there, maybe because of his visa to not be a resident in Shenzhen.
   * Frequently the factories will buy the same PCB and firmware from the original supplier of an idea and only tweak the case design. The factory team below said, "we are good at hardware, you can do PCB and firmware design right?" Squares with this.
-  * To buy on taobao, use it's image capture mode and it will automatically see the product and search for similar images
+  * To buy on taobao, use its image capture mode and it will automatically see the product and search for similar images
 
   * Want to visit JLCPCB now! And specifically ask about how/when they make money or when they intentionally lose money, if they are subsidized, what their motivation is, 
 
