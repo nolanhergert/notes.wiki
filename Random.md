@@ -277,6 +277,15 @@ TPS63020, 3A!
 ### Accelerometer/IMU
 LSM6DSTR-C. $.70, plus Adafruit Arduino support. Awesome!
 
+### Stepper Motor driver
+The trinamic chips provide all the features I want (silent, automatic dynamic current limiting) and a one-wire uart interface to set it all. Easy, and for only $1 more. Done!
+
+Just in case you want to save $1, here is a circuit I painstakingly put together for the DRV8834. Untested though.
+
+![drv8834_circuit_untested](https://github.com/nolanhergert/notes/assets/377502/3d6ae176-7645-4585-b3f0-fc7e966cf7b0)
+
+
+
 ## The Right It / Pretotyping
 Great cheat sheet: https://www.albertosavoia.com/uploads/1/4/0/9/14099067/pretotyping_quick_reference_for_stanford_ms_e_277.pdf. Only one portion of the book, but a significant portion.
 ## $20 Buck Power Supply
