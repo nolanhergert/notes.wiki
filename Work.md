@@ -1,7 +1,7 @@
 ## Career
 https://nolanhergert.github.io/notes_old/work.html
 
-I want to do stuff that matters. That a number of people will use. No first world problems.
+I want to do stuff that matters. That a number of people will use. No first world problems, although sometimes it's just "fun" hobby stuff.
 
 I'm leaning towards revolutionary changes and not incremental changes. Although I realize I might not like it after all (stressful like robotics, except all the time)
 
