@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| Blood Work | Jan 27 | $31.82 |
 | Dermatology Cream | Dec 20 | $50 |
 | Dentist | Dec 14 | $18.10 |
 | Dentist | Jun 20 | $32.10 |
