@@ -245,7 +245,10 @@ I got a fomu from Tim Ansell, cool! He had some nice notes on using bit corrupti
 
 I remember watching a video on bluespec compiler. Is it really good? https://github.com/B-Lang-org/bsc
 
-## Useful JLCPCB circuits
+## Useful circuits
+### Power Off
+![push_button_power](https://github.com/nolanhergert/notes/assets/377502/c2809a7d-9eaa-4195-a3da-7d415d2a5efd)
+From this discussion on ch32v003fun from Larry: https://discord.com/channels/665433554787893289/1080242396736000100/1171491001014165555. "I use 2 diodes to effectively create a "wire-OR" between the battery and a GPIO output."
 ### DIY
 Sometimes it makes sense! One less item on the BOM, but it's usually replaced by another item (a mosfet). Downside is you can't outsource the work (uc or peripherals have to stay on)
 
