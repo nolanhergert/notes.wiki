@@ -1,3 +1,8 @@
+## Apple Continuous Curve
+https://hackernoon.com/apples-icons-have-that-shape-for-a-very-good-reason-720d4e7c8a14
+
+
+
 ## Waterproofing Electronics
 Great list of methods evaluated here: https://thecavepearlproject.org/2023/03/17/waterproofing-your-electronics-project/
   * They recommend clear heat shrink with clear epoxy underneath. Both are clear to see failures on the way.
