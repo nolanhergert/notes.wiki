@@ -1,3 +1,27 @@
+## FRC Scouting
+While the statistics provided by Statbotics are helpful, they are using only alliance-wide data and tend to be susceptible to bad match schedules and thus misrank teams. Hence many FRC teams also have scouts that are taking time-series based data *for individual robots during a match* on their phones with various touch inputs. Here is AEMBOT's, it's nice! https://github.com/AEMBOT/AEMScout
+
+For a variety of reasons teams don't tend to collaborate on this scouting data:
+  * Different teams have slightly different statistics they are looking for / have invested into their own app already and are used to it
+  * If a not great team gets a great match schedule and ends up a top ranked team going into selections, they tend to rely on ranking or statbotics data, which leaves diamonds in the rough for the taking and is a strategic advantage if you have the students / data. Sharing this data broadly nullifies that advantage.
+
+But this brings bad externalities:
+  * At most competitions, the top (10?) teams have 6-12 scouters per team who are taking detailed notes during every match on every robot, rotating out if possible. This is a stressful task, and not very enjoyable.
+  * There is a lot of redundant data being taken down by those ~60 scouters at a small event, ~120 scouters for PNW champs.
+  * Because it's done manually, there are data issues. Leading to the strategy leads to not trust the data and instead use their own hunches.
+
+What if we had shared, ideally automatically done time-series stamped scouting data?
+  * 
+
+
+
+
+Answer questions like:
+  * When was Bear Metal on defense? And additionally, how effective were they?
+  * How reliable is the robot?
+  * Why did this upset happen? Did a team break, or maybe strategy wasn't great! (blue alliance stole 1323's fast passed notes faster than we could put them in) https://www.statbotics.io/match/2024new_qm64
+
+
 ## High School Investment Simulation Activity
 End goal is to show a scaled version of reality. Expected outcomes:
   * While you can bet the farm on a few stocks (and need to in order to outperform), in aggregate you can't get magic outperformance of the index. 
