@@ -11,15 +11,17 @@ But this brings bad externalities:
   * Because it's done manually, there are data issues. Leading to the strategy leads to not trust the data and instead use their own hunches.
 
 What if we had shared, ideally automatically done time-series stamped scouting data?
-  * 
-
-
-
+  * Most new-to-FRC students could be spending their time analyzing robot logs or spending more time in the pits exploring robot designs, or <gasp> thinking about statistics and the weightings of an ideal robot for the elimination alliance! Or strategy.
+  * The strategic advantage of scouting data would go away. If you explicitly only want to do things that win a blue banner, that's a downside.
 
 Answer questions like:
   * When was Bear Metal on defense? And additionally, how effective were they?
   * How reliable is the robot?
   * Why did this upset happen? Did a team break, or maybe strategy wasn't great! (blue alliance stole 1323's fast passed notes faster than we could put them in) https://www.statbotics.io/match/2024new_qm64
+
+Other requirements:
+  * How quickly is video data uploaded to youtube / put onto TBA?
+  * 
 
 
 ## High School Investment Simulation Activity
