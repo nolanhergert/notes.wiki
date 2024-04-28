@@ -19,6 +19,7 @@ Answer questions like:
   * When was Bear Metal on defense? And additionally, how effective were they?
   * How reliable is the robot?
   * Why did this upset happen? Did a team break, or maybe strategy wasn't great! (blue alliance stole 1323's fast passed notes faster than we could put them in) https://www.statbotics.io/match/2024new_qm64
+  * Is it more effective to have a robot play defense than to have it try to cycle? At what point does that tradeoff hold true?
 
 Other requirements:
   * How quickly is video data uploaded to youtube / put onto TBA?
