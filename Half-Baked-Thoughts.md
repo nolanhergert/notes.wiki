@@ -13,6 +13,7 @@ But this brings bad externalities:
 What if we had shared, ideally automatically done time-series stamped scouting data?
   * Most new-to-FRC students could be spending their time analyzing robot logs or spending more time in the pits exploring robot designs, or <gasp> thinking about statistics and the weightings of an ideal robot for the elimination alliance! Or strategy.
   * The strategic advantage of scouting data would go away. If you explicitly only want to do things that win a blue banner, that's a downside.
+  * Of all the things that FRC teams need to do in order to be competitive on the field, should fielding a scouting team of 6-12 people be one of them?
 
 Answer questions like:
   * When was Bear Metal on defense? And additionally, how effective were they?
