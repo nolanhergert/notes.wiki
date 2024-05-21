@@ -43,6 +43,14 @@ From: https://news.ycombinator.com/item?id=29320078
 
 
 ## OOO
+### 2024
+6 total days off for Texas trip. 2 days for Yakima trip. 1 day for each of Clackamas Academy and Wilsonville. 2 days for PNW champs.
+
+Working from Tahiti. 2/3 time for 1.5 weeks.
+
+Friday off for conference.
+
+Potential trip to Chezy Champs.
 ### 2023
 Worked sufficiently for WW2. No time off needed
 7 weeks of robotics so far, leaving at 3:15 or so 4 days per week. So 7 days so far as of Feb 28. 
