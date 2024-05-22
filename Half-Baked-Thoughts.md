@@ -28,6 +28,8 @@ Other requirements:
   * Note detection on PhotonVision uses a slightly customized YOLO v5 model. Should work well for tagging robots hopefully.
   * Jeremy Howard / fast ai examples are using Resnet34? to distinguish between dog breeds. https://docs.fast.ai/quick_start.html#computer-vision-classification
     * His notes on limited sample training. https://www.fast.ai/posts/2016-11-17-not-all-the-same.html. Uses data augmentation (rotation, resize, etc). https://keras.io/guides/transfer_learning/
+  * Some of the issue with the video is that there is significant motion blur. Thankfully blind deconvolution is a thing (https://yuzhikov.com/articles/BlurredImagesRestoration1.htm), but it's not even blind thankfully! We know from what pixels changed the rough speed of the object, the "blur" amount then is just how long the shutter is open in the direction of travel. Rotation is a little tricky though, but that is what gradient descent is for.
+   * Can do corner tracking for motion, but also for mapping back to which robot it is in a cheap way. (if you have an unfolded sort of 3d image of each robot, priored based on what robots competed in that match)
 
 ## High School Investment Simulation Activity
 End goal is to show a scaled version of reality. Expected outcomes:
