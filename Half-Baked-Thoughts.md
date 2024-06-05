@@ -22,7 +22,7 @@ Frequently I notice that I am wrong when talking with my collaborators at work o
 
 How right do I have to be in order to ship something?
 
-How do I continue to have these people checking over my work?
+How do I continue to have these people checking over my work without fully hiring them?
 
 ### "Summer syndrome"
 * Motivation is high for about 2-3 weeks, then on the first few missteps I feel unable to get anything done. Malaise.
