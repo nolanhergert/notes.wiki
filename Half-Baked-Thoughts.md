@@ -18,7 +18,11 @@ Antidote:
 * Take time off / work on a different project!
 
 ### Lack of structure / collaborators
-* 
+Frequently I notice that I am wrong when talking with my collaborators at work or robotics. That I had one perspective going in, and came out usually agreeing with the other person's perspective and changed my own. 
+
+How right do I have to be in order to ship something?
+
+How do I continue to have these people checking over my work?
 
 ### "Summer syndrome"
 * Motivation is high for about 2-3 weeks, then on the first few missteps I feel unable to get anything done. Malaise.
