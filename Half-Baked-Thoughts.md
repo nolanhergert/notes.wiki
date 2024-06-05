@@ -8,7 +8,7 @@ What are you afraid of?
 * Or rejected for trying something different
 
 Antidote:
-* Talk with another few tech people/managers (Sankar, FI dude in AZ, Ellen?). Confirm that it's seen as a strength and not as a weakness
+* Talk with another few tech people/managers (Sankar, FI dude in AZ, Ellen?, Don Domes?). Confirm that it's seen as a strength and not as a weakness
 
 ### Losing interest
 Particularly with a number of employees, etc
@@ -31,6 +31,7 @@ https://mbuffett.com/posts/maintaining-motivation/
 ## Upsides
 * Even more flexible schedule
 * More motivation, hopefully, they are my own projects. Don't have to convince myself to work on them. They fit in my head (for better or worse), and allow me to learn more varied stuff and more importantly, understand the tradeoffs to integrate them.
+* When *else* are you going to be able to work on your own projects?
 
 # FRC Scouting
 While the statistics provided by Statbotics are helpful, they are using only alliance-wide data and tend to be susceptible to bad match schedules and thus misrank teams. Hence many FRC teams also have scouts that are taking time-series based data *for individual robots during a match* on their phones with various touch inputs. Here is AEMBOT's, it's nice! https://github.com/AEMBOT/AEMScout. Another dashboard: https://www.chiefdelphi.com/t/curie-division-scouting-alliance/462271
