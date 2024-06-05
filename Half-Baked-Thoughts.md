@@ -1,3 +1,33 @@
+## Working on my own projects with more of my limited time
+
+
+What are you afraid of?
+
+
+### Inability to get normal programming job again
+* Or rejected for trying something different
+
+Antidote:
+* Talk with another few tech people/managers (Sankar, FI dude in AZ, Ellen?). Confirm that it's seen as a strength and not as a weakness
+
+### Losing interest
+Particularly with a number of employees, etc
+
+Antidote:
+* Deal with that when you get there! You haven't even taken the first step yet!
+* Take time off / work on a different project!
+
+### Lack of structure / collaborators
+* 
+
+### "Summer syndrome"
+* Motivation is high for about 2-3 weeks, then on the first few missteps I feel unable to get anything done. Malaise.
+
+###  Idea is not fun for other people
+What is the goal of these projects anyway? Profitability? Fun for me? Fun for others?
+
+https://mbuffett.com/posts/maintaining-motivation/
+
 ## FRC Scouting
 While the statistics provided by Statbotics are helpful, they are using only alliance-wide data and tend to be susceptible to bad match schedules and thus misrank teams. Hence many FRC teams also have scouts that are taking time-series based data *for individual robots during a match* on their phones with various touch inputs. Here is AEMBOT's, it's nice! https://github.com/AEMBOT/AEMScout. Another dashboard: https://www.chiefdelphi.com/t/curie-division-scouting-alliance/462271
 
