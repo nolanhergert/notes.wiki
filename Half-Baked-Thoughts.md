@@ -37,6 +37,9 @@ https://mbuffett.com/posts/maintaining-motivation/
 * More motivation, hopefully, they are my own projects. Don't have to convince myself to work on them. They fit in my head (for better or worse), and allow me to learn more varied stuff and more importantly, understand the tradeoffs to integrate them.
 * When *else* are you going to be able to work on your own projects?
 
+## Customer development ("Mom test")
+It's not about tricking potential sales leads, it's about transparently deciding if it's worth spending the next 5-10 years of your life working on one particular thing. *oof*
+
 # FRC Scouting
 While the statistics provided by Statbotics are helpful, they are using only alliance-wide data and tend to be susceptible to bad match schedules and thus misrank teams. Hence many FRC teams also have scouts that are taking time-series based data *for individual robots during a match* on their phones with various touch inputs. Here is AEMBOT's, it's nice! https://github.com/AEMBOT/AEMScout. Another dashboard: https://www.chiefdelphi.com/t/curie-division-scouting-alliance/462271
 
