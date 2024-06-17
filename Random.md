@@ -1,3 +1,12 @@
+## Tendonitis
+### Aunt Sarah call
+* 800mg at night, see if it improves it.
+* Avoid things that make it sore. Can ice it.
+* Tendonitis can come and go
+* For her, Pulling computer out of bag 6-10 times a day. For me, probably shaking water bottle for c02.
+* Could wear wrist compression around wrist. Kinesio tape.
+* Anything to keep it secure and give it support.
+
 ## Apple Continuous Curve
 https://hackernoon.com/apples-icons-have-that-shape-for-a-very-good-reason-720d4e7c8a14
 
