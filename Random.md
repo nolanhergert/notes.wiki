@@ -3,7 +3,8 @@
 * 800mg at night, see if it improves it.
 * Avoid things that make it sore. Can ice it.
 * Tendonitis can come and go
-* For her, Pulling computer out of bag 6-10 times a day. For me, probably shaking water bottle for c02.
+* For her, Pulling computer out of bag 6-10 times a day. For me, it's probably from shaking water bottles for c02, although I've been doing that for a while now...
+  * If needed, can do shaking with sawzall. https://www.youtube.com/watch?v=dbkTp_xzFWo&source_ve_path=MjM4NTE&feature=emb_title
 * Could wear wrist compression around wrist. Kinesio tape.
 * Anything to keep it secure and give it support.
 
