@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| CT scan | Jun 19 | $580.23 |
 | Oncology in person | Jan 27 | $163.69 |
 | Blood Work | Jan 27 | $31.82 |
 | Dermatology Cream | Dec 20 | $50 |
