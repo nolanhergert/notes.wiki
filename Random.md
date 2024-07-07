@@ -1,3 +1,8 @@
+## Ben Hencke Conversations
+He uses Shopify now. Relied on a fulfillment service before trying them out, and they disappointed by moving product, etc.
+
+Recommends tindie or equivalent to get started and test the market. 
+
 ## Tendonitis
 ### Aunt Sarah call
 * 800mg at night, see if it improves it.
