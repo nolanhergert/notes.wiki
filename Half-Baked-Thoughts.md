@@ -1,3 +1,15 @@
+# Better battery life / charging calculator
+Do a battery life calculator like you want it. Min voltage w/ max current. Different modes, include supercap/LIC. See if you can get Google to index it. Provide link to save/send result. 
+
+Charging time for hours of operation, etc. 
+
+List out different components, different states. 
+
+Battery calculator. 
+
+Allow some knobs/graphs. Brown out voltage/current. Useful stuff
+
+
 # Working on my own projects with more of my limited time
 
 ## "Downsides"
