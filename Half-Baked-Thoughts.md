@@ -1,5 +1,5 @@
 # Better battery life / charging calculator
-Do a battery life calculator like you want it. Min voltage w/ max current. Different modes, include supercap/LIC. See if you can get Google to index it. Provide link to save/send result. 
+Do a battery life calculator like you want it. Min voltage w/ max current. Different modes, include supercap/LIC (which is linear discharge, unlike battery). See if you can get Google to index it. Provide link to save/send result. 
 
 Charging time for hours of operation, etc. 
 
