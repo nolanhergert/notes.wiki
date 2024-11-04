@@ -1,3 +1,13 @@
+## Should I get a newer laptop?
+For:
+8 years newer, Newer bluetooth, wifi, cpu, double ram, double storage (and NVMe), several hours battery life, better resolution, graphics doesn't require driver, can use two monitors, better audio. $200 for 4-year-old T14.
+
+Against:
+  * Might need to buy a usb c switcher to use display
+  * Old one is still fine in general. Just can't use for video editing easily
+  * 
+
+
 ## Cheap uC
 PIC10f200, from https://www.youtube.com/watch?v=300HMv6gOs8
 
