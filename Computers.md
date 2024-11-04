@@ -1,6 +1,6 @@
 ## Should I get a newer laptop?
 For:
-8 years newer, better bluetooth and wifi, cpu, double ram, double storage (and NVMe), several hours battery life, better resolution (1080p), graphics doesn't require driver, can use two monitors, better audio. $200 for 4-year-old T14.
+8 years newer, better bluetooth and wifi, cpu, double ram, double storage (and NVMe), several hours battery life, better resolution (1080p), graphics doesn't require driver, can use two monitors, better audio, quiet fan. ~$200 for 4-year-old T14 from several sources.
 
   * Don't want to buy a 512GB sata ssd when I can get a small nvme one.
 
