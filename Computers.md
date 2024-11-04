@@ -4,7 +4,7 @@ For:
 
 Against:
   * Might need to buy a usb c switcher to use display. Can just switch it manually right now. Will it fit?
-  * Old one is still fine in general. Just can't use for video editing easily
+  * Old one is still fine in general. Just can't use for video editing easily, but not doing it in general.
   * 
 
 
