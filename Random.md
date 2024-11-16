@@ -681,7 +681,15 @@ For Geico safe driving app, reasons I wanted a different phone:
 Maybe don't need one after all.
 
 ## Music Listening Device
-I've found cheap earbuds from monoprice + ear muffs work quite well. Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?!
+I've found cheap earbuds from monoprice + ear muffs work quite well, assuming your device's audio driver is good. However, I *do* like having wireless headphones:
+  * Not reliant on laptop amplifier
+  * If you get good bluetooth hardware, calls are good. <Add link here>
+  * Audio jack, when worn out, won't disconnect easily during a call. 
+  * Won't surprisingly die on you, unlike current Bose headphones.
+
+If I do go this route, it's nice to have a more name brand one so you can buy replacement earmuffs easily.
+
+  * pair the Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?!
   * You can install equalizers for Windows and Android. See bottom of this article: https://www.soundguys.com/how-to-equalize-fine-tune-your-listening-experience-16410/
 
 However, it's nice to not have buds in your ear all day, and it's nice to have bluetooth. So thinking about a pair of headphones to try out. I like the Q30 because:
