@@ -682,8 +682,8 @@ Maybe don't need one after all.
 
 ## Music Listening Device
 I've found cheap earbuds from monoprice + ear muffs work quite well, assuming your device's audio driver is good. However, I *do* like having wireless headphones:
-  * Not reliant on laptop amplifier
-  * If you get good bluetooth hardware, calls are good. <Add link here>
+  * Not reliant on laptop amplifier being good/powerful
+  * If you get good bluetooth hardware that matches your computer capability (or a usb adapter), microphone in calls are good. https://www.daily.co/blog/why-bluetooth-audio-quality-suffers-in-video-calls/
   * Audio jack, when worn out, won't disconnect easily during a call. 
   * Won't surprisingly die on you, unlike current Bose headphones.
 
