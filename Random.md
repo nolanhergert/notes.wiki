@@ -1,3 +1,13 @@
+## Mosfets
+Great video... https://www.youtube.com/watch?v=AwRJsze_9m4
+Enhancement mode:
+  * N-channel, need Vgs > ~2V to allow current to flow from Source to Drain.
+  * P-channel...normally on? Isn't that depletion mode though?
+
+Need to protect from inrush current, in theory. In practice for small mosfet I don't think it's much of an issue on uc since it's so short in time. Worst-case use internal microcontroller resistors.
+
+What about backwards conduction? (body diode)
+
 ## Ben Hencke Conversations
 He uses Shopify now. Relied on a fulfillment service before trying them out, and they disappointed by moving product, etc.
 
