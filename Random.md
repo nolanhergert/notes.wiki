@@ -284,6 +284,9 @@ From this discussion on ch32v003fun from Larry: https://discord.com/channels/665
 
 The reason you need diodes is because the microcontroller power is off. Normally it can handle it if power is on and it's sleeping.
 
+![image](https://github.com/user-attachments/assets/70e645df-ba6b-420b-bb78-6579d0963f98)
+  * Not tested but works in theory for DIY control of LIC charging and button wakeup. Gets a bit hairy though.
+
 ### DIY
 Sometimes it makes sense! One less item on the BOM, but it's usually replaced by another item (a mosfet). Downside is you can't outsource the work (uc or peripherals have to stay on)
 
