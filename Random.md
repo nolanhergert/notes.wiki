@@ -3,6 +3,8 @@
 
 I suspect that it does help a little, but most people are not willing to put in the work to notice. Also as Kawhi said, other parts of the game are more important. Not sure if he and others are still using them. Might but fun to try out once.
 
+A review paper indicates it does help. "An early review of stroboscopic visual training: insights, challeng"
+
 
 
 ## Mosfets
