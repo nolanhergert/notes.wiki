@@ -1,3 +1,10 @@
+## LCD strobe glasses
+"Like strength training for your brain". Great history here: https://www.espn.com/nba/story/_/id/18002545/kawhi-leonard-strobe-light-training-nba
+
+I suspect that it does help a little, but most people are not willing to put in the work to notice. Also as Kawhi said, other parts of the game are more important. Not sure if he and others are still using them. Might but fun to try out once.
+
+
+
 ## Mosfets
 Great video... https://www.youtube.com/watch?v=AwRJsze_9m4
 Enhancement mode:
