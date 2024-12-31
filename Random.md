@@ -1,3 +1,10 @@
+## Blister tape
+I don't get blisters running in sandals, but I do get wear spots, consistently on my right foot.
+
+Recommendations, clear bandage tape (easy to get and cheap online). Leukotape P, maybe with a pre-treat of benzoin.
+
+https://www.reddit.com/r/Ultralight/comments/f93czw/blister_tape/
+
 ## LCD strobe glasses
 "Like strength training for your brain". Great history here: https://www.espn.com/nba/story/_/id/18002545/kawhi-leonard-strobe-light-training-nba
   * It's telling that Nike dropped their "Nike Vapor Strobe". https://www.youtube.com/watch?v=xM7i2OSUyFY
