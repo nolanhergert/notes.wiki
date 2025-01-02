@@ -1,3 +1,14 @@
+## Software USB on Microcontroller
+
+ch32v003usb is CNLohr's version. Has proper CRC checking, but only runs on ch32v003, which doesn't have great standby performance (6uA) or wake time (200us).
+
+Grainiuum is xobs version from Cortex M0+. Should work if I need it with a little tweaking. https://github.com/xobs/grainuum
+  * CCC talk: https://media.ccc.de/v/33c3-8031-no_usb_no_problem
+
+
+
+
+
 ## Blister tape
 I don't get blisters running in sandals, but I do get wear spots, consistently on my right foot.
 
