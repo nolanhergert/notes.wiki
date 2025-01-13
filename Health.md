@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| Blood work | Jan 11 2025 | $31.82 |
 | Blood work | Aug 8 | $31.82 |
 | Oncology | July 24 | $163.69 |
 | CT scan | Jun 19 | $580.23 |
