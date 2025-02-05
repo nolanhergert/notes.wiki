@@ -10,10 +10,6 @@ Against:
   * Old one is still fine in general. Just can't use for video editing easily, but not doing it in general.
   * 
 
-
-## Cheap uC
-PIC10f200, from https://www.youtube.com/watch?v=300HMv6gOs8
-
 ## Remote Keyboard
 If on Windows, use Mouse Without Borders
 
