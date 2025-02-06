@@ -10,6 +10,9 @@ Against:
   * Old one is still fine in general. Just can't use for video editing easily, but not doing it in general.
   * 
 
+## SMART Scan of Drive
+Ubuntu: Just use Disks GUI
+
 ## Remote Keyboard
 If on Windows, use Mouse Without Borders
 
