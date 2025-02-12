@@ -1,3 +1,11 @@
+## Backup
+
+Need to occasionally scan the drive to make sure a significant number of bits have not flipped.
+
+```
+sudo smartctl /dev/sdb1 --test=long
+``` 
+
 ## Software USB on Microcontroller
 
 ch32v003usb is CNLohr's version. Has proper CRC checking, but only runs on ch32v003, which doesn't have great standby performance (6uA) or wake time (200us).
