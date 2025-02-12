@@ -1,10 +1,12 @@
 ## Backup
 
-Need to occasionally scan the drive to make sure a significant number of bits have not flipped.
+Need to occasionally scan the drive to make sure a significant number of bits have not flipped. Can't see the drive very well in Ubuntu by default unless you have root :/
 
 ```
 sudo smartctl /dev/sdb1 --test=long
 ``` 
+
+Can't use Ubuntu Disks for scan unless you launch it as admin.
 
 ## Software USB on Microcontroller
 
