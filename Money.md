@@ -17,6 +17,11 @@
 
 Might be interesting to read Kochland and his own book Good Profit
 
+## Kelly Criterion
+More useful than you might think! For when you want to optimize long term outcomes with geometric returns.
+
+https://entropicthoughts.com/the-misunderstood-kelly-criterion
+
 ## Housing
 
 https://news.ycombinator.com/item?id=35043478, https://goodreason.substack.com/p/maybe-treating-housing-as-an-investment
