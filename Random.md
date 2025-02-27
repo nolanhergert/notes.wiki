@@ -624,9 +624,11 @@ Might need to change Wu to Wi. Different one year to the next.
 ### Windows 11
 ElevenClock works good.
 
-`WW{%W+1}.%w
+```
+WW{%W+1}.%w
 %#m/%#d
-%#I:%M %p`
+%#I:%M %p
+```
 
 ## 2022 First FRC Season
 Monkey bars FTW? Probably easiest to obtain RP. However, can get it through individual performance to top bar or by lifting two others to 2nd bar. Interesting. 
