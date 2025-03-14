@@ -310,6 +310,9 @@ I got a fomu from Tim Ansell, cool! He had some nice notes on using bit corrupti
 I remember watching a video on bluespec compiler. Is it really good? https://github.com/B-Lang-org/bsc
 
 ## Useful circuits
+### Micros
+Maybe look into MSPM0C* series? $.50 and I think has good enough DMA. However, only has 20 pins.
+
 ### Soft power on/off
 Momentary switch and microcontroller can both turn on power. However, doesn't allow you to use the switch as input while the uc is on.
 
@@ -320,6 +323,8 @@ The reason you need diodes is because the microcontroller power is off. Normally
 
 ![image](https://github.com/user-attachments/assets/70e645df-ba6b-420b-bb78-6579d0963f98)
   * Not tested but works in theory for DIY control of LIC charging and button wakeup. Gets a bit hairy though.
+  * Going with a more expensive microcontroller for now that has proper .5 uA sleep and shutdown current and wakeup from timer or NRST pin. Stephanie assures me it is much simpler, proper, and smaller.
+
 
 ### DIY
 Sometimes it makes sense! One less item on the BOM, but it's usually replaced by another item (a mosfet). Downside is you can't outsource the work (uc or peripherals have to stay on)
