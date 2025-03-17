@@ -310,8 +310,10 @@ I got a fomu from Tim Ansell, cool! He had some nice notes on using bit corrupti
 I remember watching a video on bluespec compiler. Is it really good? https://github.com/B-Lang-org/bsc
 
 ## Useful circuits
-### Micros
+### Microcontrollers
 Maybe look into MSPM0C* series? $.50 and I think has good enough DMA. However, only has 20 pins.
+
+CH572 looks interesting too. No real ADC, but 10X on a bunch of other specs for only $.10. And 10X less standby power draw! (500 nA ish)
 
 ### Soft power on/off
 Momentary switch and microcontroller can both turn on power. However, doesn't allow you to use the switch as input while the uc is on.
