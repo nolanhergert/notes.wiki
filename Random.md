@@ -5,6 +5,9 @@ From https://github.com/rust-embedded/cargo-binutils
 cargo objdump --bin blinky -- --disassemble > out.txt
 ```
 
+### Scheduler
+Embassy is like 20K, whereas lilos is 2K (and still goes to sleep, and is readable, etc). Lemme try lilos for now...
+
 ## Backup
 
 Need to occasionally scan the drive to make sure a significant number of bits have not flipped. Can't see the drive very well in Ubuntu by default unless you have root :/
