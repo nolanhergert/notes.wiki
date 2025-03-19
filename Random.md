@@ -5,7 +5,7 @@ From https://github.com/rust-embedded/cargo-binutils
 cargo objdump --release -- --disassemble > out.txt
 ```
 
-https://github.com/knurling-rs has various good tools. Has good tutorial series on testing documenting "pure" tests, mocked test, Hardware-In-The-Loop tests, and more! https://ferrous-systems.com/blog/tags/embedded-rust-testing/
+https://github.com/knurling-rs has various good tools, including recommended project builder. Has good tutorial series on testing documenting "pure" tests, mocked test, Hardware-In-The-Loop tests, and more! https://ferrous-systems.com/blog/tags/embedded-rust-testing/
 ### Scheduler
 Embassy is like 20K, whereas lilos is 2K (and still goes to sleep, and is readable, etc). Lemme try lilos for now...
 
