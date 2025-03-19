@@ -1,3 +1,10 @@
+## Rust
+
+From https://github.com/rust-embedded/cargo-binutils
+```
+cargo objdump --bin blinky -- --disassemble > out.txt
+```
+
 ## Backup
 
 Need to occasionally scan the drive to make sure a significant number of bits have not flipped. Can't see the drive very well in Ubuntu by default unless you have root :/
