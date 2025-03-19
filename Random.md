@@ -2,7 +2,7 @@
 
 From https://github.com/rust-embedded/cargo-binutils
 ```
-cargo objdump --bin blinky -- --disassemble > out.txt
+cargo objdump --release -- --disassemble > out.txt
 ```
 
 ### Scheduler
