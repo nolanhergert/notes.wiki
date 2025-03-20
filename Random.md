@@ -3,6 +3,7 @@
 From https://github.com/rust-embedded/cargo-binutils
 ```
 cargo objdump --release -- --disassemble > out.txt
+cargo size --release -- -A -x
 ```
 
 https://github.com/knurling-rs has various good tools, including recommended project builder. Has good tutorial series on testing documenting "pure" tests, mocked test, Hardware-In-The-Loop tests, and more! https://ferrous-systems.com/blog/tags/embedded-rust-testing/
