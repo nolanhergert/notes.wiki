@@ -15,6 +15,9 @@ Embassy is like 20K, whereas lilos is 2K (and still goes to sleep, and is readab
 ### Embedded Examples
 cbiffle: https://github.com/cbiffle/keypad-go-firmware and https://github.com/cbiffle/soundlaser-rs
 
+### Cool Stuff
+Generate a lookup table for a complicated math formula (that would be expensive to compute on-microprocessor) at compile-time! https://play.rust-lang.org/?version=stable&mode=release&edition=2024&gist=5520712bd24171a7e5c5d8cfe43b7e85
+
 ## Backup
 
 Need to occasionally scan the drive to make sure a significant number of bits have not flipped. Can't see the drive very well in Ubuntu by default unless you have root :/
