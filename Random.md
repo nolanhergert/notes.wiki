@@ -1,3 +1,18 @@
+## Fulfillment
+Bao N (designer of USB PD power supply) recommended Elecrow.
+
+Crowd supply was very slow, understaffed right now
+
+To assemble in the US, face double tariffs right now.
+
+Fulfillment to Europe sucks. Certification for Europe sucks.
+
+This company will do design, manufacturing, and fulfillment too. Per item cost
+
+Crowd supply keeps mailing list private too. 
+
+He recommended acquiring to your website, then sending to crowd supply if needed.
+
 ## Rust
 
 From https://github.com/rust-embedded/cargo-binutils and [cargo bloat](https://github.com/RazrFalcon/cargo-bloat)
