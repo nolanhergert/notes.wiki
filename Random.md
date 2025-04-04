@@ -1,3 +1,24 @@
+## Sales
+I had an interesting dream last night. I was with two other <young> people and was tasked with selling a $100/year service that somehow gave you 1% more back on your credit card purchases. Weird idea, I know.
+
+Anyways, our first place to visit to pitch the offer was Opulo, where we asked to talk to the CEO, Steven Hawes (also, an odd choice). Here is roughly how the conversation went.
+
+```
+Us: How much credit card spend do you have per year?
+Them: Ummmm, like $40000?
+Us: Oh, that's great, we have this service ....
+Them: Umm, how does this service work? Who do we talk with for any issues?
+Us: Ummm, not sure.
+Them: Quickly getting frustrated.
+Me: <Sensing we are not appropriately prepared, trying to quickly exit the room to not to waste their time further>
+```
+
+### My lessons:
+  * You should know every potential customer's questions and be prepared. Otherwise, you are not efficiently using their time. It doesn't feel like a white-glove service
+  * Figure out the value that your customer cares about. Let's say in this case, it's money back / hassle. In this case, they are spending $100 just to get $400 back. No business with this amount of spend is going to go through this 3rd party hassle to save $300, in my opinion. Don't waste their time!
+  * Don't bury the lede! Show your customer that you've researched them and are worth seriously considering if you genuinely feel you have a product that can help them!
+
+
 ## Fulfillment
 Bao N (designer of USB PD power supply) recommended Elecrow.
 
@@ -12,6 +33,11 @@ This company will do design, manufacturing, and fulfillment too. Per item cost
 Crowd supply keeps mailing list private too. 
 
 He recommended acquiring to your website, then sending to crowd supply if needed.
+
+#@# Ben Hencke Conversations
+He uses Shopify now. Relied on a fulfillment service before trying them out, and they disappointed by moving product, etc.
+
+Recommends tindie or equivalent to get started and test the market. 
 
 ## Rust
 
@@ -77,10 +103,6 @@ Need to protect from inrush current, in theory. In practice for small mosfet I d
 
 What about backwards conduction? (body diode)
 
-## Ben Hencke Conversations
-He uses Shopify now. Relied on a fulfillment service before trying them out, and they disappointed by moving product, etc.
-
-Recommends tindie or equivalent to get started and test the market. 
 
 ## Tendonitis
 ### Aunt Sarah call
