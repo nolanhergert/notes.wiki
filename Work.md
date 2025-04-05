@@ -43,6 +43,8 @@ From: https://news.ycombinator.com/item?id=29320078
 
 
 ## OOO
+### 2025
+4 days off for Oregon City competition + PNW championships
 ### 2024
 6 total days off for Texas trip. 2 days for Yakima trip. 1 day for each of Clackamas Academy and Wilsonville. 2 days for PNW champs.
 
