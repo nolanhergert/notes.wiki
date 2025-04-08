@@ -800,13 +800,15 @@ Maybe don't need one after all.
 I've found cheap earbuds from monoprice + ear muffs work quite well, assuming your device's audio driver is good. However, I *do* like having wireless headphones:
   * Not reliant on laptop amplifier being good/powerful
   * If you get good bluetooth hardware that matches your computer capability (or a usb adapter), microphone in calls are good. https://www.daily.co/blog/why-bluetooth-audio-quality-suffers-in-video-calls/
+    * Modern implementation of bluetooth with LC3 codec allows this feature (presumably without licensing fees)
   * Audio jack, when worn out, won't disconnect easily during a call. 
   * Won't surprisingly die on you, unlike current Bose headphones.
 
-If I do go this route, it's nice to have a more name brand one so you can buy replacement earmuffs easily.
-
-  * pair the Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?!
-  * You can install equalizers for Windows and Android. See bottom of this article: https://www.soundguys.com/how-to-equalize-fine-tune-your-listening-experience-16410/
+If I do go this route, it's nice to have:
+  * A more name brand one so you can buy replacement earmuffs easily.
+  * Noise cancelling / muffing. Don't want to switch to another device to get noise cancellation. Although it's nice sometimes to *not* have noise cancellation too (has a hiss)
+  * Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?!
+    * You can install equalizers for Windows and Android. See bottom of this article: https://www.soundguys.com/how-to-equalize-fine-tune-your-listening-experience-16410/
 
 However, it's nice to not have buds in your ear all day, and it's nice to have bluetooth. So thinking about a pair of headphones to try out. I like the Q30 because:
   * I tried a bunch at Best Buy. Could tell equalizer differences, but not any real fidelity differences (although most were muffled, probably from overuse at the store?) 90% were comfortable, it's just some were 5X the price of others!
