@@ -820,6 +820,11 @@ However, it's nice to not have buds in your ear all day, and it's nice to have b
   * Good reviews on things, including ANC.
   * Only $80. Just get at Best Buy so it's local and easy to return.
   * Just try one and return it if not liking it much.
+
+### Bose 700 UC
+Despite having a USB dongle, it's still not that great microphone quality on a call. :(
+https://www.reddit.com/r/bose/comments/ju1mhz/experience_with_bose_700_uc_with_ms_teams_usb/
+
 ### HS70 Gaming Headset
 Great mic. Over usb it's 44.1Khz, but on bluetooth it's limited to 16Khz >.<. Also if your USB C cable is at all loose, then a little bump can sever your headset call. Haha. >.<
 
