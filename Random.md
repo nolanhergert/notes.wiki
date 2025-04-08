@@ -806,6 +806,8 @@ I've found cheap earbuds from monoprice + ear muffs work quite well, assuming yo
 
 If I do go this route, it's nice to have:
   * A more name brand one so you can buy replacement earmuffs easily.
+  * Make sure they fit your ears comfortably over time (try them on)
+  * Nice sound quality. Probably better to buy a used nice one rather than cheap new one
   * Noise cancelling / muffing. Don't want to switch to another device to get noise cancellation. Although it's nice sometimes to *not* have noise cancellation too (has a hiss)
   * Just need to tweak the equalizer a bit sometimes, which is hard to do if your laptop doesn't support it?!
     * You can install equalizers for Windows and Android. See bottom of this article: https://www.soundguys.com/how-to-equalize-fine-tune-your-listening-experience-16410/
