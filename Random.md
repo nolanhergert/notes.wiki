@@ -34,7 +34,7 @@ Crowd supply keeps mailing list private too.
 
 He recommended acquiring to your website, then sending to crowd supply if needed.
 
-#@# Ben Hencke Conversations
+## Ben Hencke Conversations
 He uses Shopify now. Relied on a fulfillment service before trying them out, and they disappointed by moving product, etc.
 
 Recommends tindie or equivalent to get started and test the market. 
@@ -58,6 +58,9 @@ cbiffle: https://github.com/cbiffle/keypad-go-firmware and https://github.com/cb
 
 ### Cool Stuff
 Generate a lookup table for a complicated math formula (that would be expensive to compute on-microprocessor) at compile-time! https://play.rust-lang.org/?version=stable&mode=release&edition=2024&gist=5520712bd24171a7e5c5d8cfe43b7e85
+
+Deterministic scheduler stuff: Amazon paper: https://queue.acm.org/detail.cfm?id=3712057. They wrote Turmoil and Shuttle. 
+  * Another article that goes even more into depth: https://s2.dev/blog/dst
 
 ## Backup
 
