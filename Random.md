@@ -19,6 +19,8 @@ Me: <Sensing we are not appropriately prepared, trying to quickly exit the room 
   * Don't bury the lede! Show your customer that you've researched them and are worth seriously considering if you genuinely feel you have a product that can help them!
 
 
+SPIN selling is a nice book too. "3 books to read after the mom test" https://www.youtube.com/watch?v=7Jqkft8O1lY
+
 ## Fulfillment
 Bao N (designer of USB PD power supply) recommended Elecrow.
 
@@ -28,7 +30,7 @@ To assemble in the US, face double tariffs right now.
 
 Fulfillment to Europe sucks. Certification for Europe sucks.
 
-This company will do design, manufacturing, and fulfillment too. Per item cost
+This company will do design, manufacturing, certification, and fulfillment too. Per item cost various, but I am seeing 5%.
 
 Crowd supply keeps mailing list private too. 
 
