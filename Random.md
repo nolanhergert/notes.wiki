@@ -48,6 +48,8 @@ He uses Shopify now. Relied on a fulfillment service before trying them out, and
 Recommends tindie or equivalent to get started and test the market. 
 
 ## Rust
+For me, I like it as for embedded stuff, I get a whole lot of things for free that would be somewhat of a pain in C. Build system, compiler, python-like nice syntax and structures, unit testing and mocking, dependency management, compile-time safety, scheduler (in lilos), etc.
+
 
 From https://github.com/rust-embedded/cargo-binutils and [cargo bloat](https://github.com/RazrFalcon/cargo-bloat)
 ```
