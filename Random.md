@@ -1,3 +1,9 @@
+## Warranty
+Jumperless no questions asked nice warranty. Helps if you charge a reasonable amount to provide this.
+
+![image](https://github.com/user-attachments/assets/c47b2259-d49b-4cfd-ab08-bf5ffc783233)
+
+
 ## Sales
 I had an interesting dream last night. I was with two other <young> people and was tasked with selling a $100/year service that somehow gave you 1% more back on your credit card purchases. Weird idea, I know.
 
