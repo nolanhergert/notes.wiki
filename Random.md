@@ -1,5 +1,7 @@
 ## Kicad
-^ Shortcut ^ Meaning ^
+
+| Shortcut | Meaning |
+| ------------- | ------------- |
 | V | Flip to other side of board, when routing it adds a via |
 
 ## Warranty
