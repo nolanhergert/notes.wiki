@@ -1,3 +1,7 @@
+## Kicad
+
+Via with Ctrl-Shift-V by default? It's really clunky, have to break out of routing flow.
+
 ## Warranty
 Jumperless no questions asked nice warranty. Helps if you charge a reasonable amount to provide this.
 
