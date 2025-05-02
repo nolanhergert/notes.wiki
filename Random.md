@@ -713,7 +713,7 @@ WW{%W+1}.%w
 %#I:%M %p
 ```
 
-Good debloat tool: https://christitustech.github.io/winutil/
+Good debloat tool: https://christitustech.github.io/winutil/. Alternate: https://github.com/Raphire/Win11Debloat
 
 ## 2022 First FRC Season
 Monkey bars FTW? Probably easiest to obtain RP. However, can get it through individual performance to top bar or by lifting two others to 2nd bar. Interesting. 
