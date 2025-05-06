@@ -3,12 +3,13 @@ For:
 8 years newer, better bluetooth and wifi, cpu, double ram, double storage (and NVMe), several hours battery life, better resolution (1080p), graphics doesn't require driver, can use two monitors, better audio, quiet fan. ~$200 for 4-year-old T14 from several sources, same as my current work laptop.
 
 ### Old laptop
-  * Don't want to buy a 512GB sata ssd when I can get a small nvme one.
+  * Don't want to buy a 512GB sata ssd when I can get a better performance small nvme one.
 
 Against:
   * Might need to buy a usb c switcher to use display. Can just switch it manually right now. Will it fit?
   * Old one is still fine in general. Just can't use for video editing easily, but not doing it in general.
-  * 
+
+Try out Chrome OS Flex? It seems like you can do normal ubuntu stuff like VSCode, etc. https://gist.github.com/JohnScience/12a28cb57c0c6e791ba3741dceeef584
 
 ## SMART Scan of Drive
 Ubuntu: Just use Disks GUI
