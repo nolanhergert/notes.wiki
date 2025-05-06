@@ -77,6 +77,7 @@ Generate a lookup table for a complicated math formula (that would be expensive 
 
 Deterministic scheduler stuff: Amazon paper: https://queue.acm.org/detail.cfm?id=3712057. They wrote Turmoil and Shuttle. 
   * Another article that goes even more into depth: https://s2.dev/blog/dst
+  * Miri is another option for testing "unsafe" code blocks in rust
 
 ## Backup
 
