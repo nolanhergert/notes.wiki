@@ -6,6 +6,10 @@ I want to do stuff that matters. That a number of people will use. No first worl
 I'm leaning towards revolutionary changes and not incremental changes. Although I realize I might not like it after all (stressful like robotics, except all the time)
 
 Do I need to invent the algorithms? No, although I'm not above/below doing it either.
+
+### Inspiring Articles
+  * https://successfulsoftware.net/2013/11/06/lifestyle-programming/ (seating arrangement software lifestyle business guy)
+  * Occasionally asked questions of new saleae logic: https://www.logicmso.com/ (very honest, reasonable, inform the customer to make a good decision, etc)
 ### Questions for 3D Printing innovation guy
 Am I going to enjoy the startup-y innovation kind of life? It probably won't pay the bills!
   * I probably would get satisfaction from more directly impacting the lives of people through an invention and lots of hard work and learning.
