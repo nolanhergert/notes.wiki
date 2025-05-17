@@ -465,7 +465,12 @@ You sorta-cold emailed 15 people and none of them got back to you? That's normal
 
 
 ## Microcontrollers
+
+
 Cheap new good one is apparently CH32V003? and siblings
+  * One downside is not good low power mode (6uA) and high wake time (~500us?). And it's moderately difficult to use an external fet with a button as a shutoff.
+
+For headlight blocker, for that reason for prototype, working with STM32G031G8U6 for now. It's $1, QFN, and has great documentation and low power (~15nA total shutdown with button on reset pin). If I need USB, that's STM32G0B*, which is around $5-10 for QFN. Or...the fancy cheap new CH570 that isn't documented very well right now. $.20 or something crazy.
 
 There is also the cheap STC8 series? Knockoff of STM. https://www.eevblog.com/forum/microcontrollers/stm8s-versus-ch32v003-price-war/msg5169255/?PHPSESSID=9agi2bod1d786sq06n0qjg1m3c#msg5169255
 
