@@ -33,7 +33,9 @@ Me: <Sensing we are not appropriately prepared, trying to quickly exit the room 
 
 SPIN selling is a nice book too. "3 books to read after the mom test" https://www.youtube.com/watch?v=7Jqkft8O1lY
 
-You want a professional looking website, not a hobbyist looking one. https://www.joulescope.com/
+You want a professional looking website, not a hobbyist looking one.
+  * https://www.joulescope.com/
+  * https://skugga.com/
 
 ## Fulfillment
 Bao N (designer of USB PD power supply) recommended Elecrow.
