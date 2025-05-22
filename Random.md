@@ -1013,7 +1013,9 @@ Made to stick / memorable practice ideas
 ## Small current measurement (power profiler)
 Useful for small electronics projects.
 
-The devices out there are accurate and <$100. ST has two, as well as Nordic. However, I'm not quite there right now, as I have an oscilloscope and some resistors, and that sorta works for now (for inaccurate relative measurements)
+The devices out there are accurate and <$100. ST has two, as well as Nordic. 
+
+However, I'm not quite there right now, as I have an oscilloscope and some resistors, and that sorta works for now (for inaccurate relative measurements). While I probably need to deal with burden voltage, I can reference the lower current draw values using known values (like a 1 megaohm resistor or the known sleep current draw of a part)
 
   * Needs to be scriptable
   * Works up to 3.7V
