@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | V | Flip to other side of board, when routing it adds a via |
 
-## Box making
+## Boxes
 Jumperless guy recommends. $1.30 for his boxes!!
 
 Yeah it's [Zhibang Packaging](https://www.zhibangpackaging.com/) and the person I talk to is Alanna Peng
