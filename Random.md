@@ -137,12 +137,12 @@ What about backwards conduction? (body diode)
 ## Apple Continuous Curve
 https://hackernoon.com/apples-icons-have-that-shape-for-a-very-good-reason-720d4e7c8a14
 
-
-
 ## Waterproofing Electronics
 Great list of methods evaluated here: https://thecavepearlproject.org/2023/03/17/waterproofing-your-electronics-project/
   * They recommend clear heat shrink with clear epoxy underneath. Both are clear to see failures on the way.
   * Hot glue works for about a year, when the glue tends to pull away from board and not be as waterproof. Still shock proof though.
+
+
 
 ## Electronics Design Extra Checklist
   * One from PSU professor at Crowd Supply talk a while back
@@ -1006,6 +1006,10 @@ DVD
 
 
 Made to stick / memorable practice ideas
+## Small current measurement
+Useful for small electronics projects.
+
+The devices out there are accurate and <$100. ST has two, as well as Nordic. However, I'm not quite there right now, as I have an oscilloscope and some resistors, and that sorta works for now (for inaccurate relative measurements)
 
 ## Electronics Torture Chamber
 Had a great conversation with someone from Axiom electronics on this.
