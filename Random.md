@@ -145,7 +145,7 @@ Great list of methods evaluated here: https://thecavepearlproject.org/2023/03/17
 
 
 ## Electronics Design Extra Checklist
-  * One from PSU professor at Crowd Supply talk a while back
+  * One from PSU professor at Crowd Supply talk a while back: https://www.youtube.com/watch?v=IzCu3o_vGgo
     * Alternative one: https://github.com/grosdode/PCB-design/blob/main/PCB_Checklist/pcb_checklist.md
   * Allow >10 seconds after power on before sleeping to reprogram CPU. Can implement using a bit that is maintained by RAM in deep sleep and cleared with power cycle. Or a pad/button on PCB that overrides sleeping.
   * Lots more stuff...
@@ -1006,10 +1006,23 @@ DVD
 
 
 Made to stick / memorable practice ideas
-## Small current measurement
+## Small current measurement (power profiler)
 Useful for small electronics projects.
 
 The devices out there are accurate and <$100. ST has two, as well as Nordic. However, I'm not quite there right now, as I have an oscilloscope and some resistors, and that sorta works for now (for inaccurate relative measurements)
+
+  * Needs to be scriptable
+  * Works up to 3.7V
+  * Up to .5A, ideally more
+  
+
+I think I would prefer the STLINK-V3PWR, but not entirely sure why. Kind of like a programmable power supply. Has good current range. Has scripting support.
+  * Allows programmer / debugger at same time if desired.
+  * Good overview doc: https://www.st.com/resource/en/application_note/an5999-how-to-use-stlinkv3pwr-to-monitor-power-consumption-on-stm32-mcus-stmicroelectronics.pdf, says to use other doc for serial interface. https://www.st.com/resource/en/user_manual/um2269-getting-started-with-powershield-firmware-stmicroelectronics.pdf (even though this doc says only support for their not as nice board).
+  * The only complaint from eevblog forum (https://www.eevblog.com/forum/microcontrollers/stlink-v3-pwr/) was that the debugger cable was not .1" header compatible, but likely can buy an adapter board or bodge it. https://www.dalbert.net/stlink-v3-pwr/
+
+### PPK 2
+Nordic's power profiler. It is scriptable, seems to have much of the same features, etc.
 
 ## Electronics Torture Chamber
 Had a great conversation with someone from Axiom electronics on this.
