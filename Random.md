@@ -162,6 +162,7 @@ Great list of methods evaluated here: https://thecavepearlproject.org/2023/03/17
   * One from PSU professor at Crowd Supply talk a while back: https://www.youtube.com/watch?v=IzCu3o_vGgo
     * Alternative one: https://github.com/grosdode/PCB-design/blob/main/PCB_Checklist/pcb_checklist.md
   * Allow >10 seconds after power on before sleeping to reprogram CPU. Can implement using a bit that is maintained by RAM in deep sleep and cleared with power cycle. Or a pad/button on PCB that overrides sleeping.
+  * Make sure it passes JLCDFM? Some of the cnlohr crowd recommend it over kicad.
   * Lots more stuff...
   * Designing Electronics That Work. Free PDF of older version, but there's a new version coming out.
     * Also maybe Circuit Designers Handbook, recommended for *production* optimizations. Probably not there yet.
