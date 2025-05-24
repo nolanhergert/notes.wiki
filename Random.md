@@ -1040,6 +1040,9 @@ I think I would prefer the STLINK-V3PWR, but not entirely sure why. Kind of like
 ### PPK 2
 Nordic's power profiler. It is scriptable, seems to have much of the same features, etc.
 
+### IOT Power CC
+Cheap ($10), but apparently deprecated. https://spotpear.com/index/product/detail/id/1293.html. Maybe no scripting? Only 10Khz, and only three resistors.
+
 ## Electronics Torture Chamber
 Had a great conversation with someone from Axiom electronics on this.
 
