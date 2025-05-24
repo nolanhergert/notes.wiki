@@ -74,7 +74,9 @@ From https://github.com/rust-embedded/cargo-binutils and [cargo bloat](https://g
 cargo objdump --release -- --disassemble > out.txt
 cargo size --release -- -A -x
 
-cargo bloat --release -n 10
+cargo bloat --release
+
+cargo run   # Programs to chip and starts gdb, see https://docs.rust-embedded.org/book/start/hardware.html and openocd.gdb
 ```
 
 https://github.com/knurling-rs has various good tools, including recommended project builder. Has good tutorial series on testing documenting "pure" tests, mocked test, Hardware-In-The-Loop tests, and more! https://ferrous-systems.com/blog/tags/embedded-rust-testing/
