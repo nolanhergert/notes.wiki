@@ -7,9 +7,13 @@ I'm leaning towards revolutionary changes and not incremental changes. Although 
 
 Do I need to invent the algorithms? No, although I'm not above/below doing it either.
 
-### Inspiring Articles
+### How I'd like to work
+  * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
+    * Remove yourself from emails/threads, somehow outlook doesn't support that still
   * https://successfulsoftware.net/2013/11/06/lifestyle-programming/ (seating arrangement software lifestyle business guy)
+    * Flexible schedule, can work anywhere in the world, new things, support real users.
   * Occasionally asked questions of new saleae logic: https://www.logicmso.com/ (very honest, reasonable, inform the customer to make a good decision, etc)
+  
 ### Questions for 3D Printing innovation guy
 Am I going to enjoy the startup-y innovation kind of life? It probably won't pay the bills!
   * I probably would get satisfaction from more directly impacting the lives of people through an invention and lots of hard work and learning.
