@@ -71,7 +71,7 @@ For me, I like it as for embedded stuff, I get a whole lot of things for free th
 
 From https://github.com/rust-embedded/cargo-binutils and [cargo bloat](https://github.com/RazrFalcon/cargo-bloat)
 ```
-cargo objdump --release -- --disassemble > out.txt
+cargo objdump --release -- --disassemble --source > out.txt
 cargo size --release -- -A -x
 
 cargo bloat --release
