@@ -75,6 +75,9 @@ cargo objdump --release -- --disassemble --source > out.txt
 cargo size --release -- -A -x
 
 cargo bloat --release
+
+# Not sure how useulf this will be yet
+# If you *do* exceed your stack size, it will help point the finger at where
 cargo call-stack --bin your_binary
 
 cargo run   # Programs to chip and starts gdb, see https://docs.rust-embedded.org/book/start/hardware.html and openocd.gdb
