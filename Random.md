@@ -75,6 +75,7 @@ cargo objdump --release -- --disassemble --source > out.txt
 cargo size --release -- -A -x
 
 cargo bloat --release
+cargo call-stack --bin your_binary
 
 cargo run   # Programs to chip and starts gdb, see https://docs.rust-embedded.org/book/start/hardware.html and openocd.gdb
 ```
