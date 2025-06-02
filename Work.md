@@ -10,8 +10,8 @@ Do I need to invent the algorithms? No, although I'm not above/below doing it ei
 ### How I'd like to work
   * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
     * Remove yourself from emails/threads, somehow outlook doesn't support that still
-  * https://successfulsoftware.net/2013/11/06/lifestyle-programming/ (seating arrangement software lifestyle business guy)
-    * Flexible schedule, can work anywhere in the world, new things, support real users.
+  * Lifestyle business: https://successfulsoftware.net/2013/11/06/lifestyle-programming/ (seating arrangement software lifestyle business guy)
+    * Flexible schedule, can work anywhere in the world, new things, support real users. Being an engineer inside big blue is pretty impersonal from a customer perspective, but there are other big benefits to it too.
   * Occasionally asked questions of new saleae logic: https://www.logicmso.com/ (very honest, reasonable, inform the customer to make a good decision, etc)
   
 ### Questions for 3D Printing innovation guy
