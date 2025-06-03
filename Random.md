@@ -80,7 +80,9 @@ cargo bloat --release
 # If you *do* exceed your stack size, it will help point the finger at where
 cargo call-stack --bin your_binary
 
-cargo run   # Programs to chip and starts gdb, see https://docs.rust-embedded.org/book/start/hardware.html and openocd.gdb
+#cargo run   # Programs to chip and starts gdb, see https://docs.rust-embedded.org/book/start/hardware.html and openocd.gdb
+
+cargo embed --release # A bit more ergonomic
 ```
 
 https://github.com/knurling-rs has various good tools, including recommended project builder. Has good tutorial series on testing documenting "pure" tests, mocked test, Hardware-In-The-Loop tests, and more! https://ferrous-systems.com/blog/tags/embedded-rust-testing/
