@@ -5,7 +5,7 @@ I want to do stuff that matters. That a number of people will use. No first worl
 
 I'm leaning towards revolutionary changes and not incremental changes. Although I realize I might not like it after all (stressful like robotics, except all the time)
 
-Do I need to invent the algorithms? No, although I'm not above/below doing it either.
+Do I need to be on the cutting edge doing academically interesting / "hard" work? No, although I'm not above/below doing it either.
 
 ### How I'd like to work
   * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
