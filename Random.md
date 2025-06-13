@@ -1,3 +1,6 @@
+## Label printers
+Zebra printers have good enough self peel label printers. Can be convenient!
+
 ## Kicad
 
 | Shortcut | Meaning |
