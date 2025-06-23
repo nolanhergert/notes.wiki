@@ -20,6 +20,9 @@ Jumperless no questions asked nice warranty. Helps if you charge a reasonable am
 
 ![image](https://github.com/user-attachments/assets/c47b2259-d49b-4cfd-ab08-bf5ffc783233)
 
+![image](https://github.com/user-attachments/assets/1e910e74-bdac-45c8-bbbf-aa3e0b62c917)
+
+
 
 ## Sales
 I had an interesting dream last night. I was with two other <young> people and was tasked with selling a $100/year service that somehow gave you 1% more back on your credit card purchases. Weird idea, I know.
