@@ -35,7 +35,7 @@ Them: Ummmm, like $40000?
 Us: Oh, that's great, we have this service ....
 Them: Umm, how does this service work? Who do we talk with for any issues?
 Us: Ummm, not sure.
-Them: Quickly getting frustrated.
+Them: Quickly getting annoyed.
 Me: <Sensing we are not appropriately prepared, trying to quickly exit the room to not to waste their time further>
 ```
 
