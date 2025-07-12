@@ -1,3 +1,6 @@
+## CRM and ERP
+Dolibarr comes recommended as an open source solution. Seems good enough.
+
 ## Label printers
 Zebra printers have good enough self peel label printers. Can be convenient!
 
