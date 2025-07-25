@@ -22,6 +22,7 @@ More useful than you might think! For when you want to optimize long term outcom
 
 https://entropicthoughts.com/the-misunderstood-kelly-criterion
 ## Intro philosophy
+<response to forum message>
 
 I assume you are talking about picking individual stocks, just with a sprinkling of modern AI magic dust on top of it. I (and many others here) are in the camp that there is no "free lunch" service out there that will multiply your money 10X in a year, for example, because a) that's surprisingly hard to do and b) that would be worth a *lot* of money and they don't have an incentive to reveal that information!
 
