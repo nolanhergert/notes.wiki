@@ -21,7 +21,21 @@ Might be interesting to read Kochland and his own book Good Profit
 More useful than you might think! For when you want to optimize long term outcomes with geometric returns.
 
 https://entropicthoughts.com/the-misunderstood-kelly-criterion
+## Intro philosophy
 
+I assume you are talking about picking individual stocks, just with a sprinkling of modern AI magic dust on top of it. I (and many others here) are in the camp that there is no "free lunch" service out there that will multiply your money 10X in a year, for example, because a) that's surprisingly hard to do and b) that would be worth a *lot* of money and they don't have an incentive to reveal that information!
+
+One intuitive principle that I've found helpful is that the current price of a stock reflects the equilibrium (or "best guess") of all buyers and sellers in the market, regardless of how they arrived at their decision (fundamentals, market manipulation, technical analysis, or AI). If it was too low, there would be net buying occurring, and vice-versa. What makes you confident that you know better than those other actively-trading market participants? Simply deferring to an AI bot or newsletter guru that you paid $50/mo or worse, .5-2% of your portfolio value for is not a guarantee, like I mentioned above. What is their *real* track record, not just their wins, and what confidence do you have that they will persist in the future?
+
+I like the idea of continuing to buy the best guess of the market every paycheck, because I don't particularly enjoy doing market analysis and would rather spend my time doing other things where I can more easily add value. This is the essence of following a passive market-cap-weighted low-cost index investing strategy, which comes with a host of other benefits too. It turns out to consistently outperform active investing options (that benchmark to the same index) over the long run as well, because of management fees and the losses from needing to trade with other active participants in the market.
+
+Hope this helps!
+
+EDIT:
+
+Of course there are people that *do* enjoy putting in the work and can find "alpha" (Yedu Jathavedan comes to mind, who founded a stock investing club here a while back), but my point was more that you don't *have* to go this route. You can get most of the benefit with minimal time invested. Even Warren Buffett agrees most people should go the route of a index investing. A good intro on the Bogleheads wiki: https://www.bogleheads.org/wiki/Bogleheads%C2%AE_investment_philosophy
+
+If you do want to go the active investing route (as your question hints at on second reading), I don't have any stock screeners or equivalent to recommend for you, sorry.
 ## Housing
 
 https://news.ycombinator.com/item?id=35043478, https://goodreason.substack.com/p/maybe-treating-housing-as-an-investment
