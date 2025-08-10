@@ -809,6 +809,10 @@ Ohh, man...does anyone else want to do one of these .if someone is feeling artsy
 Diffuses LEDs (I think side lit or maybe backwards lit, not sure) with hot glue on back and substrate. https://youtu.be/rE-X1XRsXYE?t=109
   * Hackaday on that one: https://hackaday.io/project/165320/components
   * His defcon talk: https://www.youtube.com/watch?v=Sbkvza8cKQE
+### USB C
+Cool project that uses USB C edge connection (with pcb, no parts needed) and runs some fluid simulation. CNLohr's design uses .6mm PCB and ENIG, not sure what this guy is using. ENIG doesn't have enough gold plating to last a long time (compared to normal connectors), but I'm curious how long it lasts. Easy enough to throw on a board at some point. 
+
+https://github.com/Nicholas-L-Johnson/flip-card/blob/main/README.md
 
 ## 3d Printed Strength vs Injection Molded
 Effects of Printing Parameters on the Fatigue Behaviour of 3D-Printed ABS under Dynamic Thermo-Mechanical Loa ....
