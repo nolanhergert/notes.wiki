@@ -21,6 +21,7 @@ Blood work is on Ledger Google sheet
 ## HSA Expenses
 | Name | Billing Date | Amount |
 |---|---|---|
+| Emergency Room (sick), eventually prescribed tamiflu | May 2025 | $329.53 |
 | Blood work | Jan 11 2025 | $31.82 |
 | Blood work | Aug 8 | $31.82 |
 | Oncology | July 24 | $163.69 |
