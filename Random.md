@@ -1,3 +1,15 @@
+## Moldable plastic
+Probably all are pretty high creep though? Since they completely soften at 160F ish (hot water)
+
+Low durometer (gummy candy): Composimold, Amazing remelt,
+
+Mid durometer (eraser rubber): Blue stuff, oyumaru, "Moldable Plastic Strips Modeling Clay Thermoplastic Strips Polymorph Plastic for DIY Crafts Resin Arts Sculpting Modeling Making" (on aliexpress, ldpe)
+
+high durometer (hard plastic): Instamorph
+
+Hot glue, not sure where it fits in
+
+
 ## CRM and ERP
 Dolibarr comes recommended as an open source solution. Seems good enough.
 
