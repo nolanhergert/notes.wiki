@@ -1071,7 +1071,7 @@ I think I would prefer the STLINK-V3PWR, but not entirely sure why. Kind of like
   * The only complaint from eevblog forum (https://www.eevblog.com/forum/microcontrollers/stlink-v3-pwr/) was that the debugger cable was not .1" header compatible, but likely can buy an adapter board or bodge it. https://www.dalbert.net/stlink-v3-pwr/
 
 ### PPK 2
-Nordic's power profiler. It is scriptable, seems to have much of the same features, etc.
+Nordic's power profiler. It is scriptable, seems to have much of the same features, and adds adjustable voltage, has 8-pin logic input that it can graph alongside, and goes up to 5V. Win!
 
 ### IOT Power CC
 Cheap ($10), but apparently deprecated. https://spotpear.com/index/product/detail/id/1293.html. Maybe no scripting? Only 10Khz, and only three resistors.
