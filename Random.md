@@ -1,3 +1,11 @@
+## Worship
+Great articles on something I've been wondering for a while. Agape vs. Harvest. Pentecostal style worship vs. less so.
+
+https://g3min.org/stop-singing-hillsong-bethel-jesus-culture-and-elevation/
+https://g3min.org/two-kinds-of-worship-music/
+
+ 
+
 ## Moldable plastic
 Probably all are pretty high creep though? Since they completely soften at 160F ish (hot water)
 
