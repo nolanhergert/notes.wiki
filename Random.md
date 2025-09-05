@@ -239,6 +239,13 @@ Photochromic, polarized, blue on outside, clip on flip up sunglasses with a fram
 
 https://www.temu.com/polarized-clip-on-sunglasses-photochromic-square-flip-up-anti-glare-driving-glasses-for-women-men-g-601099520920914.html
 
+## Other factory things
+### Lily of Circuit Butler conversation
+Specification, need a living document
+  • Here are areas to be rigid about
+  • Here are areas that I am flexible (save me cost or you pain)
+4px shipping for samples is cheap and avoids tariffs, but Fedex for larger orders
+
 ## Hong Kong / Shenzhen Trip
 
 ### Aaron (spain) Conversation
