@@ -1,3 +1,14 @@
+## Clothing
+### Pants
+Relaxed 32/33. My thighs are pretty large, so that changes things too.
+
+### T-Shirt
+An American Apparel large american fit t-shirt from long ago fits and flatters me well, and hasn't broken down. Just faded a little bit. And it's been surprisingly difficult to replicate that experience / look, even buying brands that say they are supposed to fit well. So taking some measurements.
+
+|  | Chest Width | Length |
+| :------- | :------: | -------: |
+| American Apparel L ~2009     | 21.5 inches (single side) |  29 inches (top to bottom)  |
+
 ## Worship
 Great articles on something I've been wondering for a while. Agape vs. Harvest. Pentecostal style worship vs. less so.
 
