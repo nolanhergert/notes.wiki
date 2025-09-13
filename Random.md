@@ -10,6 +10,11 @@ An American Apparel large american fit t-shirt from long ago fits and flatters m
 | American Apparel L ~2009     | 21 inches (single side) |  29 inches (top to bottom)  |
 | Measured | 39 inches (full around) | |
 
+I think I'm looking for a fit like this, except ... without me working out like Bunnie H. :)
+
+<img width="332" height="297" alt="image" src="https://github.com/user-attachments/assets/49869eec-ea81-42d6-8a08-6e889861f65c" />
+
+
 ## Worship
 Great articles on something I've been wondering for a while. Agape vs. Harvest. Pentecostal style worship vs. less so.
 
