@@ -1,5 +1,13 @@
 Doing justice to the bad designs I've seen over the years. Time to throw them away!
 
+### Phone center call trees
+Need I say more?
+
+Apparently voice mail was annoying to use in the past because it increased billable minutes for carriers, which seems ... so dumb and self-serving. 
+
+Similarly frustrating for insurance and needing to wait on the phone. https://www.astralcodexten.com/p/what-your-doctor-spends-80-of-their. Clearly it's not optimized for customer satisfaction, but what *is* it optimized for? Low cost and legacy software probably.
+
+
 ### Velcro
 ![](uploads/bad_design/velcro.jpg)
 
