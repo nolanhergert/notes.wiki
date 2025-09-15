@@ -1,3 +1,20 @@
+## Upgrading Storage on Dell Desktop
+Or, Sankar's cursed Dell computer from Costco
+
+He wanted more storage, more than the 1TB included. He bought the computer thinking that it would support another 3.5" sata drive as it says on the website. But ... there's visibly no place to put it. Maybe you need to buy some extra equipment, but apparently Dell doesn't normally sell it?
+
+Ok, fine, just clone drive to the new M.2 drive. Except ... there's only one M.2 drive slot. So requires cloning to an external USB drive. Using Clonezilla isn't able to access the internal drive?! (maybe due to Secure Boot limitations). Sankar/Paty didn't want to turn that off temporarily, not sure what that would do.
+
+Ok, fine, let's use the Dell Recovery tool to fresh install Windows to the new drive. It doesn't want to install to an external USB ssd. Ok, fine, give it a much slower flash drive to appease it. Boot the tool, it needs to download Windows still, and doesn't have driver support for Dell's own wifi chip, so need to directly connect it to ethernet. >.<
+
+So, we tried the cloning tool included on the Dell Recovery image instead. This was able to clone to an external drive (and conveniently, it even resized the partitions to fit!). This "worked" but took a long time, I suspect because it kept accessing the flash drive for something. After installing the new drive into the computer, it turns out it refused to clone *from* an external drive to an internal drive. >.<
+
+So, back to reinstalling Windows from scratch. This ended up being fine, I think. Just, again, took a while.
+
+Man, quite frustrating.
+
+
+
 ## Should I get a newer laptop?
 For:
 8 years newer, better bluetooth and wifi, cpu, double ram, double storage (and NVMe), several hours battery life, better resolution (1080p), graphics doesn't require driver, can use two monitors, better audio, quiet fan. ~$200 for 4-year-old T14 from several sources, same as my current work laptop.
