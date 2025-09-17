@@ -161,7 +161,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Earbuds w/ microphone for calls. Make sure that it sounds good, especially compared to laptop microphone. Bring a backup.
   * Are the flight dates right
   * Tell credit cards / debit cards you are traveling.
-  * Pack debit card that you can easily withdraw from. First Tech credit union?
+  * Pack debit card that you can easily withdraw from. Fidelity and / or First Tech credit union? Alternatives:
     * Sorta load up travel Charles Schwab debit card, as they refund foreign bank's atm fees and have no foreign transaction fees. Fidelity's (even bloom debit card) does this too.
     * Capital one debit card uses the alternative mastercard network. But doesn't refund bank atm fees. https://www.creditkarma.com/credit-cards/i/no-fee-debit-cards-for-international-travel
     * Can transfer in more money once you find a setup that works
