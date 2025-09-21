@@ -114,6 +114,8 @@ Recommends tindie or equivalent to get started and test the market.
 ## Rust
 For me, I like it as for embedded stuff, I get a whole lot of things for free that would be somewhat of a pain in C. Build system, compiler, python-like nice syntax and structures, unit testing and mocking, dependency management, compile-time safety, scheduler (in lilos), etc. See this for a good description: https://cliffle.com/blog/m4vga-in-rust/
 
+While <the rust library for printing on embedded that saves space> is great, it seems to mainly support RTT right now, which while on STM32 is no overhead, on CH32 it requires polling memory and interrupting the CPU, which definitely affects the timing of my tight DMA loops! So not using it for now.
+
 
 From https://github.com/rust-embedded/cargo-binutils and [cargo bloat](https://github.com/RazrFalcon/cargo-bloat)
 ```
