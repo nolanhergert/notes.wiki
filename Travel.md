@@ -154,7 +154,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * International Driver's Permit (if necessary), passport, driver's license (REAL ID necessary by May 2023) in safe place, plus picture backups of all of them. Is that it?
   * Grab/Uber preinstalled with CC information just in case
   * Put lastpass on phone?
-  * Laptop plus charger plus <bluetooth> mouse
+  * Laptop, laptop charger, small portable usb charger, <bluetooth> mouse? (not really necessary for short trips)
   * Make sure messages.google.com continues to work on phone staying at home plugged in while the screen is off for a good period of time
   * Set up beneficiaries for … who?
   * Make physical copies of passport and important papers (visas), and have a picture for good measure. Save on phone/Dropbox.
