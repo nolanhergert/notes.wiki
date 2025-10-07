@@ -3,7 +3,7 @@ https://nolanhergert.github.io/notes_old/work.html
 
 I want to do stuff that matters. That a number of people will use. No first world problems, although sometimes it's just "fun" hobby stuff.
 
-I'm leaning towards revolutionary changes and not incremental changes. Although I realize I might not like it after all (stressful like robotics, except all the time)
+I'm leaning towards revolutionary changes and not incremental changes. Although I realize I might not like it after all (stressful like robotics, except all the time). However, most of this stress is from monetary risk and self-imposed deadlines, both of which are in your control! However, technology risk is frustrating if you have no one else that can help you.
 
 Do I need to be on the cutting edge doing academically interesting / "hard" work? No, although I'm not above/below doing it either.
 
