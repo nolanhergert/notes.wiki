@@ -1,3 +1,6 @@
+## The Immigrant Story
+Hosted on digital ocean. Backups / migration with Prime Mover
+
 ## Upgrading Storage on Dell Desktop
 Or, Sankar's cursed Dell computer from Costco
 
