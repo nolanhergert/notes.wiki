@@ -470,7 +470,7 @@ Maybe look into MSPM0C* series? $.50 and I think has good enough DMA. However, o
 CH572 looks interesting too. No real ADC, but 10X on a bunch of other specs for only $.10. And 10X less standby power draw! (500 nA ish)
 
 ### Soft power on/off
-TPL5110 is external timer chip, looks nice.
+TPL5110 is external timer shutoff chip, looks nice. <50nA sleep current. 
 
 Momentary switch and microcontroller can both turn on power. However, doesn't allow you to use the switch as input while the uc is on.
 
