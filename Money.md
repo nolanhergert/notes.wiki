@@ -15,6 +15,8 @@
 Fairly high tax bracket now (22%), so I get good tax deductions going in. However by 60 that will grow to a lot of taxable income money! However, if you have a low income ("FI") phase at some point, then you can do Traditional->Roth conversions in a lower tax bracket and access your contributions after 5 years. And if you don't retire early, then can donate the excess income that would go to RMDs.
 
 Also, I'm still going to be contributing a lot to taxable and roth. Bets are fairly hedged tax-wise.
+## Estate Taxes
+Turns out ultra high net worth people can avoid estate tax via trusts and shenanigans, but it costs money and I'm not sure how often it is used in practice. https://www.reddit.com/r/BuyBorrowDieExplained/comments/1f26rsf/buy_borrow_die_explained/
 
 ## Zero Sum
   * Profit is zero sum
