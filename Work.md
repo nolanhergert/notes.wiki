@@ -7,7 +7,8 @@ I'm leaning towards revolutionary changes and not incremental changes. Although 
 
 Do I need to be on the cutting edge doing academically interesting / "hard" work? No, although I'm not above/below doing it either.
 
-I don't particularly care about getting better at solving my employer's problems. 
+I don't particularly care about getting better at solving my employer's problems (to advance and take on more responsibility). On the other hand, I can see that after a few years, I can get frustrated 
+  * Feels a little like I'm wasting my enthusiasm / learning ability / life.
 
 ### How I'd like to work
   * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
