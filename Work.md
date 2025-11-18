@@ -7,9 +7,11 @@ I'm leaning towards revolutionary changes and not incremental changes. Although 
 
 Do I need to be on the cutting edge doing academically interesting / "hard" work? No, although I'm not above/below doing it either.
 
+I don't particularly care about getting better at solving my employer's problems. 
+
 ### How I'd like to work
   * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
-    * Remove yourself from emails/threads, somehow outlook doesn't support that still
+    * Add ability to remove yourself from emails/threads, somehow outlook doesn't support that still
   * Lifestyle business: https://successfulsoftware.net/2013/11/06/lifestyle-programming/ (seating arrangement software lifestyle business guy)
     * Flexible schedule, can work anywhere in the world, new things, support real users. Being an engineer inside big blue is pretty impersonal from a customer perspective, but there are other big benefits to it too.
     * Don't need stress of fundraising or VC money. Lean. *"More people should run their startup as a bootstrapped lifestyle business."*
