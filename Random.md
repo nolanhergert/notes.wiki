@@ -1,3 +1,33 @@
+## Kickstart
+Great organization.
+
+### Kerry R. conversation in SF
+Families mostly use the income for schooling for their children. Primary and secondary schooling. 
+
+People appreciate community building things (handouts-ish, I forget the specific examples), but what gives deep meaning is a hand up. For one farmer, their point that they wanted to share was the pride they had from their school principal noting in front of the PTA that he was one of the few able to pay his kids' school payment consistently. 
+
+A for profit social enterprise does not rely on donors, and frankly doesn't have donors, they have pseudo-investors that expect some return. But what can happen is that Sun country ends up selling 70% of their solar pump volume to middle income Africans who are using the pumps for drinking water in homes. Despite their marketing and promotion being for bottom tier farmers! Their pump is too expensive ($350) for their "target" market, but they aren't incentivized to fix it really either.
+One of her friends will only invest in for profit social enterprises, in the belief that it makes a better environment for the incentives to line up, less likely to turn into freeloading, inertia, grift. But then you have market failures too! The poor just aren't that profitable! (A little Like startups targeting college students, lots of desire for adoption, but not a lot of money) Same for public schooling, insurance, etc in the West, you need some kind of additional mechanism (like taxation) to more broadly improve outcomes. 
+
+Whereas a non profit social enterprise (like kickstart) relies on donor money to be able to develop for the poor.
+
+iirc, Gates will not fund for profit social enterprise and really intensively screens the non profit social enterprises before donating. That they will continue to be lean and focus on the mission and not grift or profit.
+
+Gates recently started allowing grants for irrigation in Africa. Green revolution in India over irrigated (because gas pumps made it easy), and now they are running out of water in the water table. Which led gates to not fund irrigation projects in Africa for a while, but now because of climate change, rain irrigation is becoming a lot less predictable and over irrigation is not the problem right now, and is less likely 
+
+
+Solar powered pump allows people to irrigate larger acreage. Wastes water to run during the day when sun is highest, but good solar panels are able to run during morning and evening to some extent too. Maybe they have a cheap solution for banking water or charge during the daytime.
+
+They are trying to shoot for $200 price point. Need that level in order for poorest people to afford it, even with micro financing. Lots of little optimizations around that, solar panel costs, weight reduction without robustness reduction, need custom ish motor in order to allow repairability and robustness that is not typically required in western markets, needs to fit on a motorbike for last mile (or 10) delivery, 
+
+The crop that is frequently grown in Africa on these pumps is kale and collard greens. Thankfully in Africa these vegetables are frequently eaten by the poor and provide the necessary nutrients in addition to the more typical beans and rice. For the poor in other regions, beans and rice are eaten but nutrients from other vegetables are frequently lacking.
+
+Longer term goals are better pond liner to capture rainfall and better bore hole driller. 
+
+While a human-powered treadle pump is less efficient than a gas or solar pump, it is more efficient than walking to get water or waiting for rains to come. 
+
+I was thinking in Effective Altruism terms, unintentionally.
+
 ## Clothing
 ### Pants
 Relaxed 32/33. My thighs are pretty large, so that changes things too.
