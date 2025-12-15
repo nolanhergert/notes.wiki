@@ -1,3 +1,11 @@
+## Thumb Rules
+### One degree
+* The thicker part of my finger (3/4 inch) held out at my arm length (about a yard)
+* 2/3 mm pixel on glasses mounted about 36 mm away from retina (typical)
+
+* 6 easy strides -> 5 meters
+  * 50 meters: Roughly the length of our private street at home
+
 ## Kickstart
 Great organization.
 
