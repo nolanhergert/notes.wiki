@@ -1,8 +1,9 @@
 ## Thumb Rules
 https://www.calculator.net/right-triangle-calculator.html
 
-### One degree
-* The thicker part of my finger (3/4 inch) held out at my arm length (about a yard)
+### = One degree
+* 1/57 of a radian. Useful for small angle approximation. tan($\theta$) = $\theta$
+* The thicker part of my finger (2/3 inch) held out at my arm length (about a yard)
 * 2/3 mm pixel on glasses mounted about 36 mm away from retina (typical)
 
 ### Others
