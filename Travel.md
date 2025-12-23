@@ -214,7 +214,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
   * Q-tips, ibuprofen, iron tablets
   * Quick dry towel? check if hostel / hotel provides one
-  * Elastic wash line for drying?
+  * Elastic wash line for drying? And portable fan for drying faster.
   * Bag for dirty laundry?
   * Low cost competitor to Google Fi?
     * Airalo is $9 for 30 days of 3GB. Good deal for short <3 month trips
