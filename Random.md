@@ -1,7 +1,7 @@
 ## Mouse switches
 Pretty interesting! Failure symptom was switch would lose its "down" state mid drag. Only on my M720 mouse.
 
-Basic root cause is that it's probably not a mechanical issue but rather an electrical one. 
+Basic root cause is that it's probably not a mechanical issue but rather an electrical one. "wetting current"
 
 From ChatGPT:
   * Low-current operation delays cleaning mechanisms
