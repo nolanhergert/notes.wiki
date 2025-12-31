@@ -1,3 +1,23 @@
+## Mouse switches
+Pretty interesting! Failure symptom was switch would lose its "down" state mid drag. Only on my M720 mouse.
+
+Basic root cause is that it's probably not a mechanical issue but rather an electrical one. 
+
+From ChatGPT:
+  * Low-current operation delays cleaning mechanisms
+  * Cleaner removes oxide film but not wear
+  * Wear + low current = accelerating failures
+  * New silver switch = temporary fix
+  * Gold-contact switch = structural fix
+
+D2F-01 series use gold contacts and are rated for 1mA wetting current. All other D2F series are silver plated and require higher current to break through the oxide layer. 
+
+Long but good video, didn't watch most after this point: https://www.youtube.com/watch?v=v5BhECVlKJA&t=747s. Polling rate matters too?
+
+Keyboards avoid this by either:
+  * Using carbon contacts (membrane keyboards) that don't oxidize
+  * Mechanical switch keyboards typically have more room for a sliding wipe that cleans off the oxide. Interesting! And gold plated too. 
+
 ## Thumb Rules
 https://www.calculator.net/right-triangle-calculator.html
 
