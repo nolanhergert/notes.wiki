@@ -1,3 +1,17 @@
+## Git workflow
+While I prefer a github PR + squashed merge commit after approvals go through, others prefer to get a clean history without a squash. So, here's my workflow...
+
+```
+# Initial commit
+git commit
+# Next commits
+git commit --amend
+# Incorporate latest main
+git rebase ... main???
+# If needed to clean up history
+git reset --soft HEAD~1
+```
+
 ## Mouse switches
 Pretty interesting! Failure symptom was switch would lose its "down" state mid drag. Only on my M720 mouse.
 
