@@ -159,7 +159,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Set up beneficiaries for … who?
   * Make physical copies of passport and important papers (visas), and have a picture for good measure. Save on phone/Dropbox.
   * Earbuds w/ microphone for calls. Make sure that it sounds good, especially compared to laptop microphone. Bring a backup.
-  * Are the flight dates right
+  * Are the flight / car / transportation / hotel dates right
   * Tell credit cards / debit cards you are traveling.
   * Pack debit card that you can easily withdraw from. Fidelity and / or First Tech credit union? Alternatives:
     * Sorta load up travel Charles Schwab debit card, as they refund foreign bank's atm fees and have no foreign transaction fees. Fidelity's (even bloom debit card) does this too.
