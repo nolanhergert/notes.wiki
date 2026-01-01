@@ -220,7 +220,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
     * Airalo is $9 for 30 days of 3GB. Good deal for short <3 month trips
     * Surfroam is $25 for one year of access for ~1.25GB and $.02 per MB. So good for very intermittent.
   * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
-  * AAA batteries for Bose headset, or just buy more as you go
+  * Recharge and bring Bose headset
   * USB C to headset adapter + backup?
   * USB SD card adapter
   * Make sure athletic and gaff tape are full. Some small zip ties, just in case?
