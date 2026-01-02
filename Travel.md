@@ -204,7 +204,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Contacts / glasses
   * Travel adapter + 3 outlet harbor freight splitter if needed
   * Mask
-  * Make sure credit card used for rental car has collision coverage. Fidelity card doesn't have it anymore!
+  * Make sure credit card used for rental car has collision coverage.
   * Dashcam if needed.
   * Medication / pills / vitamins
   * Hat / bandana, pants, long sleeve shirt for hiking. Sunscreen.
