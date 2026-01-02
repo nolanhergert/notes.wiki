@@ -176,6 +176,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Hurley nice shirt, 2 nicer one-layer shirt. Buying a reversible shirt would be good too, 2 styles in one! Maybe buy one or two there if styles are different? Like that spanish guy at CMU.
   * Wow, he recommends long sleeve linen or equivalent light-colored shirt, more than t-shirts and shorts. See what is at a goodwill in Poland or something. See what it's like in Poland…
   * Deodorant, brushing toiletries. Less toothpaste, more shampoo.
+  * Mouthwash, small bottle
   * Package or two of fancy detergent to remove smells easier, as often not included with washing machine. Extra ziploc bags for anything.
   * House slippers if in Asia?
   * Belt
