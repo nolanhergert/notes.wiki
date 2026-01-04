@@ -1,3 +1,25 @@
+## CH32
+Good objdump for ch32 / risc-v compressed instructions:
+```
+PS C:\Users\Max\.platformio\packages\toolchain-riscv\bin> .\riscv-wch-elf-objdump -D -M xw -m riscv -b binary 'C:\Users\Max\Downloads\binary(1).dat'
+
+C:\Users\Max\Downloads\binary(1).dat:     file format binary
+
+
+Disassembly of section .data:
+
+0000000000000000 <.data>:
+   0:   86aa                    mv      a3,a0
+   2:   c619                    beqz    a2,0x10
+   4:   9821                    andi    s0,s0,-24
+   6:   1674                    addi    a3,sp,812
+   8:   a298                    sb      a4,0(a3)
+   a:   0685                    addi    a3,a3,1
+   c:   0585                    addi    a1,a1,1
+   e:   fa7d                    bnez    a2,0x4
+  10:   8082                    ret
+```
+
 ## Git workflow
 While I prefer a github PR + squashed merge commit after approvals go through, others prefer to get a clean history without a squash. So, here's my workflow...
 
