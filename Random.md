@@ -1,3 +1,11 @@
+## AI assisted programming
+Nice overview article by Anthropic team as to tradeoffs: https://www.anthropic.com/research/AI-assistance-coding-skills
+
+For our code library, we need to be Subject Matter Experts and know how it’s implemented / know it’s correct
+
+For other code or writing, the amount that you should know about the details is debatable!
+
+
 ## CH32
 Good objdump for ch32 / risc-v compressed instructions:
 ```
