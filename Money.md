@@ -18,12 +18,16 @@ Also, I'm still going to be contributing a lot to taxable and roth. Bets are fai
 ## Estate Taxes
 Turns out ultra high net worth people can avoid estate tax via trusts and shenanigans, but it costs money and I'm not sure how often it is used in practice. https://www.reddit.com/r/BuyBorrowDieExplained/comments/1f26rsf/buy_borrow_die_explained/
 
-## Zero Sum
+## Unintuitive Indexing things
+### Zero Sum
   * Profit is zero sum
   * Investing can be considered zero sum
   * Technological progress is not zero sum
 
 Might be interesting to read Kochland and his own book Good Profit
+
+### Long Tail
+A lot of investing returns are from a few big winners, but they start as much smaller companies. It is hard to know what they are ahead of time, so indexing benefits from capturing *all* of the tail. As opposed to active managers, who generally bet on outperformance by concentrating on a few potential winners.
 
 ## Kelly Criterion
 More useful than you might think! For when you want to optimize long term outcomes with geometric returns.
