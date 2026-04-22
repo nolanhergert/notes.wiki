@@ -1,6 +1,12 @@
 ## Nice people
-R. Gangwal
+R. Gangwal (maybe niece of Agrawals from India trip?)
 
+## Apologies
+Class session by Kurt Free. 5 different parts to it. Regret, responsibility, repentance, resistutiotn, and restoration/forgiveness. 
+
+Less words are surprisingly better for the first few parts.
+
+If people did less rebutting, hijacking, and fixing as part of listening to each other, the world would get along a lot better!
 ## On Marriage or not
 Lots of family and friends recommend marriage, or ask how that is going. Right now (July 2021) I'm currently distracted by work, led strip controller, and hiking. It feels like I might be screwing something up, but I'm not immediately drawn to being in a relationship! It's gotta be pretty compatible over the long term!
 
