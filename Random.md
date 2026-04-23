@@ -1,3 +1,8 @@
+## China 
+Clusters and locations. From this nice overview video: https://www.youtube.com/watch?v=talyf00Cl24
+[TheFieldGuidetoSourcingfromChina'sManufacturingClusters.pdf](https://github.com/user-attachments/files/26996771/TheFieldGuidetoSourcingfromChina.sManufacturingClusters.pdf)
+
+
 ## AI assisted programming
 Nice overview article by Anthropic team as to tradeoffs: https://www.anthropic.com/research/AI-assistance-coding-skills
 
