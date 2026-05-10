@@ -1,3 +1,6 @@
+## Fan speed controller
+The cheap pwm ones run at 80 hz, so clacky at low speeds. Urgh. Need a buck instead.
+
 ## China 
 Clusters and locations. From this nice overview video: https://www.youtube.com/watch?v=talyf00Cl24
 [TheFieldGuidetoSourcingfromChina'sManufacturingClusters.pdf](https://github.com/user-attachments/files/26996771/TheFieldGuidetoSourcingfromChina.sManufacturingClusters.pdf)
