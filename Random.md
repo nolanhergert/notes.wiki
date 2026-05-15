@@ -70,6 +70,11 @@ Keyboards avoid this by either:
   * Using carbon contacts (membrane keyboards) that don't oxidize
   * Mechanical switch keyboards typically have more room for a sliding wipe that cleans off the oxide. Interesting! And gold plated too. 
 
+### Fixes
+* Click on the button a bunch of times to "scrub it". Seems to last longer than 12 hours, will continue testing.
+* Buy a wired mouse, takes more power and keeps them wet. M500S
+* Replace switches (already bought them)
+
 ## Thumb Rules
 https://www.calculator.net/right-triangle-calculator.html
 
