@@ -10,6 +10,10 @@
   * Fidelity HSA (further down the page): https://workplaceservices.fidelity.com/mybenefits/healthsavings/navigation/hsa/investing/overview
   * Fidelity Brokerage: https://digital.fidelity.com/ftgw/digital/scheduled-transfers/
 
+## Re-amortizing loans
+So much confusing mis-information...Nice demo that ChatGPT made. 
+[interactive_refinance_amortization_explorer.jsx.txt](https://github.com/user-attachments/files/27862319/interactive_refinance_amortization_explorer.jsx.txt)
+
 
 ## Should I continue to do a Traditional <retirement savings plan>?
 Fairly high tax bracket now (22%), so I get good tax deductions going in. However by 60 that will grow to a lot of taxable income money! However, if you have a low income ("FI") phase at some point, then you can do Traditional->Roth conversions in a lower tax bracket and access your contributions after 5 years. And if you don't retire early, then can donate the excess income that would go to RMDs.
