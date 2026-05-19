@@ -16,7 +16,7 @@ I don't particularly care about getting better at solving my employer's problems
   * Lifestyle business: https://successfulsoftware.net/2013/11/06/lifestyle-programming/ (seating arrangement software lifestyle business guy)
     * Flexible schedule, can work anywhere in the world, new things, support real users. Being an engineer inside big blue is pretty impersonal from a customer perspective, but there are other big benefits to it too.
     * Don't need stress of fundraising or VC money. Lean. *"More people should run their startup as a bootstrapped lifestyle business."*
-  * Occasionally asked questions of new saleae logic: https://www.logicmso.com/ (very honest, reasonable, inform the customer to make a good decision, etc)
+  * To be free to put self-deprecating things in FAQs like new saleae logic: https://www.saleae.com/logic-mso/ (be honest, reasonable, inform the customer to make a good decision, etc). Their "About" page is cool too: https://www.saleae.com/about
     * I like these principles too: https://web.archive.org/web/20251119151739/https://bloom.diy/careers
   
 ### Questions for 3D Printing innovation guy
