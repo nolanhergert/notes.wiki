@@ -3,12 +3,14 @@ https://nolanhergert.github.io/notes_old/work.html
 
 I want to do stuff that matters. That a number of people will use. No first world problems, although sometimes it's just fun hobby stuff.
 
-I'm leaning towards revolutionary changes and not incremental changes. Although I realize I might not like it after all (stressful like robotics, except all the time). However, most of this stress is from monetary risk and self-imposed deadlines, both of which are in your control! However, technology risk is frustrating if you have no one else that can help you.
+I'm leaning towards revolutionary changes and not incremental changes. >10X better. Although I realize I might not like it after all (stressful like robotics, except all the time). However, most of this stress is from monetary risk and self-imposed deadlines, both of which are in your control! However, technology risk is frustrating if you have no one else that can help you.
 
-Do I need to be on the cutting edge doing academically interesting / "hard" work? No, although I'm not above/below doing it either.
+Do I have to be on the cutting edge doing academically interesting / "hard" work? No, although I'm not above/below doing it either.
 
-I don't particularly care about getting better at solving my employer's problems (to advance and take on more responsibility). On the other hand, I can see that after a few years, I can get frustrated 
+I don't particularly care about getting better at solving my current employer's problems (to advance and take on more responsibility). On the other hand, I can see that after a few years, I can get frustrated 
   * Feels a little like I'm wasting my enthusiasm / learning ability / life.
+
+While I don't enjoy only consuming (some is inevitable), and creating and innovating really drives me, I'm finding out I'm not a big go-getter sales person either! If someone else wants to sell the thing I created and make a million dollars a year off of it, great. I don't currently *need* that income (it's kinda nice though!) and it's a lot of learning and work to get there too. Maybe I will grow into it though, especially if it can be more of a lifestyle business.
 
 ### How I'd like to work
   * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
