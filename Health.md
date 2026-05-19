@@ -7,9 +7,9 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
 
 ## Healthy Easy Affordable Food
 ### Eggs
-I kinda like hard boiled eggs right now. Industrial machine does ~18 mins at a less than simmer, then 11C (51F, basically cold tap water) for cooling them off. 
+I kinda like hard boiled eggs right now. Industrial machine (youtube video...) does ~18 mins with room temperature eggs at a less than simmer, then 11C (51F, basically cold tap water) for cooling them off. 
 
-Fast method that makes uglier eggs is placing a fridge-fold egg immediately into semi-boiling water for 12 minutes. Then afterwards place into ice water. You don't have to do it for very long (under a minute), technically, although the inside is hot still. 
+Fast method that makes uglier eggs is placing a fridge-fold egg immediately into semi-boiling water for 12 minutes. Then afterwards place into ice water. I think I can just use tap water. You don't have to do it for very long (under a minute), technically, although the inside is hot still. 
 
 
 ## Lasik?
