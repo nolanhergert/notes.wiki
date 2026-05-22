@@ -1,3 +1,8 @@
+## FastFFS
+Ben Hencke's fast embedded file system. Though he'd recommend LittleFS for now. https://github.com/simap/FASTFFS
+
+Nice ChatGPT discussion: https://chatgpt.com/share/6a10b194-0bcc-83e8-8d15-d90bd6c7b22c
+
 ## Fan speed controller
 The cheap pwm ones run at 80 hz, so clacky at low speeds. Urgh. Need a buck instead.
 
