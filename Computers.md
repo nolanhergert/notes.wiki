@@ -1,3 +1,6 @@
+## Thunderbolt USB C Dock Thinkpad
+USB devices would work on startup, but not on hot plug. Github copilot was able to run a bunch of commands and determine that Thunderbolt BIOS Assist Mode was the root cause. It *wrote the BIOS change* (since I'm running linux), and all I had to do was reboot the laptop! (and stop it since it was trying to prevent me from having to reboot the computer). All is well now!
+
 ## The Immigrant Story
 Hosted on digital ocean. Backups / migration with Prime Mover
 
