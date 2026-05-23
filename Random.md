@@ -170,6 +170,7 @@ Zebra printers have good enough self peel label printers. Can be convenient!
 | Shortcut | Meaning |
 | ------------- | ------------- |
 | V | Flip to other side of board, when routing it adds a via |
+| S | On Schematic, creates a sub-page |
 
 ## Boxes
 Jumperless guy recommends. $1.30 for his boxes!!
