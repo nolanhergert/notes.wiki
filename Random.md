@@ -18,6 +18,8 @@ For our code library, we need to be Subject Matter Experts and know how it’s i
 
 For other code or writing, the amount that you should know about the details is debatable!
 
+Also a good talk from the Cheesy Poofs at champs this year (2026): https://www.youtube.com/watch?v=oTcimMwxRoM
+
 
 ## CH32
 Good objdump for ch32 / risc-v compressed instructions:
