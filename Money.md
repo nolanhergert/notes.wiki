@@ -15,6 +15,8 @@ Nice website by a FI person. Concluded (after running optimization mode) that it
 
 https://chatgpt.com/share/6a233557-0834-83e8-9a70-65af66f9e13d
 
+I liked the tools' interface though. I felt more comfortable doing conversions up to 22% bracket once retired. And, in the end, taxes are a nice problem to have.
+
 ## Re-amortizing loans
 So much confusing mis-information...Nice demo that ChatGPT made. 
 [interactive_refinance_amortization_explorer.jsx.txt](https://github.com/user-attachments/files/27862319/interactive_refinance_amortization_explorer.jsx.txt)
