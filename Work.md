@@ -12,6 +12,11 @@ I don't particularly care about getting better at solving my current employer's 
 
 While I don't enjoy only consuming (some is inevitable), and creating and innovating really drives me, I'm finding out I'm not a big go-getter sales person either! If someone else wants to sell the thing I created and make a million dollars a year off of it, great. I don't currently *need* that income (it's kinda nice though!) and it's a lot of learning and work to get there too. Maybe I will grow into it though, especially if it can be more of a lifestyle business.
 
+### Starving Artist
+Watterson is convinced that an artist should do what he does for love, even if it fails, even if it costs him, even though it and everything else will eventually end. 
+
+Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: https://www.youtube.com/shorts/5JghF7rQAPs
+
 ### How I'd like to work
   * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
     * Add ability to remove yourself from emails/threads, somehow outlook doesn't support that still
