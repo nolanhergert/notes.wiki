@@ -25,6 +25,14 @@ Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: http
     * Don't need stress of fundraising or VC money. Lean. *"More people should run their startup as a bootstrapped lifestyle business."*
   * To be free to put self-deprecating things in FAQs like new saleae logic: https://www.saleae.com/logic-mso/ (be honest, reasonable, inform the customer to make a good decision, etc). Their "About" page is cool too: https://www.saleae.com/about
     * I like these principles too: https://web.archive.org/web/20251119151739/https://bloom.diy/careers
+  * On projects with these pre-conditions:
+1. Important problem.
+2. Deep technical insight. 
+3. Unique personal contribution.
+4. 10X better than status quo
+5. Projects that would be profitable if taken to production (although I don't think I want to do all that work)
+6. 
+  * 
   
 ### Questions for 3D Printing innovation guy
 Am I going to enjoy the startup-y innovation kind of life? It probably won't pay the bills!
