@@ -17,7 +17,7 @@ Watterson is convinced that an artist should do what he does for love, even if i
 
 Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: https://www.youtube.com/shorts/5JghF7rQAPs
 
-### How I'd like to work
+### How I think I'd like to work
   * Email "public by default" and indexed by GPT. https://coda.io/@shishir/guide-to-distributed-teams/3-communication-4
     * Add ability to remove yourself from emails/threads, somehow outlook doesn't support that still
   * Lifestyle business: https://successfulsoftware.net/2013/11/06/lifestyle-programming/ (seating arrangement software lifestyle business guy)
