@@ -30,7 +30,7 @@ Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: http
 2. Deep technical insight. 
 3. Unique personal contribution.
 4. 10X better than status quo
-5. Projects that would be profitable (right price point with enough demand) if taken to production (although I don't think I want to do all that work)
+5. Projects that would be profitable (right price point with enough demand) if taken to production (although in general I don't think *I* want to be the one doing all that work)
   * 
   
 ### Questions for 3D Printing innovation guy
