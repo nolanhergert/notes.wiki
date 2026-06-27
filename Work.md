@@ -31,7 +31,9 @@ Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: http
 3. Unique personal contribution.
 4. 10X better than status quo
 5. Projects that would be profitable (right price point with enough demand) if taken to production (although in general I don't think *I* want to be the one doing all that work)
-  * 
+
+Make enough of the journey to ensure the insight survives contact with reality.
+  * "You don't sound eager to spend ten years managing a company. But you also don't sound satisfied with dropping a PDF on GitHub and walking away."
   
 ### Questions for 3D Printing innovation guy
 Am I going to enjoy the startup-y innovation kind of life? It probably won't pay the bills!
