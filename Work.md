@@ -30,6 +30,7 @@ Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: http
 2. Deep technical insight. 
 3. Unique personal contribution.
 4. 10X better than status quo
+5. Objectively agreed upon progress (100% faster) as opposed to art (beauty is in the eye of the beholder) or non-programmer management (seems exhausting right now)
 5. Projects that would be profitable (right price point with enough demand) if taken to production (although in general I don't think *I* want to be the one doing all that work)
 
 Make enough of the journey to ensure the insight survives contact with reality.
