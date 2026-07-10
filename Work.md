@@ -30,8 +30,11 @@ Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: http
 2. Deep technical insight. 
 3. Unique personal contribution.
 4. 10X better than status quo
-5. Objectively agreed upon progress (100% faster) as opposed to art (beauty is in the eye of the beholder) or non-programmer management (seems exhausting right now)
-5. Projects that would be profitable (right price point with enough demand) if taken to production (although in general I don't think *I* want to be the one doing all that work)
+5. Objectively agreed upon progress (faster/better, 2+2=4, no bugs, etc.) as opposed to art (beauty is subjective, in the eye of the beholder) or non-programmer people management (seems exhausting right now)
+6. Projects that would be profitable (right price point with enough demand) if taken to production (although in general I don't think *I* want to be the one doing all the sales/support work)
+7. Don't do the same thing over and over, can leverage prior work.
+
+Many many jobs are surprisingly the exact opposite of this :D But they need to be done.
 
 Make enough of the journey to ensure the insight survives contact with reality.
   * "You don't sound eager to spend ten years managing a company. But you also don't sound satisfied with dropping a PDF on GitHub and walking away."
