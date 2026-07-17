@@ -34,7 +34,7 @@ Counterpoint, you have to eat too! David, Gordon Ramsey Kitchen Nightmares: http
 6. Projects that would be profitable (right price point with enough demand) if taken to production (although in general I don't think *I* want to be the one doing all the sales/support work)
 7. Don't do the same thing over and over, can leverage prior work.
 
-Many many jobs are surprisingly the exact opposite of this :D But they need to be done.
+Many many jobs are surprisingly the exact opposite of this (like chores!) :D But they need to be done by someone / robots too.
 
 Make enough of the journey to ensure the insight survives contact with reality.
   * "You don't sound eager to spend ten years managing a company. But you also don't sound satisfied with dropping a PDF on GitHub and walking away."
