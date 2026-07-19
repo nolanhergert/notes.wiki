@@ -1,3 +1,11 @@
+## Christianity
+Much more on old notes: https://nolanhergert.github.io/notes_old/philosophy/religion.html
+
+Never got to the end of things, unfortunately. 
+
+Had a good discussion with Pastor Matt at Let's Talk today about "Complementarianism" vs. "egalitarianism". The former believing that men only are to be in the head positions in a local church (because of interpretation of 1 Timothy 2 or 3 application of looking back at Genesis). Egalitarianism believing that "in this one case, Paul was wrong, was only speaking to the church at the time, etc". The Gospel Coalition (John Piper, Tim Keller, etc) did not go this egalitarianism route because it would mean opening the door for reinterpreting all of scripture. 
+
+
 ## FastFFS
 Ben Hencke's fast embedded file system. Though he'd recommend LittleFS for now. https://github.com/simap/FASTFFS
 
