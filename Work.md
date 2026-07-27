@@ -80,7 +80,12 @@ Linkedin connection made on Jul 26. Runs a 4-person electric motor startup as CT
 
 A lot of the startup (particularly SF) scene is around what startup has the most funding. Delivering an actual product that is underwhelming is a worse outcome than not delivering at all and continuing the hype train. Who can survive the longest to eventually get bought up or buy up the company that will make the innovation. Funding begets more funding, etc.
 
-VC funding really follows the hype cycles, for whatever reason.
+VC funding really follows the hype cycles, for whatever reason. 
+  * Knowing that the future will contain the internet or robots or whatever is not hard. Timing the proper release date is the hard part!  https://gwern.net/timing
+
+Often startups will intentionally work on home humanoid robots or flying to mars or clean electricity (hmm, all Elon Musk companies) in order to be able to pay below market rates to have highly activated younger engineers to work on those problems (sort of Tony Fadell at General Magic, among others). The leaders know that making a 1) humanoid robot work reliably in a 2) difficult and unstructured home environment were you can't accidentally bash into stuff for 3) very cost conscious consumers is not a realistic business model, but it attracts these engineers, buzz, and to some extent, investors that know that eventually there will be large demand for it if it works. When they start running out of money, they tend to pivot into more realistic business models and then usually die. Sad.
+
+
 
 
 
