@@ -80,7 +80,7 @@ Linkedin connection made on Jul 26. Runs a 4-person electric motor startup as CT
 
 A lot of the startup (particularly SF) scene is around what startup has the most funding. Delivering an actual product that is underwhelming is a worse outcome than not delivering at all and continuing the hype train. Who can survive the longest to eventually get bought up or buy up the company that will make the innovation. Funding begets more funding, etc.
 
-
+VC funding really follows the hype cycles, for whatever reason.
 
 
 
