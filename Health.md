@@ -107,6 +107,11 @@ Going with doxycycline again at a super low dose (20mg). It is way below antibio
 
 ## Cancer
 ### Dr. Pham
+No testicular cancer resurgence after 5 years. 1% chance of it coming back in the body, and an even smaller chance of it showing up in the other testicle.
+
+For cancer screening in the future, for the particular cancer that I had, he has a particular chemotherapy treatment that is 95% effective. So it's ok to not continue to get blood tests and just wait for it to show up, if it does, in other symptoms. Interesting.
+
+I can continue to get general blood tests with yearly screening with primary care doctor.
 
 ### Questions for Dr. Janoff
   * Shouldn't I get an MRI/CT scan soon to see if it spread?
