@@ -1,3 +1,7 @@
+## Deafness and Gayness
+Viewing them both in the lens of "there's nothing wrong with them" and at least deaf people rejecting cochlear implants and ... same-sex attraction folks hypothetically rejecting a curative pill.
+
+https://terminaldrift.substack.com/p/curing-the-rainbow-the-pill-and-the
 ## Christianity
 Much more on old notes: https://nolanhergert.github.io/notes_old/philosophy/religion.html
 
