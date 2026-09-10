@@ -1,3 +1,22 @@
+## Video editor
+Might still use previous one __________ (windows only), but other free ones are apparently sufficient now and run on a laptop and on linux. Haven't chosen yet. 
+
+
+| Feature | Kdenlive | Shotcut | OpenShot | 
+| --- | --- | --- | --- | 
+| Linux &amp; Windows Support | Native (Highly stable on both) | Native (Offers a portable AppImage) | Native (Easiest UI) | 
+| Hardware Overhead | Very Low (Excellent for older laptops) | Low (Uses proxy editing effectively) | Very Low (Simplest timeline) | 
+| Max Export Resolution | &gt;4K / Custom Resolution | &gt;4K / Custom Resolution | &gt;4K / Custom Resolution | 
+| Zoom/Pan Keyframes | Yes ("Transform" effect) | Yes ("Size, Position &amp; Rotate") | Yes (Simple right-click menu) | 
+| Audio Fade &amp; Speed | Yes (Dedicated fade handles + speed effect) | Yes (Audio filters + time warping) | Yes (Basic fade &amp; time stretching) |
+
+ Detailed Evaluation of the Top Two Choices 
+ 1. Kdenlive (Recommended Choice) 
+ *  Why it fits your laptop: Kdenlive is exceptionally optimized for older hardware. It includes a feature called Proxy Clips, which automatically creates low-resolution copies of your video to edit smoothly on your timeline. When you click render, it uses the original &gt;1080p source file to output your high-quality video. 
+ * Fulfilling your features: • Zooming: Add the "Transform" effect to a clip to adjust positioning and size over time using linear or smooth keyframes. • Audio: Features physical drag-handles on the edge of clips for instant volume fades, plus robust speed adjustment tools. 
+ 
+ 2. Shotcut • Why it fits your laptop: Shotcut uses the same underlying media framework as Kdenlive but handles its user interface differently. It is highly efficient on resources and does not require a powerful graphics card to edit seamlessly. • Fulfilling your features: • Zooming: Uses the "Size, Position &amp; Rotate" filter. You click the clock icon next to the parameters to activate keyframes and animate a smooth zoom-in on an area. • Audio &amp; Speed: Easily adjusts playback speed via the properties panel and allows smooth audio transitions by dragging overlapping clips. 
+
 ## Deafness and Gayness
 Viewing them both in the lens of "there's nothing wrong with them" and at least deaf people rejecting cochlear implants and ... same-sex attraction folks hypothetically rejecting a curative pill.
 
