@@ -1,5 +1,5 @@
 ## Video editor
-Might still use previous one __________ (windows only), but other free ones are apparently sufficient now and run on a laptop and on linux. Haven't chosen yet. 
+Might still use previous one Vegas (windows only), but other free ones are apparently sufficient now and run on a laptop and on linux. Haven't chosen yet. The previous one is nice, and free basically, and I already know how to use it. Sounds like a slam dunk to me.
 
 
 | Feature | Kdenlive | Shotcut | OpenShot | 
