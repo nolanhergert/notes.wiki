@@ -102,6 +102,9 @@ From ChatGPT:
 
 D2F-01 series use gold contacts and are rated for 1mA wetting current. All other D2F series are silver plated and require higher current to break through the oxide layer. 
 
+<img width="770" height="672" alt="image" src="https://github.com/user-attachments/assets/f89dca52-50ac-472d-9830-6318f2c94b73" />
+
+
 Long but good video, didn't watch most after this point: https://www.youtube.com/watch?v=v5BhECVlKJA&t=747s. Polling rate matters too?
 
 Keyboards avoid this by either:
