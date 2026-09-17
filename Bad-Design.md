@@ -1,6 +1,14 @@
 Doing justice to the bad designs I've seen over the years. Time to throw them away!
 
+### Logitech M705
+Green light stays on and its laggy. However, when I touch on the PCB sometimes (haven't figured out a rhyme or reason yet), it starts working normally again. Maybe there's a boost converter gone bad? Not sure. Anyways, not worth my time anymore. Unfortunate.
+￼
+￼
+￼
+￼
+￼
 ### Phone center call trees
+￼
 Need I say more?
 
 Apparently voice mail was annoying to use in the past because it increased billable minutes for carriers, which seems ... so dumb and self-serving. 
