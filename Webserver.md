@@ -2,13 +2,15 @@
 ### Cloudways
 Migrated to allow me not to have to restart the server again, hopefully.
 
+Need to clean up unused images at some point...or just increase the drive size when we get there.
+
 #### Caching
 Had a caching issue where WP Rocket didn't notify Varnish (server-level cache) that a page had changed, so Varnish didn't know to purge the cache. Using Breeze fixed that, but had various CSS loading/caching issues. So just disabling CSS caching and it shouldn't affect the loading that much (3KB on 30KB or something like that). We'll see.
 
 ### Backups
 Prime Mover, provides unlimited size export and import. Downloading to my laptop and putting on backup drives at the house, unencrypted. Used a different service before, I forget the name. Doing them every 3-6 months.
 
-Cloudways has both an application and a remote backup option of the entire server for free, but it doesn't look like the app backup includes images? (the backups are too small). Basically I don't trust it yet since I haven't actually used it.
+Cloudways has both an application and a remote backup option of the entire server for free, but it doesn't look like the app backup includes images? (the backups are too small). Basically I don't trust it yet since I haven't actually used it. *Not* using local backups as they take up 5GB out of 10GB free continually.
 
 
 ### Image quality
