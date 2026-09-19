@@ -6,7 +6,10 @@ Migrated to allow me not to have to restart the server again, hopefully.
 Had a caching issue where WP Rocket didn't notify Varnish (server-level cache) that a page had changed, so Varnish didn't know to purge the cache. Using Breeze fixed that, but had various CSS loading/caching issues. So just disabling CSS caching and it shouldn't affect the loading that much (3KB on 30KB or something like that). We'll see.
 
 ### Backups
-How did I do this again?
+Prime Mover, provides unlimited size export and import. Downloading to my laptop and putting on backup drives at the house, unencrypted. Used a different service before, I forget the name. Doing them every 3-6 months.
+
+Cloudways has both an application and a local backup option for free, but it doesn't look like the app backup has images? (they are small). Basically I don't trust it yet since I haven't actually used it.
+
 
 ### Image quality
 For whatever reason, the Jetpack image caching/CDN (called Photon) didn't have great image quality. Bumped it up to 90% by adding the below to functions.php: https://theimmigrantstory.org/wp-admin/theme-editor.php?file=functions.php&theme=sydney-child
