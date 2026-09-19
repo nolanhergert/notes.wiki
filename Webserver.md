@@ -8,7 +8,7 @@ Had a caching issue where WP Rocket didn't notify Varnish (server-level cache) t
 ### Backups
 Prime Mover, provides unlimited size export and import. Downloading to my laptop and putting on backup drives at the house, unencrypted. Used a different service before, I forget the name. Doing them every 3-6 months.
 
-Cloudways has both an application and a local backup option for free, but it doesn't look like the app backup has images? (they are small). Basically I don't trust it yet since I haven't actually used it.
+Cloudways has both an application and a remote backup option of the entire server for free, but it doesn't look like the app backup includes images? (the backups are too small). Basically I don't trust it yet since I haven't actually used it.
 
 
 ### Image quality
