@@ -11,7 +11,7 @@
   * Fidelity Brokerage: https://digital.fidelity.com/ftgw/digital/scheduled-transfers/
 
 ## Projection Lab
-Nice website by a FI person. Concluded (after running optimization mode) that it made the most sense (assuming taxes stay the same) to convert all of the traditional 401k to roth *now*, while working, at the 32% or 35% bracket. I still don't understand why this is better than doing it at, say, retirement, at, say 40. And spread it out over a decade. ChatGPT's answer was that despite what the math says, you don't know what the future will hold tax wise so it's nice to be diversified a bit.
+Nice website by a FI person. Concluded (after running optimization mode) that it made the most sense (assuming taxes stay the same) to convert all of the traditional 401k to roth *now*, while working, at the 32% or 35% bracket. I still don't understand why this is better than doing it at retirement. Maybe it has to do with my planned retirement date? And spread it out over a decade. ChatGPT's answer was that despite what the math says, you don't know what the future will hold tax wise so it's nice to be diversified a bit.
 
 https://chatgpt.com/share/6a233557-0834-83e8-9a70-65af66f9e13d
 
