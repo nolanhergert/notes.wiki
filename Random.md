@@ -33,6 +33,10 @@ Never got to the end of things, unfortunately.
 
 Had a good discussion with Pastor Matt at Let's Talk today about "Complementarianism" vs. "egalitarianism". The former believing that men only are to be in the head positions in a local church (because of interpretation of 1 Timothy 2 or 3 application of looking back at Genesis). Egalitarianism believing that "in this one case, Paul was wrong, was only speaking to the church at the time, etc". The Gospel Coalition (John Piper, Tim Keller, etc) did not go this egalitarianism route because it would mean opening the door for reinterpreting all of scripture. 
 
+### Seeming Contradictions
+Athiests will still agree that it's seemingly miraculous that the world exists and is so vibrant, but they maybe don't feel that a typical religion fits the bill for the God that they don't see? Not sure on this on yet.
+
+Christians will call God loving, gracious, fatherly, etc, and yet sweep all sorts of incongruent behavior from God under the rug as "God makes the rules" that would throw you in jail nowadays. *I thought I had a better point here, but it's not coming to me yet*
 
 ## FastFFS
 Ben Hencke's fast embedded file system. Though he'd recommend LittleFS for now. https://github.com/simap/FASTFFS
