@@ -328,7 +328,7 @@ Need to occasionally scan the drive to make sure a significant number of bits ha
 
 Just use HDDScan in windows
 
-Zen and the art of Backup: https://gist.github.com/nooges/817e5f4afa7be612863a7270222c36ff
+http://www.taobackup.com/index.html (if it doesn't work, this is similar: Zen and the art of Backup: https://gist.github.com/nooges/817e5f4afa7be612863a7270222c36ff)
 
 ## Software USB on Microcontroller
 
