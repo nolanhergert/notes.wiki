@@ -1,3 +1,6 @@
+## Hacker News
+Really observant commenter / user, "adventured": https://news.ycombinator.com/threads?id=adventured
+
 ## Silicon Design
 I probably have a page on this in the old wiki. Bluespec was one term
 
