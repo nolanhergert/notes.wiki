@@ -219,7 +219,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Bag for dirty laundry?
   * Low cost competitor to Google Fi?
     * Airalo is $9 for 30 days of 3GB. Good deal for short <3 month trips
-    * Darcy recommended trip.com for larger amounts of GB, cheaper
+    * trip.com is even cheaper
     * Surfroam is $25 for one year of access for ~1.25GB and $.02 per MB. So good for very intermittent.
   * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
   * Recharge and bring Bose headset
