@@ -217,11 +217,10 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Quick dry towel? check if hostel / hotel provides one
   * Elastic wash line for drying? And portable fan for drying faster.
   * Bag for dirty laundry?
-  * Low cost competitor to Google Fi?
-    * Airalo is $9 for 30 days of 3GB. Good deal for short <3 month trips
-    * trip.com is even cheaper ($2.50 for japan)
-    * Tello PAYG roaming is kind of spendy, but a sunk cost for me at this point.
-    * Surfroam is $25 for one year of access for ~1.25GB and $.02 per MB. So good for very intermittent.
+  * Airalo is $9 for 30 days of 3GB. Good deal for short <3 month trips
+  * trip.com is even cheaper ($2.50 for japan)
+  * Tello PAYG roaming is kind of spendy, but a sunk cost for me at this point.
+  * Surfroam is $25 for one year of access for ~1.25GB and $.02 per MB. So good for very intermittent.
   * Dawn dish soap as clothing detergent? Dollar tree carry on size, doubles as plate and hand soap
   * Recharge and bring Bose headset
   * USB C to headset adapter + backup?
