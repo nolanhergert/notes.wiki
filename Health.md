@@ -6,13 +6,37 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
   * Also yearly non-hdhp providence was $680 w/ deductible of $150, whereas HDHP was $1400 before deductible was reached. I'm still better off (based on history) with a HDHP. They tend to come in spurts of lots, then very little. But if I was using it all the time, then it'd be better to do PCP (non-HDHP)
 
 ## Low Energy
+### Kendyll notes
 Sleep is probably a contributing factor, potentially low testosterone given my history.
 
 Strength training is a good way to boost natural testosterone production.
 
 One a day men's multivitamin is good too. Need D, Iron, B12. Can overdose on iron.
+  * Need one that is USP certified. Anything else might not be the real thing.
 
 Meat -> Iron too.
+
+### Anthony B. notes
+Free testosterone, what muscles use
+
+Low in d3,k2, B12. Costco ones are good. What does he take? D3 and k2 come together (take with fat/protein), B12 is individual (methacobolin), people only process one or the other.
+
+Fat soluble
+
+Lots are synthetic, so aren't processed
+
+He needed to go with a urologist, men's health center eventually. 
+
+Under 300, is covered under insurance
+
+Lots of thinking, activity, etc will reduce free testosterone 
+
+Too much, you get acne
+
+Conversion of testosterone to estraidinol (estrogen), 
+
+CBC differential, testosterone (total and free), estraidinol
+
 ## Healthy Easy Affordable Food
 ### Eggs
 I kinda like hard boiled eggs right now. Industrial machine (youtube video...) does ~18 mins with room temperature eggs at a less than simmer, then 11C (51F, basically cold tap water) for cooling them off. 
