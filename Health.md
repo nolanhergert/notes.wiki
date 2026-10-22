@@ -5,11 +5,19 @@ Not sure where my old health expenses went... the table. Still on old page?! Wei
     * Ulta lab tests were about $10 cheaper than providence. (20% or so). Not *that* much, and providence is in-network for me.
   * Also yearly non-hdhp providence was $680 w/ deductible of $150, whereas HDHP was $1400 before deductible was reached. I'm still better off (based on history) with a HDHP. They tend to come in spurts of lots, then very little. But if I was using it all the time, then it'd be better to do PCP (non-HDHP)
 
+## Low Energy
+Sleep is probably a contributing factor, potentially low testosterone given my history.
+
+Strength training is a good way to boost natural testosterone production.
+
+One a day men's multivitamin is good too. Need D, Iron, B12. Can overdose on iron.
+
+Meat -> Iron too.
 ## Healthy Easy Affordable Food
 ### Eggs
 I kinda like hard boiled eggs right now. Industrial machine (youtube video...) does ~18 mins with room temperature eggs at a less than simmer, then 11C (51F, basically cold tap water) for cooling them off. 
 
-Fast method that makes uglier eggs is placing a fridge-fold egg immediately into semi-boiling water for 12 minutes. Then afterwards place into ice water. I think I can just use tap water. You don't have to do it for very long (under a minute), technically, although the inside is hot still. 
+Fast method that makes uglier eggs is placing a fridge-cold egg immediately into semi-boiling water for 12 minutes. Then afterwards place into ice water. I think I can just use tap water. You don't have to do it for very long (under a minute), technically, although the inside is hot still. 
 
 
 ## Lasik?
