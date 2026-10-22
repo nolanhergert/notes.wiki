@@ -40,12 +40,15 @@ CBC differential, testosterone (total and free), estraidinol
 ### Mary Lou Jepsen
 Nice WSJ oped! (see email) Cortisol, HGH.
 
+[Opinion _ Bringing Back My Real Self With Hormones - The New York Times.pdf](https://github.com/user-attachments/files/33837135/Opinion._.Bringing.Back.My.Real.Self.With.Hormones.-.The.New.York.Times.pdf)
 
 ## Healthy Easy Affordable Food
 ### Eggs
 I kinda like hard boiled eggs right now. Industrial machine (youtube video...) does ~18 mins with room temperature eggs at a less than simmer, then 11C (51F, basically cold tap water) for cooling them off. 
 
-Fast method that makes uglier eggs is placing a fridge-cold egg immediately into semi-boiling water for 12 minutes. Then afterwards place into ice water. I think I can just use tap water. You don't have to do it for very long (under a minute), technically, although the inside is hot still. 
+Fast method that makes uglier eggs is placing a fridge-cold egg immediately into semi-boiling water for 12 minutes. Then afterwards place into ice water. I think I can just use tap water. You don't have to do it for very long (under a minute), technically, although the 
+
+inside is hot still. 
 
 
 ## Lasik?
