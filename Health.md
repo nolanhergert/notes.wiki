@@ -37,6 +37,10 @@ Conversion of testosterone to estraidinol (estrogen),
 
 CBC differential, testosterone (total and free), estraidinol
 
+### Mary Lou Jepsen
+Nice WSJ oped! (see email) Cortisol, HGH.
+
+
 ## Healthy Easy Affordable Food
 ### Eggs
 I kinda like hard boiled eggs right now. Industrial machine (youtube video...) does ~18 mins with room temperature eggs at a less than simmer, then 11C (51F, basically cold tap water) for cooling them off. 
