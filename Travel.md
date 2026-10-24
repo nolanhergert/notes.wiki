@@ -226,7 +226,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * USB C to headset adapter + backup?
   * USB SD card adapter
   * Make sure athletic and gaff tape are full. Some small zip ties, just in case?
-  * Plastic utensils, bowl just in case for hotel?
+  * Plastic utensils. Borrow bowl from hotel if needed.
   * Mens grooming devices (hair trimmer, nose/ear trimmer?)
   * Red lock combo is 8327
   * Kindle
