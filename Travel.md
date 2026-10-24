@@ -212,7 +212,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Offline dance-ish music for driving? Or turn on radio?
   * Check hiking checklist (hiking bag mostly)
   * Priority Pass, travel card (Clipper card for SF)
-  * Fan, seat cushion for easier working. Try out, do I need keyboard / mouse?
+  * Fan, one seat cushion for easier working. Mouse.
   * Q-tips, ibuprofen, iron tablets
   * Quick dry towel? check if hostel / hotel provides one
   * Elastic wash line for drying? And *charged* portable fan for drying faster.
