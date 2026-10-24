@@ -229,3 +229,4 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Plastic utensils, bowl just in case for hotel?
   * Mens grooming devices (hair trimmer, nose/ear trimmer?)
   * Red lock combo is 8327
+  * Kindle
