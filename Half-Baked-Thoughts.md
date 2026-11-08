@@ -13,8 +13,11 @@ Discs are visually cooler, especially when you change their orientation at times
 ## Channel
 Ideally want to maximally show the face of the disc at all times, but likely still need a small channel to ensure it stays in a predictable spot. A small u or v in the middle (or side?!) of an otherwise flat hot wheels track is probably good. 
 
-## Acceleration
+## Boosts
 Can make a gauss accelerator with magnets and a ferrous object apparently (don't need a moving magnet). Just need gravity to take over last section apparently. Will need some experimentation. Some useful ideas: https://www.youtube.com/watch?v=iyv9GhaITNE
+
+## Roller
+I am thinking Zinc-Plated Steel Washers should be sufficient, 2-3mm thick, if not more. While a washer with a small hole (like a fender washer) has more visual space, the moment of inertia to weight ratio isn't as much as a ring. It's a tradeoff.
 
 ## Tricks
 * Accelerating coin chute thing from OMSI, gradually increasing in speed
@@ -30,6 +33,7 @@ Can make a gauss accelerator with magnets and a ferrous object apparently (don't
   * Gyroscopic / moment of inertia effect?
     * Not having a strict-v-groove a lot of the time. Flat looks pretty cool
     * Do a "kick flip" while flying, by having a magnet on one side on the exit chute. Instead of the expected rotation in yaw (left/right) it is a rotation in roll instead. 
+    * Gemini was suggesting a "monorail" section with a curve where it balances centripetal force, gravity, and gyroscopic force. It seems really finicky and requires v grooving the washer edge in order for it to follow a wire (or a knex piece that curves?). Anyways, probably more advanced. 
   * Slowing down and stopping at top of loop and falling down as close to vertically as possible
   * Generate light onto LEDs or motion onto spinners and mechanical sounds as it flies past at high speed
 * Sorta standard but cool roller coaster ideas:
