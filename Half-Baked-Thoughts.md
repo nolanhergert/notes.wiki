@@ -1,3 +1,16 @@
+# Hot Wheels + Knex + Marble/Coin Run Thing
+So, a simpler version of crazy super capacitor motor-driven roller coaster is to just make a marble/coin run. Cornering is famously hard though, especially with a flat track. What if I made an adapter for the track that made a v or a u shape? 
+
+Supposedly I can print a knex piece on its base, like normal knex. Supposedly they work?
+  * https://www.printables.com/model/1453285-lego-to-knex-adapter/
+  * https://www.printables.com/model/1105208-knex-microclassic-adapter
+
+I think the hot wheels side can be narrow, but might need to add some width on one side. Don't want it too thick or else it's annoying to work with on the knex side.
+
+Discs are visually cooler, especially when you change their orientation at times. However, it probably makes track design harder! We'll see. 
+
+## Acceleration
+Can make a gauss accelerator with magnets and a ferrous object apparently (don't need a moving magnet). Just need gravity to take over last section apparently. Will need some experimentation. Some useful ideas: https://www.youtube.com/watch?v=iyv9GhaITNE
 
 # Working on my own projects with more of my limited time
 
