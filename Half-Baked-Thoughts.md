@@ -10,6 +10,9 @@ I think the hot wheels side can be narrow, but might need to add some width on o
 Discs are visually cooler, especially when you change their orientation at times. However, it probably makes track design harder! We'll see.
   * In rapid succession, they look like a roller coaster actually, without all the required annoying coupling!
 
+## Channel
+Ideally want to maximally show the face of the disc at all times, but likely still need a small channel to ensure it stays in a predictable spot. A small u or v is probably good. 
+
 ## Acceleration
 Can make a gauss accelerator with magnets and a ferrous object apparently (don't need a moving magnet). Just need gravity to take over last section apparently. Will need some experimentation. Some useful ideas: https://www.youtube.com/watch?v=iyv9GhaITNE
 
@@ -25,6 +28,7 @@ Can make a gauss accelerator with magnets and a ferrous object apparently (don't
   * Make a trick where the coins orientation is unpredictable, but correct for it with a gradual chute that orients it properly again
   * Gyroscopic / moment of inertia effect?
     * Not having a strict-v-groove a lot of the time. Flat looks pretty cool
+    * Bump it 
   * Slowing down and stopping at top of loop and falling down as close to vertically as possible
   * Generate light onto LEDs or motion onto spinners and mechanical sounds as it flies past at high speed
 * Sorta standard but cool roller coaster ideas:
