@@ -29,7 +29,8 @@ Can make a gauss accelerator with magnets and a ferrous object apparently (don't
   * Generate light onto LEDs or motion onto spinners and mechanical sounds as it flies past at high speed
 * Sorta standard but cool roller coaster ideas:
   * Deja-vu, going through part or all of the track backwards
-  * Trap-door or alternate path triggered with alternating mechanical cam, like gravitram. 
+  * Trap-door or alternate path triggered with alternating mechanical cam, like gravitram.
+  * Loop de loop, but might need to rely on clotoid loop 
 
 
 # Working on my own projects with more of my limited time
