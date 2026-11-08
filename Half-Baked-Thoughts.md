@@ -25,6 +25,8 @@ Can make a gauss accelerator with magnets and a ferrous object apparently (don't
   * Make a trick where the coins orientation is unpredictable, but correct for it with a gradual chute that orients it properly again
   * Gyroscopic / moment of inertia effect?
     * Not having a strict-v-groove a lot of the time. Flat looks pretty cool
+  * Slowing down and stopping at top of loop and falling down as close to vertically as possible
+  * Generate light onto LEDs or motion onto spinners and mechanical sounds as it flies past at high speed
 * Sorta standard but cool roller coaster ideas:
   * Deja-vu, going through part or all of the track backwards
   * Trap-door or alternate path triggered with alternating mechanical cam, like gravitram. 
