@@ -12,6 +12,12 @@ Discs are visually cooler, especially when you change their orientation at times
 ## Acceleration
 Can make a gauss accelerator with magnets and a ferrous object apparently (don't need a moving magnet). Just need gravity to take over last section apparently. Will need some experimentation. Some useful ideas: https://www.youtube.com/watch?v=iyv9GhaITNE
 
+## Tricks
+* Accelerating coin chute thing from OMSI, gradually increasing in speed
+* Jumps, but land and transition vertically?
+* Can take some ideas from line rider videos and gravitram tricks
+* But ... what could be unique and unseen before? Acceleration, magnets
+
 # Working on my own projects with more of my limited time
 
 ## "Downsides"
