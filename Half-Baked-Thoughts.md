@@ -17,11 +17,15 @@ Can make a gauss accelerator with magnets and a ferrous object apparently (don't
 * Accelerating coin chute thing from OMSI, gradually increasing in speed
 * Jumps, but land and transition vertically?
 * Can take some ideas from line rider videos and gravitram tricks
+* Vertical plinko
 * See saw of sorts?
-* But ... what could be unique and unseen before? Acceleration, magnets
+* But ... what could be unique and unseen before?
   * Magnetic braking midair
   * Magnetic spring / bounce
-  * 
+  * Make a trick where the coins orientation is unpredictable, but correct for it with a gradual chute that orients it properly again
+  * Gyroscopic / moment of inertia effect?
+    * Not having a strict-v-groove a lot of the time. Flat looks pretty cool
+
 
 # Working on my own projects with more of my limited time
 
