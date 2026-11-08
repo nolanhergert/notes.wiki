@@ -25,10 +25,11 @@ Can make a gauss accelerator with magnets and a ferrous object apparently (don't
 * But ... what could be unique and unseen before?
   * Magnetic braking midair
   * Magnetic spring / bounce
+  * Outside loop with magnets on the inside? Sounds kind of impossible.
   * Make a trick where the coins orientation is unpredictable, but correct for it with a gradual chute that orients it properly again
   * Gyroscopic / moment of inertia effect?
     * Not having a strict-v-groove a lot of the time. Flat looks pretty cool
-    * Bump it 
+    * Do a "kick flip" while flying, by having a magnet on one side on the exit chute. Instead of the expected rotation in yaw (left/right) it is a rotation in roll instead. 
   * Slowing down and stopping at top of loop and falling down as close to vertically as possible
   * Generate light onto LEDs or motion onto spinners and mechanical sounds as it flies past at high speed
 * Sorta standard but cool roller coaster ideas:
