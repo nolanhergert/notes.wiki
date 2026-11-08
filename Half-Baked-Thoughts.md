@@ -7,7 +7,8 @@ Supposedly I can print a knex piece on its base, like normal knex. Supposedly th
 
 I think the hot wheels side can be narrow, but might need to add some width on one side. Don't want it too thick or else it's annoying to work with on the knex side.
 
-Discs are visually cooler, especially when you change their orientation at times. However, it probably makes track design harder! We'll see. 
+Discs are visually cooler, especially when you change their orientation at times. However, it probably makes track design harder! We'll see.
+  * In rapid succession, they look like a roller coaster actually, without all the coupling!
 
 ## Acceleration
 Can make a gauss accelerator with magnets and a ferrous object apparently (don't need a moving magnet). Just need gravity to take over last section apparently. Will need some experimentation. Some useful ideas: https://www.youtube.com/watch?v=iyv9GhaITNE
@@ -17,6 +18,9 @@ Can make a gauss accelerator with magnets and a ferrous object apparently (don't
 * Jumps, but land and transition vertically?
 * Can take some ideas from line rider videos and gravitram tricks
 * But ... what could be unique and unseen before? Acceleration, magnets
+  * Magnetic braking midair
+  * Magnetic spring / bounce
+  * 
 
 # Working on my own projects with more of my limited time
 
