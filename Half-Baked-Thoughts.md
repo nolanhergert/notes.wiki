@@ -11,7 +11,7 @@ Discs are visually cooler, especially when you change their orientation at times
   * In rapid succession, they look like a roller coaster actually, without all the required annoying coupling!
 
 ## Channel
-Ideally want to maximally show the face of the disc at all times, but likely still need a small channel to ensure it stays in a predictable spot. A small u or v is probably good. 
+Ideally want to maximally show the face of the disc at all times, but likely still need a small channel to ensure it stays in a predictable spot. A small u or v in the middle (or side?!) of an otherwise flat hot wheels track is probably good. 
 
 ## Acceleration
 Can make a gauss accelerator with magnets and a ferrous object apparently (don't need a moving magnet). Just need gravity to take over last section apparently. Will need some experimentation. Some useful ideas: https://www.youtube.com/watch?v=iyv9GhaITNE
