@@ -1,3 +1,25 @@
+## Heating Element for food
+Silicone pad seems nice and collapsible for home use, seems to use PID to some extent too. Can't find used ones, interestingly.
+  * Try out 3d printer bottom plate first
+  * $35 is pretty affordable... https://www.amazon.com/FJAU-Food%EF%BC%8CExtra-Electric-silicone-countertop/dp/B0H6NZ8X8T/
+  * Mug heaters can have weight detection to turn off, and are smaller. But are not *flat*. Not sure which is best.
+
+Original thought:
+```
+I had an excellent <tsukemen> ramen tonight in Nagoya japan. They had the broth in a hot stone pot separate from the noodles and other items that you are to dip into the thick broth and then eat, preserving the chewiness of the noodles and enjoying the thickness of the broth. It was very well thought out, I think the first one I've had of that style.
+
+However, one thing I noticed is that long before I was done with the noodles, the stone pot and broth were merely luke warm? After about 15 minutes, lets say. And, by golly, the whole thing feels much better with hot broth!
+
+Why don't ramen and other places that value hot, freshly prepared foods, use table heaters for keeping the plates / bowls warm? Or some other method of adding thermal mass or insulation to the thing (stone pot helps, but it's not enough for me), I partly know it's a cost thing, which makes sense. However, in terms of safety, the pot is very hot already / unsafe when it comes out! What would be required to make something like this work?
+```
+
+Usage for home and restaurant are different. Restaurant can be permanent installation, needs to be no-fuss and reliable, etc. Home needs to be collapsible, somewhat light weight, fairly low cost. ChatGPT thread if you want to reference it again: https://chatgpt.com/share/6aefbc6c-6650-83ea-8d87-c600d85c14b1
+
+
+
+## Dongdaemun
+
+
 ## Hacker News
 Really observant commenter / user, "adventured": https://news.ycombinator.com/threads?id=adventured
 
