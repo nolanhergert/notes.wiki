@@ -1,8 +1,8 @@
 # Keeping food warm during eating
-Expecting a restaurant to manage it for each customer is a bit too much for them to deal with. *However*, I think restaurants would be willing to allow people to bring their own heating device and battery! Not sure what the power draw needs to be in practice. USB C PD power bank is probably best. I remember getting quoted 50W, but that seems like too much.
+Expecting a restaurant to manage it for each customer is a bit too much for them to deal with. *However*, I think restaurants would be willing to allow people to bring their own heating device and battery! Not sure what the power draw needs to be in practice. USB C PD power bank is probably best. Google is quoting 55W continuous for an immersion heater in a bowl of soup in room temperature air with no wind. Ouch.
 
 ## Form Factor
-Spoon? Repurpose a soldering iron :P 
+Spoon? Repurpose a soldering iron :P Benefit of this route is that the temperature is able to be directly monitored and ideally the heat is focused at a point that will stay submerged?
 
 Silicone mat is already made in production, but seems to cast too wide of a net in terms of heating and will waste a lot of heat.
 
