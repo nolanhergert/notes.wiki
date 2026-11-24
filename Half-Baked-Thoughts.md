@@ -1,3 +1,15 @@
+# Keeping food warm during eating
+Expecting a restaurant to manage it for each customer is a bit too much for them to deal with. *However*, I think restaurants would be willing to allow people to bring their own heating device and battery! Not sure what the power draw needs to be in practice. USB C PD power bank is probably best. I remember getting quoted 50W, but that seems like too much.
+
+## Form Factor
+Spoon? Repurpose a soldering iron :P 
+
+Silicone mat is already made in production, but seems to cast too wide of a net in terms of heating and will waste a lot of heat.
+
+Hot plate / coffee mug plate.
+
+Bowl / plate seems workable, but annoying to manufacture custom.
+
 # Hot Wheels + Knex + Marble/Coin Run Thing
 So, a simpler version of crazy super capacitor motor-driven roller coaster is to just make a marble/coin run. Cornering is famously hard though, especially with a flat track. What if I made an adapter for the track that made a v or a u shape? 
 
