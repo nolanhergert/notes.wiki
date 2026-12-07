@@ -1,3 +1,8 @@
+## CAD software
+I kinda like Fusion 360. Still couldn't get used to freecad.
+
+I think it makes sense to have agents collaborate on cad tools. MITCAD and solidcraft seem like good options, although solidcraft is plays faster and looser.
+
 ## Heating Element for food
 Silicone pad seems nice and collapsible for home use, seems to use PID to some extent too. Can't find used ones, interestingly.
   * Try out 3d printer bottom plate first
