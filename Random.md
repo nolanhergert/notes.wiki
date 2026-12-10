@@ -32,7 +32,7 @@ What brings the most joy? Does number in bank account going up a little more?
   * Some people get the most joy out of getting the best deal, or optimizing every last cost.
   
 ### Regarding $1200 mental accounting
-Have unbiased prompts. Don't want to pollute context with both perspectives
+Try to have unbiased prompts. When asking for multiple perspectives, it can help to not pollute context with opposing perspectives. Might help to prompt it separately.
 
 
 Playing around with models can be eye opening. Don't stop, even though 
