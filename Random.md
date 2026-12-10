@@ -1,5 +1,5 @@
-## AI
-Notes from conversation with Roger T.
+## AI (Roger T. notes)
+
 Absolute limit is $5000/mo. $200 is limiting. He likes Codex harness the best
 
 $100 / personal subscription can get $10K / 20K token usage per month, better than asking manager and going normal router. Big Cos paying API rates are subsidizing the monthly subscriptions.
@@ -39,6 +39,9 @@ Playing around with models can be eye opening. Don't stop, even though
 
 Roger's domain is BIOS too!
   
+### Follow up questions
+How does he reconcile restricted internal repositories with his Codex subscription?
+
 
 
 ## CAD software
