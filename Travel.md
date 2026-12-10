@@ -172,9 +172,8 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Lock for hostel or ask if you can borrow one. 
   * String / floss with hole in shorts or something similar? https://travel.stackexchange.com/questions/88235/are-there-types-of-fasteners-that-are-more-pick-pocket-resistant
   * Earmuffs so you can listen to things in peace, but also earplugs for sleeping at night comfortably (muffs are bulky).
-  * 1 athletic shorts, 1 non athletic shorts.
-  * Hurley nice shirt, 2 nicer one-layer shirt. Buying a reversible shirt would be good too, 2 styles in one! Maybe buy one or two there if styles are different? Like that spanish guy at CMU.
-  * Wow, he recommends long sleeve linen or equivalent light-colored shirt, more than t-shirts and shorts. See what is at a goodwill in Poland or something. See what it's like in Poland…
+  * 2-3 athletic shorts for sleeping, 1 non athletic shorts?
+  * 3 t-shirts for sleeping and wearing and not doing laundry so often. 2 nicer v-neck shirts for going out?
   * Deodorant, brushing toiletries. Less toothpaste, more shampoo.
   * Mouthwash, small bottle
   * Package or two of fancy detergent to remove smells easier, as often not included with washing machine. Extra ziploc bags for anything.
@@ -208,7 +207,7 @@ See Mark Ocker's email with you about walkie talkies. I prefer them...
   * Make sure credit card used for rental car has collision coverage.
   * Dashcam if needed.
   * Medication / pills / vitamins
-  * Hat / bandana, pants, long sleeve shirt for hiking. Sunscreen.
+  * Hat / bandana, one pair of jeans, one pair of slicky light pants, long sleeve shirt for hiking. Sunscreen.
   * Offline dance-ish music for driving? Or turn on radio?
   * Check hiking checklist (hiking bag mostly)
   * Priority Pass, travel card (Clipper card for SF)
