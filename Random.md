@@ -1,3 +1,46 @@
+## AI
+Notes from conversation with Roger T.
+Absolute limit is $5000/mo. $200 is limiting. He likes Codex harness the best
+
+$100 / personal subscription can get $10K / 20K token usage per month, better than asking manager and going normal router. Big Cos paying API rates are subsidizing the monthly subscriptions.
+
+What $ amount does it help you?
+
+Determining how to remove myself from the system. VPs only care about that.
+
+What will your manager appreciate / reward?
+
+Do not worry about costs today, because I'm not factoring in my human cost nor the cost reduction coming in the future.
+
+M365 license, $30/mo, Microsoft Graph, want easy access to emails. Sequence of steps, AGS permission. 
+
+Sign up for M365 business license chat, gives access to models where you open up a Microsoft app and you get access to copilot in all those apps
+
+$200 isn't enough. Don't get in the way of the smarter models, have them plan instead of you. 
+
+Level up what the models are doing for you. What would your manager tell you to do? What would his manager say, etc.
+
+
+### Don't know what I don't know
+* Personal subscription, playing with smart models
+* Playing with orchestration models. Can be model -> model -> model(s) interface
+
+
+AI researchers universally like macbooks. They're the best.
+
+What brings the most joy? Does number in bank account going up a little more?
+  * Some people get the most joy out of getting the best deal, or optimizing every last cost.
+  
+### Regarding $1200 mental accounting
+Have unbiased prompts. Don't want to pollute context with both perspectives
+
+
+Playing around with models can be eye opening. Don't stop, even though 
+
+Roger's domain is BIOS too!
+  
+
+
 ## CAD software
 I kinda like Fusion 360. Still couldn't get used to freecad.
 
