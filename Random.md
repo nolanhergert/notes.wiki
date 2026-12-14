@@ -1,3 +1,8 @@
+## Stopping thinking at night time to fall asleep
+Walking helps me, writing down notes of thought. But increasingly, maybe cooling off the forehead directly (forget the name) is useful.
+
+Passive wrap, and also an active mask with circulating machine. Not sure which.
+
 ## AI (Roger T. notes)
 
 Absolute limit is $5000/mo. $200 is limiting. He likes Codex harness the best
