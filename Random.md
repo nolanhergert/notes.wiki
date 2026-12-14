@@ -1,3 +1,26 @@
+## Work jacket
+Work is kinda chilly, but consistent. Turns out I'm very particular!
+
+Washable in clothes washer, durable ish and doesn't quickly look bad, breathable, not too warm, sorta professional but also interesting in not a flashy way, full zip, mock neck, plastic zipper, mostly slim fit, us size large, fabric design that is not boring and one colored but rather interesting and maybe a little blotchy but still USA tech worker appropriate. 
+
+
+Evaluating therms live:
+
+Air Permeability (Convection)
+Hold the sleeve fabric tight against your mouth and try to blow air through it.
+If air passes through easily, cold office AC drafts will strip away the warm air trapped next to your skin.
+
+Loft & Trapped Air (Conduction)
+Pinch the sleeve fabric between your thumb and forefinger.
+Insulation comes from trapped, still air, not fabric weight. A heavy, dense cotton knit conducts heat away from your skin faster than a lighter fabric with a brushed or fleecy interior.
+
+Lining Material (Thermal Shock)
+Press the inside of the sleeve against the back of your hand or inner forearm.
+Smooth synthetic linings (like standard polyester taffeta) have high initial thermal conductivity—they feel cold on contact and pull heat from your arms whenever the fabric shifts against bare skin. Look for brushed linings or knit interiors instead.
+
+### Workaround
+Got a nice jacket but sleeves are slightly too thin. Getting some compression sleeves to try
+
 ## Stopping thinking at night time to fall asleep
 Walking helps me, writing down notes of thought. But increasingly, maybe cooling off the forehead directly (forget the name) is useful.
 
