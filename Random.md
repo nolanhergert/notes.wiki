@@ -27,7 +27,38 @@ Walking helps me, writing down notes of thought. But increasingly, maybe cooling
 Passive wrap, and also an active mask with circulating machine. Not sure which.
 
 ## AI (Roger T. notes)
+### Session 2
+Only a handful are excited. 
 
+Most are in denial 
+
+Beatboxing 6.3 astra demos circuit
+
+Dot is way better, apparently. Just talk to it (with voice)
+* Keeps a simple dialogue with you.
+
+Jalepeno chip would be good to read about, it'll only have a shorter cadence in the future.
+
+Remove the human! If you have a step that involves you, then you're not really accelerating! You're just taking a step, instead of jumping in the car.
+
+Everybody just keep wanting to create chat bots, such a waste.
+
+Codesign 
+
+RSI in 2027 vs. 2028. Nobody is considering 2029.
+
+Top people in their domain in the world don't have a grasp of the proper timelines. 
+
+He really liked West World, easily his favorite.
+
+The world could be safer if more people were exposed to the ideas in West World. Awareness.
+
+If you have the first step, you're guaranteed to get to the next step within weeks/months etc.
+
+Learn how context creates bias.
+
+You have to set up the context to have the model think you are an expert, then you will get way more detail. It knows it, it's in there!
+### Session 1
 Absolute limit is $5000/mo. $200 is limiting. He likes Codex harness the best
 
 $100 / personal subscription can get $10K / 20K token usage per month, better than asking manager and going normal router. Big Cos paying API rates are subsidizing the monthly subscriptions.
